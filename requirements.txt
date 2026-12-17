@@ -1,0 +1,12 @@
+
+pandas
+numpy
+nltk
+vaderSentiment
+scikit-learn
+streamlit
+plotly
+matplotlib
+wordcloud
+pytest
+jupyter
