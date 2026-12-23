@@ -1,0 +1,1777 @@
+brand,review_id,aspect,vader_sentiment,transformer_sentiment,models_agree
+Blinkit,0000ab19-dea9-4956-9d23-3a45087194d4,Pricing & Offers,positive,negative,False
+Blinkit,00601423-1bcb-4063-98cc-2674d6d4709e,Order Accuracy,positive,negative,False
+Blinkit,00cbd2e3-a312-44e0-8475-5f33da6ad9d1,Pricing & Offers,neutral,negative,False
+Blinkit,0160ae98-cbb5-4567-988b-7217a6334a8e,Delivery,positive,neutral,False
+Blinkit,0160ae98-cbb5-4567-988b-7217a6334a8e,Order Accuracy,positive,negative,False
+Blinkit,0160ae98-cbb5-4567-988b-7217a6334a8e,Refunds,positive,negative,False
+Blinkit,0164e1bb-05c5-4fd5-bfde-60f648c70bbb,Delivery,neutral,positive,False
+Blinkit,02332723-bdb4-4625-82d1-ab0fb9d7a435,Product Quality,negative,neutral,False
+Blinkit,028dee20-3499-46af-99cf-1832f8f2eb62,Delivery,neutral,positive,False
+Blinkit,02ac7c54-17cb-4c3a-a6e3-c2e91bf6d887,Delivery,neutral,positive,False
+Blinkit,02b9405a-b7d0-447b-8480-a991fd03bf7d,Delivery,neutral,positive,False
+Blinkit,03417c6c-4540-4887-b588-013c37623aa9,Delivery,positive,negative,False
+Blinkit,044a8132-aac8-4f1b-b4b4-a7153f12d40c,Customer Support,positive,negative,False
+Blinkit,04bbcb8e-16a6-4666-a209-2edbd18f42a2,Delivery,neutral,negative,False
+Blinkit,0588a8a9-f15c-47c2-8e29-a1b3a83e1e3a,Delivery,neutral,positive,False
+Blinkit,05913520-6e79-4f2c-9866-7ad43f2e86ad,Pricing & Offers,neutral,negative,False
+Blinkit,070904ba-0852-4f75-adb8-2b8c8cfcb596,Delivery,neutral,positive,False
+Blinkit,07e991a3-936a-44f8-b9d0-d5360994f971,Delivery,neutral,negative,False
+Blinkit,088f61bb-48f1-4307-b75b-04f224e4aee5,Delivery,positive,negative,False
+Blinkit,08f3af98-de88-4e4b-a0bb-be28bc993966,Delivery,negative,positive,False
+Blinkit,0904ae39-8f46-4f83-a3db-115a4abd9af6,Customer Support,positive,negative,False
+Blinkit,0904ae39-8f46-4f83-a3db-115a4abd9af6,Product Quality,neutral,negative,False
+Blinkit,094697ee-b9fa-44b6-a4cc-398f534271d0,Refunds,positive,negative,False
+Blinkit,09a1e4ad-021d-4751-8808-b6f7b1184f90,Delivery,positive,neutral,False
+Blinkit,09eea970-8b9b-4b4a-a41e-b341e69fac05,Delivery,positive,neutral,False
+Blinkit,0a5cf71c-e763-4af4-a63c-9ac491689271,Delivery,positive,neutral,False
+Blinkit,0a7b3575-d6f2-4d42-9fba-64bd358be027,Pricing & Offers,neutral,negative,False
+Blinkit,0ae533f8-61ba-485a-a7bf-d33015cd7b70,Delivery,neutral,positive,False
+Blinkit,0af7ea98-2063-44d4-bcd5-a4402117866d,Delivery,neutral,positive,False
+Blinkit,0b8104d3-f208-4452-8759-24beebb2789d,Pricing & Offers,positive,neutral,False
+Blinkit,0baf4752-2c92-4396-a7b0-77e0f9a35e2a,App Experience,positive,negative,False
+Blinkit,0bb7db01-ff1f-4d65-a766-9d33b3ab2c3f,Delivery,positive,neutral,False
+Blinkit,0bc2465e-375e-4e6d-83d2-c1598787b151,Delivery,negative,neutral,False
+Blinkit,0bc6f019-c248-4814-a30f-36a59113f8af,Delivery,positive,neutral,False
+Blinkit,0c512be6-1113-4a2c-8637-5cd88a7b64bb,Delivery,neutral,negative,False
+Blinkit,0c5c62ea-3e11-41a2-b6a5-774cdb8e7317,Delivery,neutral,positive,False
+Blinkit,0cba3852-63be-41a5-89e5-84ef65854ed7,Delivery,neutral,positive,False
+Blinkit,0d532ac5-2a7c-436b-80ce-25e110af19e6,Delivery,neutral,positive,False
+Blinkit,0dd2b063-d485-4ff1-a2ce-1aeaf1eb2145,Availability,positive,neutral,False
+Blinkit,0e1c3040-778c-4c88-99b4-35717706bca2,Delivery,negative,neutral,False
+Blinkit,0e4ee074-922f-44fc-a424-acc53b4121de,Customer Support,neutral,negative,False
+Blinkit,0e69636c-56ca-4e20-ad04-3dce89fe2769,Availability,neutral,negative,False
+Blinkit,0e91e8fb-3e82-4fcb-bcdb-0570874c87bd,Delivery,positive,neutral,False
+Blinkit,0ef53251-3857-4dc2-abc0-d088fa189ded,Pricing & Offers,positive,negative,False
+Blinkit,0f5e85ab-3df9-4242-bd14-57b4efd33709,Delivery,neutral,positive,False
+Blinkit,0f9ecf59-a499-45b8-875b-440e504fa4b1,Delivery,neutral,negative,False
+Blinkit,1145e445-372e-4933-83b2-e78cbcea8551,Delivery,neutral,positive,False
+Blinkit,12b617c3-b13d-48a5-9090-372078275f21,Pricing & Offers,neutral,negative,False
+Blinkit,132ce0b4-26f4-40b1-84b7-a114f2f7346a,Delivery,neutral,positive,False
+Blinkit,1395190a-e18e-4c60-a2a7-f7f917d8dc07,App Experience,neutral,negative,False
+Blinkit,14d4493e-df96-4143-9b1c-3659ec92c3f2,Delivery,neutral,positive,False
+Blinkit,156a0b5b-90e4-4042-a1d9-500dbcb34035,Refunds,positive,neutral,False
+Blinkit,15922916-d715-49a0-9111-e76174bfd8e4,Pricing & Offers,neutral,negative,False
+Blinkit,15c8ff6d-4a6b-43b8-9e51-929ff96f8727,Refunds,neutral,negative,False
+Blinkit,15dd53c4-8d68-411c-8ff3-baa2f56d8776,Delivery,positive,negative,False
+Blinkit,17257a3d-86ec-4baa-8b76-75f606611af7,App Experience,positive,neutral,False
+Blinkit,17983686-052c-4f25-9841-f74b759726e2,Delivery,positive,neutral,False
+Blinkit,1833ce15-66fe-4b29-9bb9-c917f60214dc,Delivery,neutral,negative,False
+Blinkit,185b00c0-5f01-4a46-9655-051d3e07eff6,Pricing & Offers,neutral,positive,False
+Blinkit,18ea0747-13b5-42c1-b0d2-511186cdf5cd,Delivery,neutral,positive,False
+Blinkit,18ec8878-1d5f-47d0-9069-22858aaa4e64,Delivery,positive,neutral,False
+Blinkit,18f52be1-ac16-40ef-b797-d4ab0a768195,Customer Support,positive,negative,False
+Blinkit,19378ce4-e900-4980-84e9-cb0b251b72dd,Pricing & Offers,neutral,negative,False
+Blinkit,1adbd776-2ad1-4a9e-a476-5aed2c4e53f9,Delivery,neutral,positive,False
+Blinkit,1ba6970f-b136-4764-b88b-15e2c74d646e,Refunds,positive,negative,False
+Blinkit,1bb7ed7c-c5af-4fe0-8a85-61bc6347383b,Customer Support,positive,negative,False
+Blinkit,1c5c9218-84fb-49c4-a32f-db27ce6e9b5c,Customer Support,positive,negative,False
+Blinkit,1cbd1e53-2351-4c5d-9a61-932c4bcc076e,Delivery,neutral,negative,False
+Blinkit,1cc78643-792c-4158-97e0-ca769ae20d88,Delivery,positive,negative,False
+Blinkit,1dd257e2-88f3-428a-9667-cb18603aa176,Delivery,neutral,negative,False
+Blinkit,1e28c9ff-6103-47bf-b668-040cd5c87585,Availability,neutral,negative,False
+Blinkit,1ec57ccb-8c88-45f6-b025-3c41b6b49c48,Customer Support,positive,negative,False
+Blinkit,1f80b116-4c38-4272-844b-34c351e723bc,Pricing & Offers,neutral,negative,False
+Blinkit,203e6606-5766-402e-9c18-34b0bd732879,Delivery,neutral,positive,False
+Blinkit,20d9f121-19cb-4379-a297-fe78ca7a6879,Delivery,neutral,positive,False
+Blinkit,20dcabc2-06c8-4dc9-9025-e8e18e75ae21,Delivery,neutral,negative,False
+Blinkit,213ae308-05c9-4e3b-b41f-38c7af0db771,Delivery,positive,neutral,False
+Blinkit,219867fd-bf54-4d04-88b0-bd2fee7fbe55,App Experience,neutral,negative,False
+Blinkit,21bd4138-1102-44a4-9da5-453b48d3ad76,Delivery,positive,neutral,False
+Blinkit,224dbb72-4f12-4673-bd45-68d7814a9db9,Pricing & Offers,neutral,negative,False
+Blinkit,22f0ecd7-cf08-4fcf-bb4f-54ff645b0620,Delivery,neutral,negative,False
+Blinkit,23788db5-0b2f-46ec-a8cc-133ec396bb57,Delivery,neutral,positive,False
+Blinkit,2408f18c-bfa5-4252-84d0-330701eb77be,Pricing & Offers,neutral,negative,False
+Blinkit,2422d7c6-d0ad-483b-87fb-5bc4b1f303c9,Refunds,neutral,negative,False
+Blinkit,242c252e-5d09-4326-8a14-393c6ee312d4,Pricing & Offers,neutral,negative,False
+Blinkit,24bc9c24-b8ca-48d0-963d-a209eee5bbf0,Customer Support,positive,neutral,False
+Blinkit,24d67288-72b1-43be-8d50-02c417e9df11,Delivery,neutral,negative,False
+Blinkit,258da814-6eda-4e09-9426-a4bdd693018c,Delivery,neutral,positive,False
+Blinkit,2699a652-5649-4e48-ac75-15a902746da1,Availability,neutral,negative,False
+Blinkit,26ac37c8-de09-417b-8bb6-8760cd17c3f5,Delivery,neutral,positive,False
+Blinkit,274fecea-d042-4a45-945e-1377615724bf,Delivery,neutral,negative,False
+Blinkit,27fcf1c3-e923-4cfc-8eae-860ed3455100,Delivery,negative,neutral,False
+Blinkit,280d4eb1-6846-4e23-bb05-11bd60c5bac7,App Experience,neutral,positive,False
+Blinkit,289979c1-5e00-42a1-8ce8-703ceb0d424b,Refunds,neutral,negative,False
+Blinkit,28cb09d5-ea04-4513-99c8-254ab7a875ee,Delivery,positive,neutral,False
+Blinkit,297ed835-f360-4f9c-8bda-e32c050c48a2,Delivery,positive,negative,False
+Blinkit,2a29bd5a-6095-4650-9db8-fe23d9e272f8,Refunds,neutral,negative,False
+Blinkit,2d8150e0-636d-41f4-83e6-10185cc03c25,Customer Support,positive,negative,False
+Blinkit,2d989aa1-7dcd-4ece-9ea7-dbbf53b699b8,Delivery,neutral,negative,False
+Blinkit,2d9bb011-19e6-4e68-9472-3bca9f892b44,Delivery,positive,neutral,False
+Blinkit,2e926c46-a734-457e-bc78-d1b9aebda653,Refunds,positive,neutral,False
+Blinkit,2f488c6d-8608-496b-bb14-ce368bc38f36,Customer Support,positive,negative,False
+Blinkit,2f63e2eb-8a87-41d8-a2d0-49c98137562a,Delivery,neutral,negative,False
+Blinkit,2f9aead8-bac9-4ba4-8a39-ad7ba23b701b,Customer Support,positive,negative,False
+Blinkit,300d8807-de89-41c0-b4d5-27c3e624a8b8,Availability,neutral,negative,False
+Blinkit,316929ab-d14f-4ad6-a596-47af2a2b0e19,Delivery,negative,positive,False
+Blinkit,31897dff-ac6c-46f7-a344-1118101bc36a,Delivery,neutral,positive,False
+Blinkit,319fea95-5cb4-4df2-9a4c-6e460c73ee46,Delivery,neutral,positive,False
+Blinkit,32029c00-fba7-4fe6-bb6e-732502c10496,Delivery,neutral,positive,False
+Blinkit,333a4840-2b76-43aa-8d0e-9f830433acc3,Delivery,neutral,positive,False
+Blinkit,33bbb9c0-652f-4ca0-9aad-3cfe563ea421,Delivery,positive,neutral,False
+Blinkit,33d92b7f-a9e2-4e50-9240-02b51dc03fad,Pricing & Offers,neutral,negative,False
+Blinkit,33ed5642-fa27-4671-ad0e-c82325e6a737,Delivery,neutral,negative,False
+Blinkit,343233e5-af28-4dca-be57-8b90810897b2,App Experience,neutral,positive,False
+Blinkit,3461ccff-7e83-47f4-bfe8-84b14621690d,Delivery,negative,neutral,False
+Blinkit,34bdc186-e9ab-4667-96a0-c63a4e0e0341,Refunds,positive,neutral,False
+Blinkit,3722f785-2694-4b97-ac8d-87772ed1f594,Delivery,positive,negative,False
+Blinkit,376e9e59-81eb-4fad-8261-cc6e4b42426a,Order Accuracy,negative,neutral,False
+Blinkit,37b73d9b-2654-4723-a1df-06d629c12a90,Customer Support,neutral,negative,False
+Blinkit,37b73d9b-2654-4723-a1df-06d629c12a90,Order Accuracy,negative,neutral,False
+Blinkit,37cd47b7-8262-46da-acb0-8b1ecc552491,Delivery,neutral,positive,False
+Blinkit,382dbf32-f0ae-4721-9abc-7e9818f6ecf5,Delivery,neutral,positive,False
+Blinkit,38ba7729-35e7-4030-85ab-38c56117be49,Refunds,negative,neutral,False
+Blinkit,399dd0e4-9bf0-467a-b04b-c2c4c43b6f19,Pricing & Offers,positive,negative,False
+Blinkit,39d98cde-1a80-4165-b77f-9c5bc8285c08,App Experience,neutral,positive,False
+Blinkit,39e9aa19-787c-4375-ac8e-d6f195e17887,App Experience,positive,negative,False
+Blinkit,3a21b540-d826-4f8b-824c-aee3f7fdcfd0,App Experience,neutral,negative,False
+Blinkit,3a3f76ca-deb7-440a-8a5e-5cbd3b87b202,Delivery,positive,negative,False
+Blinkit,3a6dc52d-46c9-422f-b37a-26a583ff1225,Delivery,positive,neutral,False
+Blinkit,3a78de41-8306-48c5-9848-b0035868aace,Delivery,negative,neutral,False
+Blinkit,3b0c41d3-914d-4d63-8201-f4f9239b81f8,Delivery,neutral,negative,False
+Blinkit,3be22d09-12f8-4d7b-aadf-878b027e4567,Delivery,negative,positive,False
+Blinkit,3bec9507-52a8-4b43-a3fc-3467902f674d,Delivery,negative,neutral,False
+Blinkit,3bfbb545-fca2-48c0-910a-5f373d9b9b80,Delivery,neutral,positive,False
+Blinkit,3c44c3e6-5c06-4b47-aad1-5fbad4d93932,Delivery,neutral,positive,False
+Blinkit,3c66eb57-72fd-4a55-8155-a4226be5d341,App Experience,positive,negative,False
+Blinkit,3db61a3c-3a5e-4adb-8733-3b6200df8307,Delivery,positive,neutral,False
+Blinkit,3e2ff6a6-887b-431f-b2bf-f8b3cb7b4fbf,Delivery,neutral,negative,False
+Blinkit,3e8b74e1-0e70-4b41-b10b-c83c30721157,Delivery,neutral,negative,False
+Blinkit,3edb55b9-5610-4595-b325-26877d34f25c,Delivery,neutral,negative,False
+Blinkit,3f2a5da4-b11d-48b3-abf5-3bee43c375ce,Refunds,neutral,negative,False
+Blinkit,3f3a566c-be00-4084-ad0a-1f1b5ea44ba8,Product Quality,positive,negative,False
+Blinkit,3f5c6c42-386e-461b-981b-c2ac9e92ead3,Refunds,neutral,negative,False
+Blinkit,3fb55f2b-c70a-4d3e-a6f5-0687900d898d,Delivery,neutral,positive,False
+Blinkit,407b9559-089f-4667-8510-d079053f8970,Delivery,neutral,positive,False
+Blinkit,40b525c9-afbd-4123-91e8-ac574f50ddfb,App Experience,neutral,negative,False
+Blinkit,40d14e34-8cf8-424b-861c-2181ce88b0bf,App Experience,neutral,negative,False
+Blinkit,4136b321-3c52-48e8-96e8-e69ae5e45267,Delivery,neutral,negative,False
+Blinkit,41be2793-0131-41c7-8e1d-86a83a91582a,Delivery,neutral,positive,False
+Blinkit,42264880-67b8-442b-bd90-03b0d36c6e09,App Experience,neutral,negative,False
+Blinkit,43000a00-4ddb-46e4-9971-34252bb91d45,Product Quality,neutral,positive,False
+Blinkit,43ee4c8b-7f2b-4b33-929b-d83b1b904f16,Delivery,neutral,positive,False
+Blinkit,44753c48-930a-4db6-926c-0f35bd592e85,Delivery,neutral,positive,False
+Blinkit,44b5b010-71d2-46ef-ad63-993a418373bd,Delivery,positive,negative,False
+Blinkit,44ec838b-a894-4302-896a-bb712b526786,Pricing & Offers,neutral,negative,False
+Blinkit,4513a497-e588-4bbf-9b85-956697c7d613,Delivery,neutral,positive,False
+Blinkit,457f5896-bd37-45c0-b8f6-99acb8370a95,Availability,neutral,negative,False
+Blinkit,45edaf50-1dbf-4657-81d6-355179629783,Delivery,neutral,negative,False
+Blinkit,46141c51-dfdb-4043-84d0-e3cfab3d94d3,Delivery,neutral,negative,False
+Blinkit,46592a9e-a9b3-4da3-b8ac-06f4bfabe9c9,Order Accuracy,positive,negative,False
+Blinkit,466dda78-246b-41a8-96af-639f9cc30b55,Delivery,positive,negative,False
+Blinkit,46a23690-2a1f-483d-b913-727077e00ad8,Delivery,neutral,positive,False
+Blinkit,47265168-efe2-4b4d-8995-f2c99e7ee859,Delivery,neutral,positive,False
+Blinkit,480d4f08-4f79-4dae-8d6e-7315e122cca0,Delivery,negative,positive,False
+Blinkit,48df2cd3-63c4-4d71-b6f9-d6815a2deb21,App Experience,neutral,negative,False
+Blinkit,48f5fd1e-a25d-4943-b0a5-a50c299339e5,Delivery,neutral,positive,False
+Blinkit,49374bdc-3455-4cbd-b00a-f45876597541,Delivery,neutral,positive,False
+Blinkit,49444fbb-b3fd-48c0-b76f-b111af7f667f,Delivery,neutral,negative,False
+Blinkit,49f5abde-0469-4f23-817c-4bdcc485afc1,App Experience,positive,negative,False
+Blinkit,4a702cf9-7a73-4327-b6bd-fc29d6f43d23,Delivery,neutral,positive,False
+Blinkit,4ad8998d-fbbc-46d9-a8ef-e66d08a6bbab,Refunds,positive,negative,False
+Blinkit,4b6038a9-0db6-4626-bca4-c97da0de35ea,Delivery,neutral,negative,False
+Blinkit,4c1d9e22-3a33-4016-b0d7-0a826e207871,Delivery,positive,neutral,False
+Blinkit,4cceb8f7-6e42-4211-bc38-56d2cb41a556,Delivery,neutral,negative,False
+Blinkit,4d2f87d3-f177-41bf-ab11-30e9a7f4b909,Order Accuracy,neutral,negative,False
+Blinkit,4d329f36-9679-4835-acd9-86d86346ade4,Delivery,neutral,negative,False
+Blinkit,4de515c8-66e8-4d88-bf31-6d3e837c9034,Delivery,positive,negative,False
+Blinkit,4e845801-ca08-47a5-b50f-633f2ec19734,Delivery,neutral,positive,False
+Blinkit,4e91e41e-3be7-4a8e-b0d6-11579d832548,Delivery,neutral,positive,False
+Blinkit,4ee8a991-67dd-4ffd-9dba-3e6aaf05ebc9,Delivery,neutral,negative,False
+Blinkit,4ef628aa-b885-4961-9953-5eec575b3d1e,App Experience,neutral,negative,False
+Blinkit,50036fce-8949-4cbc-8871-cc911ea349c7,Product Quality,neutral,negative,False
+Blinkit,5176a689-3b60-413c-84e5-c3b4e31d408d,Delivery,neutral,negative,False
+Blinkit,51b0ecc5-c08c-4e14-a7dd-02d29eefae1c,Delivery,neutral,positive,False
+Blinkit,51ef1af8-9a74-4e3b-9583-2c36cfb11bcf,Availability,positive,negative,False
+Blinkit,52082d4a-19c6-49f0-a629-2061e6e23956,Delivery,positive,negative,False
+Blinkit,52f42537-9983-4bc6-aebc-cdafa3fe42b6,Delivery,neutral,positive,False
+Blinkit,53cab043-2041-4d8c-97fd-b8a79c75179c,Pricing & Offers,positive,negative,False
+Blinkit,545d009e-f8cb-400c-96f2-3b82637a99a9,Delivery,neutral,positive,False
+Blinkit,5464dca1-d55a-4562-93a2-f4bd9d06a40f,Refunds,neutral,negative,False
+Blinkit,54ae03da-c4e6-4b0a-b425-8d3a2b2e12c3,Availability,neutral,negative,False
+Blinkit,55856242-5b9d-462a-bfbe-8a00b1977c9d,Delivery,positive,neutral,False
+Blinkit,56318fa1-291c-4950-b908-29a08e8347c8,Delivery,neutral,positive,False
+Blinkit,56a03370-46c3-472f-a137-43d0e4860869,Delivery,positive,neutral,False
+Blinkit,571b5757-322b-4715-998a-40720c487a5e,Delivery,neutral,negative,False
+Blinkit,571d7d10-cf50-45ec-b880-853c081207a9,App Experience,neutral,negative,False
+Blinkit,572897d8-4077-4c24-84d9-d5f7bb531555,Delivery,neutral,positive,False
+Blinkit,573c4d5b-5331-46b9-a822-d636ffac9d72,Delivery,positive,neutral,False
+Blinkit,57b8e45e-bba5-4637-88b1-8d64e6ea9116,Delivery,positive,neutral,False
+Blinkit,5822ee61-462a-4951-a083-0b6aa52035aa,Customer Support,positive,neutral,False
+Blinkit,5880d922-9031-4178-9f31-4ec497b6ee32,Customer Support,positive,neutral,False
+Blinkit,58ecc751-3f10-46e5-8cff-ad67140c8d30,Pricing & Offers,neutral,negative,False
+Blinkit,594c234e-d75b-473c-871a-9d46572e323e,Delivery,neutral,positive,False
+Blinkit,598d872e-5eb7-4513-8172-aa16ee19812b,Order Accuracy,negative,neutral,False
+Blinkit,59e4639c-16ff-4392-8c44-8860e4095a63,Delivery,neutral,positive,False
+Blinkit,5a507ede-c773-4ef6-b8c1-c57edc45bac3,Delivery,neutral,positive,False
+Blinkit,5a8f92f4-202c-4da7-9f67-2d30d9dd03fb,Delivery,neutral,positive,False
+Blinkit,5ada84da-9976-4769-9da4-fc142a27bd42,Delivery,negative,neutral,False
+Blinkit,5b21d8e6-ee47-4776-a1fb-80575ec7dd5d,Delivery,neutral,positive,False
+Blinkit,5b36e469-dae3-49f0-9e19-9e4c76233586,Delivery,neutral,positive,False
+Blinkit,5b72e73d-106b-4682-87ff-f298f94f39b6,Delivery,neutral,positive,False
+Blinkit,5b7979b9-d7a9-43de-8c0d-3086c2f44d02,App Experience,positive,negative,False
+Blinkit,5b89b688-315b-44a0-ab6b-cc6966bd7a65,Delivery,neutral,positive,False
+Blinkit,5c71c15f-7651-4213-8dcb-704d3b4fda8a,Delivery,positive,negative,False
+Blinkit,5ce82654-3181-4406-95e6-091810d8f94a,Delivery,positive,neutral,False
+Blinkit,5e1a8174-d410-460f-b3c1-96e933e30c34,Delivery,positive,neutral,False
+Blinkit,5e7e1844-b018-4d9b-991f-a99b6e84df5f,App Experience,neutral,negative,False
+Blinkit,5f4438bd-bb37-4641-bef5-161b757e2158,Customer Support,positive,neutral,False
+Blinkit,5f9bdc62-66db-4b01-aef3-8e0d1e8b4cf1,Delivery,positive,negative,False
+Blinkit,5feb31a5-7c5f-44e0-bd4c-26ccd1d49409,Delivery,positive,neutral,False
+Blinkit,601fd4a2-67bb-4995-966b-8e2c95048412,Delivery,neutral,negative,False
+Blinkit,60fda3dd-ac52-4a0a-9af6-0e489fd63040,Refunds,neutral,negative,False
+Blinkit,613a3161-bbbc-4e92-a414-08eba66ed2f4,App Experience,neutral,negative,False
+Blinkit,61bdafb5-e4ae-4eb4-9b00-15a1e97b2bdc,Pricing & Offers,positive,negative,False
+Blinkit,62303b57-1e5d-4d24-b88d-9665aa6b24a9,Delivery,neutral,positive,False
+Blinkit,6277e8b1-f592-433b-9c09-bff5a42624c2,Delivery,positive,negative,False
+Blinkit,62a77ea0-89c5-4e4d-88f7-0cfeefb82064,Pricing & Offers,neutral,negative,False
+Blinkit,63691ad5-64eb-41ff-9a9d-59fd12900dd9,Delivery,positive,neutral,False
+Blinkit,6442cdb5-e27a-467d-a67a-9446b1aa2419,App Experience,neutral,negative,False
+Blinkit,64fab362-9a59-4929-929b-8fbc24a1da7e,App Experience,neutral,negative,False
+Blinkit,654d44bc-dccd-414b-befe-d0c618abb067,Delivery,positive,neutral,False
+Blinkit,658f4cd2-84c8-4d36-9220-619bc3bedb17,Customer Support,positive,negative,False
+Blinkit,65d27a32-eac1-48aa-8ef7-a6532fe0577f,Availability,neutral,negative,False
+Blinkit,65ed34cb-ce8c-4c36-b87f-1203a5b5e09f,Pricing & Offers,positive,negative,False
+Blinkit,66292ab1-02a7-44f3-bcc0-7792143d7138,Delivery,positive,neutral,False
+Blinkit,669db815-7cab-4baf-a8a8-b9919992bce4,Delivery,neutral,positive,False
+Blinkit,674953ee-5009-4456-a457-d21c711874b5,Delivery,neutral,positive,False
+Blinkit,6758f759-6748-4af3-bc97-f2d058484ae5,Pricing & Offers,neutral,negative,False
+Blinkit,67775876-63a5-4310-9534-cef8fcc5fad8,Delivery,positive,negative,False
+Blinkit,67ee6219-164b-4ee0-8e0f-491643b10a7d,Delivery,neutral,positive,False
+Blinkit,67f70dd0-d86c-46e9-8a96-38963170d0ba,Delivery,neutral,positive,False
+Blinkit,68a0a150-31ba-4b20-8261-ba1d485c20fd,Delivery,neutral,positive,False
+Blinkit,6917eace-7f5f-4b51-bdc1-f7d27e3f7eb2,Delivery,neutral,negative,False
+Blinkit,6964353e-46ff-4828-b8f2-840dce49e3c0,Delivery,positive,negative,False
+Blinkit,6a380b20-e42f-4e60-9899-80cc12013ff2,Refunds,neutral,negative,False
+Blinkit,6a3a7e94-6bc1-43cc-9d8f-4dcca0891f73,Delivery,positive,negative,False
+Blinkit,6a3cdfaa-bb04-487f-8d21-b707b197d1a2,App Experience,neutral,positive,False
+Blinkit,6ac74b0c-6a55-4ea0-aa5c-ef984300a930,App Experience,neutral,negative,False
+Blinkit,6b55d27e-5bc4-4c68-af10-f1b124ad0634,App Experience,positive,negative,False
+Blinkit,6bc32c83-a111-4aa3-8a72-e1cfbf945d21,Delivery,positive,neutral,False
+Blinkit,6bf4e572-48b8-4c9d-8823-1c59dca36c5f,Delivery,neutral,negative,False
+Blinkit,6cc5bbae-63d8-4356-9d8f-b83402699a2c,App Experience,negative,neutral,False
+Blinkit,6d01916a-0aa6-4879-a99d-72dc319bb9bd,Order Accuracy,neutral,negative,False
+Blinkit,6d1e6cce-6b1b-43cb-a6dd-4bfd9d50f5de,Delivery,neutral,positive,False
+Blinkit,6d77176c-4599-4ad7-a1f2-dc02e1c7d797,Delivery,neutral,negative,False
+Blinkit,6dd8ac38-3729-426e-bfa6-77f860f1c878,Delivery,neutral,negative,False
+Blinkit,6eaacf27-f649-4118-8294-c2943b21ed53,Pricing & Offers,neutral,negative,False
+Blinkit,6eb00646-03eb-4012-813e-5c44a3b4c53e,Delivery,neutral,positive,False
+Blinkit,6ef6b940-255c-4791-a61b-c92d0afcdd1d,Delivery,neutral,positive,False
+Blinkit,6f14c938-19ea-4431-8bce-ecfa01c8238b,Delivery,positive,neutral,False
+Blinkit,6f1b2289-f811-4814-aa00-ab8d4a5686d1,Customer Support,neutral,negative,False
+Blinkit,6f1f6cf3-7da9-438c-8f1a-565e91b43fff,Product Quality,negative,neutral,False
+Blinkit,6f816335-6a7a-4bd4-8ab4-0f8c9808a42c,Refunds,neutral,negative,False
+Blinkit,6f921f93-7b2b-4e11-8587-93510c256f9c,Refunds,neutral,negative,False
+Blinkit,706dacff-33bd-4c91-9e22-d5e5df969df7,Delivery,neutral,negative,False
+Blinkit,70774488-beca-46f9-816a-22ed75562c23,Delivery,neutral,negative,False
+Blinkit,70e0be4d-f85c-48f1-b7be-49f8b45bf194,Refunds,neutral,negative,False
+Blinkit,7150c5d7-f4a5-43c5-bc25-083d6e97b5a3,Pricing & Offers,neutral,negative,False
+Blinkit,719f6882-c47e-4db0-9efd-1d14de004057,Refunds,neutral,negative,False
+Blinkit,71b679ac-659d-4278-88b7-600ba226c10e,Delivery,negative,neutral,False
+Blinkit,71cd5653-a375-428b-a355-aa645f7971d7,Delivery,neutral,positive,False
+Blinkit,724a1c45-7fd9-4727-9a26-ec0a255b55f4,Delivery,positive,negative,False
+Blinkit,725915fb-eb18-42dc-8fe2-ea2241b38ac3,Delivery,neutral,positive,False
+Blinkit,72d0b2c9-3d78-4b9f-a13d-6a3a3b12c516,App Experience,neutral,positive,False
+Blinkit,73a13005-5a61-451f-af88-241b9b861b36,Pricing & Offers,neutral,negative,False
+Blinkit,73a40ada-e799-43cc-af58-36b60a0dc606,Delivery,neutral,negative,False
+Blinkit,73d17816-de93-483b-b900-df75c76a3598,Delivery,neutral,positive,False
+Blinkit,73dde4e4-e90e-4387-9af6-b1c7963d43a2,Delivery,neutral,positive,False
+Blinkit,7403a2d6-dff6-49f9-b0e7-1aece851e770,Delivery,neutral,negative,False
+Blinkit,74160261-5d1e-4a70-b4f3-2d56d8ce8637,Delivery,neutral,positive,False
+Blinkit,7523853c-edfe-4545-904b-a8ebee9b61b0,App Experience,positive,neutral,False
+Blinkit,753ba1f6-9593-4111-9f9b-48a1aff38b9c,Delivery,neutral,positive,False
+Blinkit,7554efc0-5e75-432d-8fd1-0080823b67cb,Delivery,neutral,positive,False
+Blinkit,757e74a8-f3ee-4435-aa76-8f09f9d0feb3,Refunds,negative,neutral,False
+Blinkit,75c47e49-1e60-425a-979b-17ae7d6388a0,Delivery,neutral,negative,False
+Blinkit,762b0f06-1273-4956-a29d-840244b2e32e,Delivery,neutral,positive,False
+Blinkit,76556f43-3134-4c05-969e-004079095314,Delivery,neutral,positive,False
+Blinkit,767c333a-5714-446a-8f9d-1f7598869279,Customer Support,neutral,negative,False
+Blinkit,776a733c-70f1-475c-be62-de1f4fdd7de0,App Experience,neutral,negative,False
+Blinkit,78018195-9038-47f7-aa4f-c3b21b6fb853,Delivery,positive,negative,False
+Blinkit,7847f8ad-7691-4f8b-bf32-fbdb5011352c,Delivery,neutral,negative,False
+Blinkit,78b1dafc-4fff-46c6-899c-aff2e7c67806,Refunds,positive,negative,False
+Blinkit,7999964e-85e3-4782-97fd-b13f2fe4e744,Delivery,neutral,negative,False
+Blinkit,79e71f41-85c9-4281-b2f7-721daf91a98d,Delivery,neutral,negative,False
+Blinkit,7a25546b-ed8a-442a-835a-48a2d8789a21,Delivery,positive,neutral,False
+Blinkit,7a7302ed-c8ab-4a38-8d79-57b09381f142,Delivery,neutral,negative,False
+Blinkit,7b1d8e25-c789-4078-a890-b8b95f26444e,Customer Support,positive,neutral,False
+Blinkit,7b3b6d71-a1a9-42bf-b09b-833378142350,Delivery,neutral,positive,False
+Blinkit,7b75d1f6-7154-46e9-9ce6-cb00be254e7b,App Experience,neutral,positive,False
+Blinkit,7be95e06-b58d-4c9d-b410-2d89f0dad6f7,Refunds,neutral,negative,False
+Blinkit,7c04856f-ce83-4327-98a1-68469efa4bcc,Delivery,neutral,positive,False
+Blinkit,7c61e4bb-ab23-4c7d-be8b-729f6b50568f,Delivery,positive,neutral,False
+Blinkit,7ce48c10-fc94-4e83-8295-a6b84a712f93,Delivery,neutral,negative,False
+Blinkit,7d4f2e66-5284-47eb-94ee-ac5626addb3d,Pricing & Offers,neutral,negative,False
+Blinkit,7f0976be-220a-4f6d-b596-9ffa9fd711fd,Delivery,neutral,positive,False
+Blinkit,7fdef1c9-a34d-4e7c-b811-46a8bec979f7,Delivery,negative,neutral,False
+Blinkit,800fd45e-78f2-4bed-8e55-8c092f590bca,Delivery,negative,neutral,False
+Blinkit,8011c972-cdab-4d9d-b38a-c333aeacfe3f,Delivery,neutral,negative,False
+Blinkit,80f12fed-6513-4890-9db9-4f0daff39b74,Pricing & Offers,positive,negative,False
+Blinkit,81b4196e-e5d0-4418-b78f-06931445cd16,Delivery,negative,neutral,False
+Blinkit,8208d3f9-fc69-4cf8-b281-b8ff06c7a419,Delivery,negative,neutral,False
+Blinkit,83b53861-44a6-40ce-8a69-f62f4f866e8b,Delivery,neutral,positive,False
+Blinkit,83d9a8d0-73be-42d7-88ed-db3836f5dec4,Pricing & Offers,neutral,negative,False
+Blinkit,83e3c870-93ae-494d-b735-0e2be0710813,App Experience,neutral,negative,False
+Blinkit,84016eb2-dbc3-4005-80a5-875076dd9e90,Delivery,neutral,positive,False
+Blinkit,84420e8a-d3f1-4f6a-a025-0d55b63dcb35,Delivery,neutral,positive,False
+Blinkit,84f85e1b-8a86-4410-af1d-aa75fbea3889,Delivery,negative,neutral,False
+Blinkit,85b4ca64-f219-457c-9c57-4be1b21a8ed1,Customer Support,negative,neutral,False
+Blinkit,85cda721-7e87-4a7a-97b6-2d43fd79ae82,Customer Support,positive,negative,False
+Blinkit,864ec6c7-6190-4c67-a0c2-4ab6ab9db0e5,Availability,neutral,negative,False
+Blinkit,86f3292a-0d98-4e22-a4e0-96b1afc3602a,Delivery,neutral,negative,False
+Blinkit,87141b70-3c22-406f-a0a5-8f0d6cf2f981,Delivery,positive,negative,False
+Blinkit,8732435f-c5e8-40d2-a1ba-9e9cd360d48c,Delivery,neutral,positive,False
+Blinkit,88081916-b4ab-4258-ab94-889bf9ba1ca6,Pricing & Offers,neutral,negative,False
+Blinkit,880f35ea-eeec-423d-b6c3-e4ee04680d58,Product Quality,negative,neutral,False
+Blinkit,885cb272-4fde-458c-8944-d8f78b7a4528,Delivery,positive,neutral,False
+Blinkit,889086d2-d9a4-4b78-9a54-f57e6216d5a9,Delivery,neutral,positive,False
+Blinkit,88ae5fdf-7619-4f10-9d19-ed90f4333df5,Product Quality,positive,negative,False
+Blinkit,89008450-4426-4b0d-acd7-2ccb3e5a0222,Delivery,neutral,negative,False
+Blinkit,8918c662-15da-4d53-adbf-4d84faa8690b,Delivery,neutral,negative,False
+Blinkit,8950571f-a9c5-44e1-83dc-75878f00e017,Delivery,neutral,positive,False
+Blinkit,899f88d8-290f-4eec-85cf-14eff1cfe61f,Delivery,positive,neutral,False
+Blinkit,8aa520fb-8a7c-495d-b244-ae6d6bc8d13d,Customer Support,positive,negative,False
+Blinkit,8adf018b-8841-447e-b18a-46848e1f7a30,Refunds,positive,negative,False
+Blinkit,8b4fd961-a874-4a5f-8bf9-2e8d3b0718c6,Product Quality,neutral,negative,False
+Blinkit,8bc25c46-7247-4fb1-897b-4cc32dbf5fde,Delivery,neutral,positive,False
+Blinkit,8c389e0e-3f36-4578-9669-0dcd25f86666,Delivery,neutral,negative,False
+Blinkit,8c86f763-751c-4bcf-9356-5684b7f0e4e1,Delivery,positive,neutral,False
+Blinkit,8d8fe603-d377-4197-a3f5-d23395d0e7c3,Delivery,neutral,positive,False
+Blinkit,8ddb6bda-136c-411e-b749-271fa8050146,Pricing & Offers,positive,negative,False
+Blinkit,8df6ca62-8c3f-4980-8e87-79ce6508a7ab,Delivery,neutral,positive,False
+Blinkit,8eeef3ab-048c-4dd8-a45b-8953422eaef6,Delivery,positive,neutral,False
+Blinkit,910dbb49-0b0a-4052-9345-480f2cfd4167,Delivery,neutral,positive,False
+Blinkit,9139b4d9-16c0-4e5d-922b-f866268c05e2,Pricing & Offers,positive,negative,False
+Blinkit,91ed1d13-19f9-4bde-b090-f05d860792bc,Delivery,neutral,positive,False
+Blinkit,939e8b9c-d316-4529-9c51-50bcfbc5aa3e,Delivery,neutral,positive,False
+Blinkit,94cdbca1-6082-4c85-b7b4-96b2b48dce78,Delivery,positive,negative,False
+Blinkit,9507f7ca-76fe-4085-800d-e8c0c2038e5e,Delivery,neutral,positive,False
+Blinkit,96bac812-ad53-4b74-9523-644e8a9b3278,Delivery,neutral,positive,False
+Blinkit,96e3236b-044a-42f3-85e1-58b16e5d8feb,Delivery,neutral,positive,False
+Blinkit,97bfca86-01a2-4573-a85a-d17f7299db0d,Delivery,neutral,positive,False
+Blinkit,97ede127-144c-44f6-a554-546e48c1a925,App Experience,neutral,negative,False
+Blinkit,98035f82-9e6f-4f96-9a68-0068b06127a2,Delivery,positive,negative,False
+Blinkit,9839e070-fcdb-48f6-9e72-cd5cbd568fc9,Pricing & Offers,neutral,negative,False
+Blinkit,9894f155-7f80-4511-8bd9-5231f5290cd2,Pricing & Offers,neutral,negative,False
+Blinkit,98ef2d71-fcc5-4523-9e8c-92a3160cc847,App Experience,positive,negative,False
+Blinkit,9939ad61-b69a-4ded-b95a-ad086366c1fd,Pricing & Offers,positive,negative,False
+Blinkit,99b2fb1e-55ad-431f-974e-9f29926097a3,Delivery,neutral,positive,False
+Blinkit,99f75755-8b50-473e-89a8-c2c222e329c8,Delivery,positive,negative,False
+Blinkit,9a0f169a-17a4-444a-a203-5492bb79bec6,Delivery,neutral,positive,False
+Blinkit,9a8d6f03-4bc6-471c-8d2f-42a3c673a20c,Delivery,negative,positive,False
+Blinkit,9b48c0eb-456a-4c98-94f9-e155a0aad010,Availability,neutral,negative,False
+Blinkit,9b56eaad-9109-45d4-ab7e-1662969748e2,Delivery,neutral,positive,False
+Blinkit,9bb0915d-62d4-49a8-978e-d32b898d122c,Delivery,positive,neutral,False
+Blinkit,9bb7028e-463d-4e36-9267-726472573d8e,Delivery,neutral,negative,False
+Blinkit,9bc03567-ab76-4e54-a7ff-d15e32e20fd4,Product Quality,negative,neutral,False
+Blinkit,9c2cc2fe-afb9-496e-9bab-df1bf4ac310e,Delivery,neutral,positive,False
+Blinkit,9cc57a20-8998-4fa5-b861-981ff37867a2,Delivery,neutral,positive,False
+Blinkit,9cf92416-211f-4d77-b297-eaf26119087b,Delivery,negative,neutral,False
+Blinkit,9d2e14de-2365-41b3-8d6d-5f27160840ee,Delivery,neutral,negative,False
+Blinkit,9d47d1ef-3c3a-4944-bd16-4d2502450db7,App Experience,neutral,positive,False
+Blinkit,9d757f88-4efb-4995-a417-41fe5b0fb487,Pricing & Offers,neutral,negative,False
+Blinkit,9db21acb-5fc2-489c-8b3c-6e06e056ad2f,Delivery,neutral,positive,False
+Blinkit,9df10ec6-9ecb-47bc-9888-427b7e350c03,Delivery,neutral,positive,False
+Blinkit,9df732c0-d5c9-4fbc-9280-b8a82bdab2f7,App Experience,neutral,negative,False
+Blinkit,9e5046f2-07a9-4984-858f-3797bc546a3f,Delivery,negative,neutral,False
+Blinkit,9ea6204b-ca3c-4e91-9692-ccc6f6932ad6,Pricing & Offers,neutral,negative,False
+Blinkit,9f53575b-66a9-490f-915b-0506f0274c3a,Delivery,neutral,negative,False
+Blinkit,9f553bdb-d96c-4b7c-a9d8-f1e4fe67db92,Delivery,neutral,positive,False
+Blinkit,a01a7965-75b8-4183-8bbe-6107492168c3,App Experience,positive,negative,False
+Blinkit,a02066d8-8a6a-4441-8218-c9e6b0d68e0d,Delivery,neutral,positive,False
+Blinkit,a16b7aaa-7794-4ef7-8523-bec4ff2d795c,Delivery,neutral,positive,False
+Blinkit,a1bd513e-31c8-45b1-b3b6-38a3eaebb1a4,Delivery,neutral,negative,False
+Blinkit,a1c9521a-e311-41e2-8673-490d412aa31c,Delivery,negative,neutral,False
+Blinkit,a2170cd9-e365-45c1-9c9f-d8b47f8bbec7,App Experience,positive,negative,False
+Blinkit,a318351d-74c3-4345-9e0e-34de37195662,Delivery,neutral,positive,False
+Blinkit,a5833e08-c033-4c3a-be6a-4e85550b587a,Delivery,neutral,negative,False
+Blinkit,a63cf740-4ca3-4c00-9a42-6d283490ed69,Pricing & Offers,neutral,negative,False
+Blinkit,a65261da-ec0f-404c-8ea4-be45a2580da4,Refunds,positive,negative,False
+Blinkit,a6c4e6cd-9e43-4088-ba57-c3d8a7f3bee3,App Experience,positive,negative,False
+Blinkit,a84a5f7c-0c35-47b4-af69-a552aa6c53cd,Refunds,negative,neutral,False
+Blinkit,a87b8443-1373-4876-999c-1e2ab8b77d04,Pricing & Offers,neutral,negative,False
+Blinkit,a8bb806b-e348-49bf-950f-37dc1b223a2e,App Experience,positive,negative,False
+Blinkit,aa3ba5eb-bbf9-46b8-9e1d-10e43d3949d3,Delivery,neutral,positive,False
+Blinkit,aa95d8f9-6ec7-497b-a949-c833a067c733,Pricing & Offers,neutral,negative,False
+Blinkit,ab0cbac3-ca31-40f3-8594-73443b56c3a9,Pricing & Offers,neutral,negative,False
+Blinkit,abb1144f-646a-40bd-a272-f0b2b724c4d0,Delivery,positive,neutral,False
+Blinkit,ac219c49-1ee7-47b4-bc3f-b49ee3845001,Delivery,neutral,negative,False
+Blinkit,ac51350a-db9f-47e2-b65c-9cdaeea7627a,Delivery,neutral,positive,False
+Blinkit,acbdf2d5-00d6-4f5b-8a5c-affc32e03d7b,Delivery,neutral,negative,False
+Blinkit,ad337472-fada-4383-9179-b9ba5c549d68,Delivery,neutral,positive,False
+Blinkit,ad45b783-81df-4d28-adc5-1b84c27b3885,Delivery,positive,negative,False
+Blinkit,adff672e-4df7-4519-9c28-24df022b6c6d,Pricing & Offers,positive,negative,False
+Blinkit,ae29ef42-82da-4847-b2f2-dca82debb74e,Delivery,neutral,positive,False
+Blinkit,ae8af8ab-f75e-4bb0-86fa-e8aa17a2022a,Delivery,neutral,positive,False
+Blinkit,aee16d02-3ce2-4caf-920f-8613752bf1bc,Delivery,neutral,negative,False
+Blinkit,afdea88f-687f-4615-9b7e-9583545fc38f,Customer Support,positive,negative,False
+Blinkit,b1049a98-c32d-4cd1-a41c-406148786be9,Delivery,neutral,negative,False
+Blinkit,b14b0585-c896-4147-898d-0668da03dc7b,Delivery,neutral,negative,False
+Blinkit,b161a24b-888d-4370-bfc0-aac246f83110,Customer Support,positive,neutral,False
+Blinkit,b1951f91-85a5-42ef-8fe2-988e5f7b68b0,Delivery,neutral,negative,False
+Blinkit,b2640334-7fa0-4a54-9697-f3a84970282f,Pricing & Offers,neutral,negative,False
+Blinkit,b29ea86f-ab10-46dc-bc44-0fc2b8a23fec,Delivery,negative,neutral,False
+Blinkit,b2dc2f22-01b0-41a1-9419-1e572d8762b7,Availability,neutral,negative,False
+Blinkit,b3148ae4-8c1b-49e0-a969-4011a00e0e83,Delivery,neutral,positive,False
+Blinkit,b315ddae-3ed0-49ad-94ba-378b887ca47f,Delivery,neutral,positive,False
+Blinkit,b329d046-0ca0-4007-a2d3-0d9d2f2c552b,Delivery,negative,neutral,False
+Blinkit,b34d6801-b018-40f2-a77c-7cce47184110,Delivery,positive,neutral,False
+Blinkit,b3d27001-cbd3-4eb1-a05e-d1fed73cdd22,Delivery,positive,neutral,False
+Blinkit,b47068c2-00f0-4a28-bdc3-78905037a317,Delivery,neutral,positive,False
+Blinkit,b51f82db-c6e1-4155-a1f1-79e55a9222df,Delivery,neutral,negative,False
+Blinkit,b57af862-356e-4233-a513-47ca31f436cf,Delivery,positive,neutral,False
+Blinkit,b5976f24-dfac-40b3-ba77-016d8286ce5c,Delivery,neutral,positive,False
+Blinkit,b59fb05f-3cd3-41ff-a522-02d3066fd18b,Refunds,negative,neutral,False
+Blinkit,b5aa5249-bf35-48b9-8e33-593618d49de2,Delivery,neutral,positive,False
+Blinkit,b5b84e75-4254-4c42-b166-cec3f6135d46,Delivery,positive,negative,False
+Blinkit,b64da315-8215-4112-a59a-0914bde9b027,App Experience,positive,negative,False
+Blinkit,b69c0080-6c74-461d-9355-25471df69c24,Customer Support,positive,negative,False
+Blinkit,b6e71746-95b1-4530-9eb3-b63694a4c28d,Delivery,neutral,negative,False
+Blinkit,b8590633-8f40-4e53-b806-8b7a7afbee7d,App Experience,neutral,negative,False
+Blinkit,b8c0165f-2e47-4c7a-985b-6ee8764d3a15,Delivery,neutral,positive,False
+Blinkit,b975cc51-1eca-445c-9522-50f4bc6d5c12,Delivery,neutral,negative,False
+Blinkit,b9c46ab4-c3e2-40c1-af26-c397d6cc1db2,Refunds,neutral,negative,False
+Blinkit,b9e3b929-7c23-4a46-875b-958289899c1f,Pricing & Offers,neutral,negative,False
+Blinkit,b9f84c27-d94c-4845-a96c-93ecaf17b7f1,Availability,positive,negative,False
+Blinkit,ba970996-e490-4477-bc8e-d71a362a9169,Delivery,neutral,negative,False
+Blinkit,baf39aae-2776-4604-a397-4e0afe81e1a8,Delivery,negative,neutral,False
+Blinkit,bb8823c3-711c-4e4d-88c1-18ae38b040dd,Delivery,neutral,negative,False
+Blinkit,bbb85c16-a5e3-40d8-8b71-c0d920d8bc17,App Experience,negative,positive,False
+Blinkit,bc45f329-545c-48b1-97ac-a26d17b511c7,Refunds,negative,neutral,False
+Blinkit,bc54d1f9-d5c6-4e96-bd50-2b20ac204417,Delivery,neutral,positive,False
+Blinkit,bc6cc15f-cf7e-4a21-98bf-dfed142c57e2,Delivery,neutral,positive,False
+Blinkit,bc8d947f-633d-457a-b017-10058bb15a51,Delivery,neutral,positive,False
+Blinkit,bd2cdf83-58ed-409c-ae8d-ce0109f3f956,Delivery,positive,neutral,False
+Blinkit,bd45b3f5-1482-4798-9690-9a1aa088439a,Delivery,neutral,positive,False
+Blinkit,bd49a860-46b0-4435-9705-4de3db0e22b1,Order Accuracy,negative,neutral,False
+Blinkit,bd946f92-a26c-4adb-83b3-5a5b89759ad1,Delivery,positive,negative,False
+Blinkit,be269540-aede-493c-8158-31bf969923e6,App Experience,positive,negative,False
+Blinkit,bf143f46-e4fc-4e09-9519-ec83dfc45c76,Product Quality,neutral,negative,False
+Blinkit,bf621dad-2f8f-4699-92ff-6f45f2241a84,Pricing & Offers,neutral,negative,False
+Blinkit,c03300ad-dcce-4a2c-a8f5-77c0d19e3846,Delivery,neutral,positive,False
+Blinkit,c076c14e-75d7-464e-aaa5-a64c2b12c631,Delivery,positive,neutral,False
+Blinkit,c09dd86a-5ad3-48da-ad21-2ec9f32ed721,Delivery,neutral,positive,False
+Blinkit,c0c05858-13b0-437a-9083-fc8ca2bf348d,Delivery,positive,negative,False
+Blinkit,c0e0929c-ba7f-4ed8-bdf7-8c33e0be83b8,Delivery,neutral,negative,False
+Blinkit,c14f7c1f-f6f6-46b0-81ac-33d8662f691d,Delivery,negative,neutral,False
+Blinkit,c1bb0cc2-02ac-4239-816e-b8128a3b7364,Pricing & Offers,positive,negative,False
+Blinkit,c24d81e1-1583-42a3-84eb-4a021f36c869,Delivery,neutral,positive,False
+Blinkit,c2976363-ad38-4b37-ac8c-a873ebe6f1e3,Pricing & Offers,positive,neutral,False
+Blinkit,c2ce82e3-71bc-4157-a2b7-20687010677d,Delivery,neutral,positive,False
+Blinkit,c306599e-eba3-4173-b121-f9fbc8cbb1be,Refunds,neutral,negative,False
+Blinkit,c30a8db1-cd0d-4bd8-86c7-4d725335c2c7,Delivery,neutral,negative,False
+Blinkit,c30a8db1-cd0d-4bd8-86c7-4d725335c2c7,Refunds,negative,neutral,False
+Blinkit,c43faf2e-2490-45da-b060-9ba12bf3fdcb,Availability,neutral,negative,False
+Blinkit,c4a40a57-6715-4af5-840c-b896559e0afb,Product Quality,positive,negative,False
+Blinkit,c4b38985-f8b0-4af1-bb2a-f18429f945c4,Delivery,neutral,positive,False
+Blinkit,c4bd195f-ebae-40f7-834a-6f00b38f13b4,Delivery,positive,neutral,False
+Blinkit,c561ce88-70f0-489e-bd47-3d89fa8d2b4b,Pricing & Offers,neutral,negative,False
+Blinkit,c628f83e-e5aa-4c06-8a2e-4cf7da54d0bc,App Experience,neutral,negative,False
+Blinkit,c6945a62-47d8-4594-9fbc-c684c6254af8,Delivery,neutral,positive,False
+Blinkit,c705e24f-31d7-4b21-b7da-e7765b13788d,Delivery,positive,neutral,False
+Blinkit,c780a076-bf2d-4768-9777-5f91038c2200,Delivery,positive,negative,False
+Blinkit,c7f0b6c8-e1f8-49a5-aaeb-30a78b253958,App Experience,neutral,positive,False
+Blinkit,c7ffecd8-fe78-4dba-a029-16c073ed69d0,Delivery,neutral,negative,False
+Blinkit,c806375a-0b74-44e1-a3f0-9cb84cdd0289,Refunds,negative,neutral,False
+Blinkit,c844fa8a-3c94-4b11-80e2-c648dad4b77c,Delivery,negative,neutral,False
+Blinkit,c89ebede-da46-447e-97b3-a9f1473c0fe2,Customer Support,neutral,positive,False
+Blinkit,c92695a4-95b2-4018-bff0-0047c8914b43,Delivery,positive,neutral,False
+Blinkit,ca22bbbf-4717-4e42-8f8b-d2c2fd6f08e1,Delivery,neutral,positive,False
+Blinkit,ca37f380-7988-4082-b08e-50ba5e7be109,Delivery,neutral,positive,False
+Blinkit,cb1d1008-5aa0-4d04-a126-e3dfd88a4c83,Delivery,neutral,negative,False
+Blinkit,cb858cfd-ddbb-448d-b262-78a2082e7a0e,Delivery,neutral,negative,False
+Blinkit,cc4d1282-6c71-43af-bb4a-6cc942b9e6e4,Delivery,positive,neutral,False
+Blinkit,cc65d492-6636-4eab-9fb7-e55d18e88dc8,Pricing & Offers,positive,neutral,False
+Blinkit,ccf475de-6963-45a8-9626-6f5bf1cbf5d4,Refunds,negative,neutral,False
+Blinkit,cea0f397-5a39-47c4-b8db-bc5a902ab91d,Delivery,neutral,positive,False
+Blinkit,cf2d8c98-9e11-4c54-b1fc-cf2680f380e3,Delivery,neutral,negative,False
+Blinkit,d0173ae0-cf0a-45f8-a256-091ad9b05e72,Refunds,positive,negative,False
+Blinkit,d0dddfc3-f35d-486f-9c8c-6c7313af808a,Delivery,positive,negative,False
+Blinkit,d180535a-cb9e-4bed-bbe7-4f98a24e3cb8,Delivery,neutral,negative,False
+Blinkit,d1edc958-51a7-4958-bdfc-f8c24a997b8d,Delivery,neutral,negative,False
+Blinkit,d242dde1-590a-4f7f-a24c-5e39c061ac4f,Delivery,neutral,positive,False
+Blinkit,d24a415f-86a4-44e2-9468-a060f2458459,Delivery,neutral,negative,False
+Blinkit,d2c24797-b30d-45a5-b3de-749f3e346617,App Experience,neutral,negative,False
+Blinkit,d3dcfbbb-91d4-41e8-b81e-48096ad2f14d,App Experience,positive,negative,False
+Blinkit,d454dbe1-6e9c-4c4e-8ad6-7d9c5606bf5c,Delivery,neutral,positive,False
+Blinkit,d4e49a6a-43e9-4ca0-b2f3-86e689f71fea,Delivery,positive,neutral,False
+Blinkit,d4f9a2ea-b572-482d-8033-ee0bc135432c,Delivery,neutral,negative,False
+Blinkit,d5ca6adb-3dc9-4e06-a5db-5c7f30f395ea,Pricing & Offers,negative,neutral,False
+Blinkit,d6748fa8-8d87-4095-973c-7cd5fed98226,Pricing & Offers,neutral,negative,False
+Blinkit,d7cbef22-6ef0-46b8-b171-cedafa58ae84,Delivery,neutral,positive,False
+Blinkit,d7e0ffdb-bf33-463f-aa6e-b6cbe58bbbe7,Delivery,positive,neutral,False
+Blinkit,d7f544f5-4485-4e5a-a2f7-552ee4cf959b,App Experience,positive,negative,False
+Blinkit,d8c69801-b305-44ce-8a72-b3c458ef9adf,Delivery,positive,negative,False
+Blinkit,d8f301d2-9409-4f48-a736-e4d26dfb0be5,Delivery,neutral,positive,False
+Blinkit,da06d900-6586-44f7-974d-ad2542c0cdc3,Customer Support,positive,negative,False
+Blinkit,da06d900-6586-44f7-974d-ad2542c0cdc3,Order Accuracy,neutral,negative,False
+Blinkit,da27db13-0f38-4965-8639-f21ea9ed928c,Pricing & Offers,neutral,negative,False
+Blinkit,da5c392d-2979-4dcc-a6c5-3b7afb5c893b,Delivery,positive,negative,False
+Blinkit,db11d91a-3b7b-432d-b910-2b8ba448cc3b,Pricing & Offers,positive,negative,False
+Blinkit,db75931b-8bf0-41a0-9f08-b61b7d8a5041,Product Quality,neutral,negative,False
+Blinkit,dbaa2209-84c5-4596-89ce-31e434757dc9,Delivery,neutral,positive,False
+Blinkit,dbe10f9a-6910-4f6f-ac19-3901e3e4a5bf,Delivery,positive,negative,False
+Blinkit,dd72ec5e-b89e-4424-9e2f-cc91c8c58e3e,Delivery,neutral,negative,False
+Blinkit,dd925f10-b484-4570-ae68-df46576b948d,Delivery,positive,negative,False
+Blinkit,dd925f10-b484-4570-ae68-df46576b948d,Pricing & Offers,positive,neutral,False
+Blinkit,ddcb5c75-d3f9-49b7-800a-4154f778157d,Refunds,positive,neutral,False
+Blinkit,de312690-015b-45d4-9ba8-9f62ce6ef052,Delivery,neutral,negative,False
+Blinkit,de5f5642-96d3-411f-a179-0d5bd838e2bb,Delivery,neutral,negative,False
+Blinkit,df1890b6-7b8b-4546-9a18-b6092a1d5659,Product Quality,negative,neutral,False
+Blinkit,df8bcd37-fb30-45de-8610-3a1e0fa2d8fb,Delivery,positive,negative,False
+Blinkit,dff21efd-35f2-4167-9798-791463145d3d,Delivery,neutral,positive,False
+Blinkit,e028e45c-1bba-432b-98ee-811e50c112a1,App Experience,neutral,negative,False
+Blinkit,e0791471-e371-4072-946f-7a44e4305ee0,Delivery,neutral,positive,False
+Blinkit,e09bab08-42a7-4d93-9410-e27551339c23,Delivery,negative,neutral,False
+Blinkit,e0ec3afb-bb2d-42fa-aa68-711cd1d6b392,Delivery,neutral,positive,False
+Blinkit,e2920cdf-c6e5-43fe-8f45-06d472715270,Delivery,neutral,positive,False
+Blinkit,e2b871f1-724d-4f13-bf4c-19798c5c6f23,Refunds,positive,negative,False
+Blinkit,e340488b-68e3-4fd9-85f6-16a7d771135a,Delivery,negative,neutral,False
+Blinkit,e36a6f48-5ff0-4bc9-89ab-bc5bc389cec6,Delivery,neutral,positive,False
+Blinkit,e3f9262d-68ef-45cd-9bcb-237b3d5ba940,Refunds,negative,neutral,False
+Blinkit,e4a710fb-8f70-42d3-9418-359b9d3fdff2,Delivery,neutral,negative,False
+Blinkit,e688d93f-370b-494a-be93-4ec8470f554a,Delivery,positive,neutral,False
+Blinkit,e6bff7a5-2d97-4cd4-bddf-36cfbb862dfe,Delivery,neutral,negative,False
+Blinkit,e8910c6d-5f31-408d-af16-d22edca9719f,Delivery,neutral,positive,False
+Blinkit,e9975013-d3be-45e2-9de5-9f182cd1a716,Customer Support,positive,negative,False
+Blinkit,e9b59829-2b9d-4332-b45b-22da74c6a636,Delivery,neutral,negative,False
+Blinkit,eaa4fc55-a01b-4803-b520-9a0101c43caa,Delivery,neutral,positive,False
+Blinkit,eb11a918-4a75-481e-87b4-f6da503d8c5a,App Experience,positive,negative,False
+Blinkit,eb65b8d1-0a60-4eb0-bc98-d19d358b3e75,Delivery,neutral,positive,False
+Blinkit,eb83fcfa-57a7-459f-ae87-b0d9a21889c7,Delivery,negative,neutral,False
+Blinkit,eba9362c-ab31-4a92-bf78-aecb29234c3e,App Experience,neutral,positive,False
+Blinkit,ecd4e7f4-84e0-4de5-b428-a5b52c840765,Delivery,neutral,negative,False
+Blinkit,ef3afee4-0e33-40df-86e8-ec0d8d0e2364,Pricing & Offers,positive,negative,False
+Blinkit,ef41b736-f5e4-45f7-8a78-ea6f9053e194,Pricing & Offers,neutral,negative,False
+Blinkit,ef9eaa91-262f-40e4-a371-8b74544fe9af,Delivery,neutral,positive,False
+Blinkit,efa60cd6-b088-4afb-b8f8-ce078715f591,Delivery,neutral,negative,False
+Blinkit,f0fb17bb-d991-4246-a8b1-7b699685a6cd,Delivery,neutral,negative,False
+Blinkit,f2e0a094-ef0e-47ca-a63d-5c49d51091ca,Customer Support,positive,negative,False
+Blinkit,f330d011-4687-4064-8cca-470a87619626,Pricing & Offers,neutral,negative,False
+Blinkit,f3849002-7925-4cc8-b4d6-595c377c5543,App Experience,neutral,negative,False
+Blinkit,f471fd30-ce1a-4d80-be54-ffea40106301,Pricing & Offers,neutral,positive,False
+Blinkit,f5a8e722-0c72-4bfa-9311-19294b6e4ded,Delivery,neutral,positive,False
+Blinkit,f5c429e0-99bb-4e34-be39-7cae2297ff1a,Delivery,neutral,negative,False
+Blinkit,f620d394-6820-4a3b-be2d-75b5c1f9f882,Pricing & Offers,negative,neutral,False
+Blinkit,f64910d0-5aa9-4eae-8aeb-6a1c48bac22e,App Experience,positive,negative,False
+Blinkit,f6af4e2a-54bf-4e89-a618-74c814869cfd,Delivery,neutral,positive,False
+Blinkit,f77d2348-0959-4090-8ae5-8e619b267142,Refunds,positive,negative,False
+Blinkit,f810bdc2-6a65-4319-9975-c7a1a0a813fd,Pricing & Offers,neutral,negative,False
+Blinkit,f8a530c2-183f-43f2-ad3b-65f19c6be88f,Pricing & Offers,neutral,negative,False
+Blinkit,f9b7395b-d763-4bdc-8453-7847e8866ebc,Refunds,neutral,negative,False
+Blinkit,fa54ee8e-0e18-424e-ae4c-a1404e2809ee,Delivery,negative,neutral,False
+Blinkit,fab8bc68-7ed3-40dd-9bfa-3b60f080aee9,Delivery,neutral,positive,False
+Blinkit,fb37df41-8b25-41c3-84ba-9003ff6c791e,Delivery,neutral,positive,False
+Blinkit,fb91e6f2-75a1-4300-bf52-303ef38da0c4,Delivery,positive,neutral,False
+Blinkit,fc645cac-16a5-406f-b2ca-7ad830a8994f,Pricing & Offers,neutral,negative,False
+Blinkit,fca4c98b-171c-4051-aaf6-f4c88143ee3b,Delivery,negative,neutral,False
+Blinkit,fcabc467-6c91-45b7-a9c6-b8edf2227eac,Delivery,neutral,positive,False
+Blinkit,fd11aaf2-2c9b-40ca-8c42-bd009acba6b0,Pricing & Offers,neutral,negative,False
+Blinkit,fd555598-3ac3-40c6-b6dc-0a74a602f019,Delivery,neutral,negative,False
+Blinkit,fe655dd9-7cff-477c-ac86-38bac012756d,Delivery,neutral,negative,False
+Blinkit,fea3759a-35ac-43f7-8239-bcb412eff548,Customer Support,neutral,negative,False
+Blinkit,fec89fd7-8a26-4a99-8393-e99405323673,Refunds,negative,neutral,False
+Blinkit,ff19c203-f229-44e6-a6a3-a0d7c02491fd,Delivery,neutral,positive,False
+Blinkit,fff4ccff-eb4c-42de-ad9e-250ab9a0b475,Delivery,neutral,positive,False
+Instamart,00b85f9a-f20a-4f76-9894-c0ca4158e04b,Customer Support,positive,neutral,False
+Instamart,00b85f9a-f20a-4f76-9894-c0ca4158e04b,Delivery,neutral,positive,False
+Instamart,01856c5d-27c3-4759-a50b-7b2b5d118836,Delivery,neutral,negative,False
+Instamart,01ba1e25-c2ab-4a2d-8daf-6bb469328897,App Experience,positive,negative,False
+Instamart,01c8d58b-2393-4f24-93e7-8303be14c2e1,Delivery,neutral,positive,False
+Instamart,02104fca-aaeb-4e67-ba4f-f389968a34d7,Delivery,neutral,positive,False
+Instamart,02107bbf-9595-4438-850d-55c29f284cd3,Delivery,positive,neutral,False
+Instamart,0304f8bc-2b5e-4735-b28c-61018e517622,App Experience,positive,negative,False
+Instamart,03e9c8d4-2cba-4ec3-ac6c-fd1488ddc54c,Product Quality,positive,neutral,False
+Instamart,0420cd03-4b51-461a-9115-736cdcffb58c,Delivery,neutral,positive,False
+Instamart,045a1392-3e3e-4f06-b1ab-d29a9d737d12,Availability,neutral,negative,False
+Instamart,04ab1537-21a2-4a49-9c79-d1097ea92354,Delivery,neutral,negative,False
+Instamart,050d20e2-feb5-4c9a-a611-f4bc28984646,Delivery,neutral,positive,False
+Instamart,05c335e9-d0c9-46fd-ad74-5f7b386c5ebd,Delivery,neutral,positive,False
+Instamart,06162afa-bd3b-489f-a460-233aa685ce7f,Pricing & Offers,positive,neutral,False
+Instamart,0659e507-01b5-46f7-8b2b-0aca6ba490fe,Delivery,negative,neutral,False
+Instamart,0659e507-01b5-46f7-8b2b-0aca6ba490fe,Pricing & Offers,neutral,negative,False
+Instamart,069e53d7-2180-4e38-99f9-a174bbe0cf98,App Experience,neutral,negative,False
+Instamart,06e47128-f1ca-4fb1-b818-b81e246fcd3e,Delivery,neutral,negative,False
+Instamart,0780ec4d-6b73-46a6-8c34-da7422bbf9e0,Delivery,positive,negative,False
+Instamart,07c78a13-9bc2-47f7-8484-b1311fdaaeff,Delivery,positive,negative,False
+Instamart,0827f7b4-fdad-4d4b-910f-c53f152e42ab,Availability,neutral,negative,False
+Instamart,088c6731-4201-48c1-8a9d-68aee8243f24,App Experience,neutral,negative,False
+Instamart,08e16e0c-1932-41ec-b3b9-62a2d41e506e,App Experience,negative,neutral,False
+Instamart,0914d4da-2043-4e28-af99-f035cf5cd1e5,Availability,positive,negative,False
+Instamart,0947bb40-0689-42ea-a8c7-3319f7e6d3e4,Delivery,neutral,negative,False
+Instamart,095b5e65-7867-4616-9b51-51d55448f086,Delivery,neutral,negative,False
+Instamart,0abc3f9e-31ca-43c5-85ce-028ba9d3d8dc,Delivery,neutral,negative,False
+Instamart,0b4e7df7-56e7-4049-a07a-8dfa721c15b0,Delivery,neutral,negative,False
+Instamart,0b75941f-d7c9-4d9c-aa61-1c267c9541aa,Delivery,positive,neutral,False
+Instamart,0d7137d6-6d24-4546-b5fd-f75d77bf6b59,Delivery,neutral,negative,False
+Instamart,0e9fa514-acb9-46d5-9d75-1898a549e61d,Delivery,positive,negative,False
+Instamart,10624119-ac32-4993-9b21-92985cc20234,App Experience,positive,negative,False
+Instamart,10ebce82-fae3-40fa-8315-0806af515786,App Experience,neutral,positive,False
+Instamart,11322ef3-93c0-4a9d-a03c-918d759a9949,Pricing & Offers,positive,neutral,False
+Instamart,118b0b26-4803-4b21-b845-bcf7966bd8cf,Delivery,neutral,positive,False
+Instamart,126ce654-6caf-4504-97a7-54cacd073659,App Experience,positive,negative,False
+Instamart,1289969e-80a2-4a4e-8e3f-bb2df041d490,Pricing & Offers,positive,neutral,False
+Instamart,12f952dc-20a2-41bb-b67a-a3be30f83761,Delivery,neutral,positive,False
+Instamart,1326fae7-2d1d-438e-957a-7b1aeb763414,Pricing & Offers,negative,positive,False
+Instamart,135965c7-05e7-4184-b9cb-39e8c7802582,Delivery,positive,neutral,False
+Instamart,1471183c-cf9b-4916-bfb5-b9ae0c159d6e,Delivery,neutral,negative,False
+Instamart,14e71628-44d1-4370-9b25-bc9c40e9fa6e,Delivery,neutral,negative,False
+Instamart,162cb46c-c6eb-42b7-809c-99a24d5d8873,Pricing & Offers,positive,negative,False
+Instamart,16ba1342-43e6-4909-89be-8f3c68c26b99,Delivery,neutral,positive,False
+Instamart,170c6672-1194-46d7-b01f-f75558ecb3cc,Customer Support,neutral,negative,False
+Instamart,17c0c931-993c-476f-9460-e12557fcaff4,Availability,neutral,negative,False
+Instamart,17fe484e-064f-4f02-9ed2-4565554d7dcb,Delivery,neutral,positive,False
+Instamart,18279195-f534-4639-908f-0b0b2111b07d,Delivery,positive,neutral,False
+Instamart,1838e958-1d4a-4412-8c6e-a8243b50502f,Delivery,negative,neutral,False
+Instamart,19663012-ba99-4191-98c8-8a6699f79b70,App Experience,positive,neutral,False
+Instamart,19663012-ba99-4191-98c8-8a6699f79b70,Customer Support,positive,negative,False
+Instamart,1b00aa37-35a7-45e3-a020-0bf677ade929,App Experience,positive,neutral,False
+Instamart,1bfe6ca6-27d2-4728-89d1-e4a5c753d95d,App Experience,positive,negative,False
+Instamart,1d5f032e-289e-438a-babe-ef633b0b73ed,Product Quality,positive,negative,False
+Instamart,1e2c19a9-eba7-45ca-a0e1-f76b0b29de3a,Delivery,neutral,negative,False
+Instamart,1e337a91-c29a-4502-a87d-5ee1bea776c7,Delivery,negative,positive,False
+Instamart,1f268e51-e649-4a95-97e4-b1798eaeb862,Pricing & Offers,positive,neutral,False
+Instamart,1f8a6413-60de-4735-bf99-333c6f233983,Customer Support,neutral,positive,False
+Instamart,20063ac4-3f1e-4a43-bcd5-4869b36bc0ce,Delivery,neutral,negative,False
+Instamart,21696373-d110-4ea4-ba57-e36dd6128d3f,Pricing & Offers,negative,positive,False
+Instamart,216a7e1c-5f99-44aa-ae27-6d1325178b45,App Experience,neutral,positive,False
+Instamart,226f0997-38a7-4f45-bd92-9be1e97065e0,Pricing & Offers,positive,negative,False
+Instamart,22874b30-358f-478f-8347-ad708ed829af,Delivery,neutral,negative,False
+Instamart,2313b840-b40a-47f6-98e6-4c605331cf94,App Experience,neutral,negative,False
+Instamart,2336e0aa-b004-40e2-b87a-477f2a38aacc,App Experience,neutral,negative,False
+Instamart,2351efbe-51c3-4459-a772-ba63d60737fa,Delivery,neutral,negative,False
+Instamart,248be8bc-1be0-47c9-87ae-128ef1a71920,Delivery,positive,neutral,False
+Instamart,249f2e9b-5bda-43ba-9d48-aba1008ee6e8,Delivery,negative,neutral,False
+Instamart,279ca04c-5122-4cdb-8565-ce107f725ded,Delivery,neutral,positive,False
+Instamart,285c81f0-30d5-4c05-a114-5dffcae5cdb8,Delivery,neutral,positive,False
+Instamart,28ab37eb-bba8-4817-b21f-0f4f51b6f343,Refunds,neutral,negative,False
+Instamart,28db7832-c3d6-4d3b-be9f-01490c91fd29,Pricing & Offers,positive,neutral,False
+Instamart,28f5d7e5-3a80-4cdf-a99e-8fc42564dbe7,Customer Support,positive,negative,False
+Instamart,28fe0828-82b4-4d64-ba42-20243d874ef7,Delivery,neutral,negative,False
+Instamart,299467d8-3bb7-43a6-b34c-0d4fcafae191,Refunds,neutral,negative,False
+Instamart,29b6398c-8f16-4d2d-a2b3-8e93bf55f2fc,Delivery,positive,neutral,False
+Instamart,2ada6362-380a-4a46-8006-216c02affa18,Pricing & Offers,positive,neutral,False
+Instamart,2bda87f6-5015-4fa9-8d1b-5b370c43386b,Delivery,positive,negative,False
+Instamart,2d5cb085-830c-46f9-858f-28ee48c2cc28,Pricing & Offers,positive,neutral,False
+Instamart,2d605d22-991f-4e8c-9519-4fd395c3a1a7,Delivery,neutral,positive,False
+Instamart,2dbff468-7624-4e4f-b138-a30f1395cb74,Delivery,neutral,negative,False
+Instamart,2e971a16-5e67-4353-be7c-6e6f1e55f9f5,App Experience,positive,negative,False
+Instamart,2f124998-91a2-416d-b4d3-12ce4223b056,Pricing & Offers,positive,negative,False
+Instamart,2ff2a62d-898f-436c-bb09-ef66ba803185,Pricing & Offers,neutral,negative,False
+Instamart,3045072d-89f2-4384-9edc-9b79daadd705,Refunds,positive,neutral,False
+Instamart,31024ef9-9c3f-4b8e-aa5a-d37638545c88,App Experience,neutral,negative,False
+Instamart,322393a0-f225-49c7-8751-bbcafba62cc7,Pricing & Offers,positive,negative,False
+Instamart,3223efd9-c755-44e1-83e4-3c94040853e9,Pricing & Offers,positive,negative,False
+Instamart,33bb9b6b-3252-414a-9dfc-adb7a9e492e8,App Experience,positive,negative,False
+Instamart,33c40b3e-0511-4c07-b442-44aa9c3dcee7,Pricing & Offers,neutral,negative,False
+Instamart,34e78f07-b87b-40de-be6d-6fa23055009e,Delivery,positive,negative,False
+Instamart,3565ec05-30af-46fd-80fe-24bbcd9c016d,Delivery,positive,neutral,False
+Instamart,3596be77-b158-4b09-8565-35b7f7602554,Refunds,negative,neutral,False
+Instamart,37dc6b97-dad0-43f7-9319-54f37cc03614,App Experience,positive,negative,False
+Instamart,395625fb-d57e-4cda-a5df-b53bd39def49,Delivery,positive,negative,False
+Instamart,39a3a676-67f5-4e83-9ebe-07a023fadedb,Delivery,positive,negative,False
+Instamart,3a196e15-c6d5-4ad1-9021-ba4fb680f8cd,Customer Support,positive,neutral,False
+Instamart,3aec86a2-fa5e-4e14-a57d-15139fd95441,Pricing & Offers,neutral,positive,False
+Instamart,3b38b6fe-27d6-4b96-9bb1-b28e8e010b38,Delivery,negative,positive,False
+Instamart,3b38b6fe-27d6-4b96-9bb1-b28e8e010b38,Product Quality,negative,positive,False
+Instamart,3b63ce1a-7ecd-4fac-82c0-bb839580d3d8,Customer Support,positive,negative,False
+Instamart,3bd99da0-8c9e-4e48-853a-326e42755512,Pricing & Offers,positive,negative,False
+Instamart,3c2ce6de-b9c1-463d-8708-4f5bb72f8155,Delivery,positive,neutral,False
+Instamart,3c4fa67e-6586-4123-b340-c2b6312a7a15,Delivery,positive,neutral,False
+Instamart,3efb9f76-4002-4f69-afd2-89afd9c33147,Refunds,neutral,negative,False
+Instamart,3feabfc2-582a-43c6-800c-f70beb063377,Delivery,positive,negative,False
+Instamart,40017fd5-ed41-41ea-ae70-126d397702ad,App Experience,negative,positive,False
+Instamart,414cce7b-770f-4189-88fa-fd8a09c8a384,Delivery,neutral,negative,False
+Instamart,43f8f6fa-34c0-4310-bcac-8c863676a8f8,Delivery,positive,negative,False
+Instamart,443514da-6ae4-4b0d-9d0c-7375fcb67f16,Delivery,positive,neutral,False
+Instamart,45cd730a-6aad-4e5c-bf92-b92d7e56635d,Delivery,negative,neutral,False
+Instamart,46730ba9-9cad-44e8-a294-9dfd2099efda,Pricing & Offers,neutral,negative,False
+Instamart,4722e0a2-c447-466a-97a3-8ec7a613192a,App Experience,neutral,negative,False
+Instamart,474bc3ed-8b93-454b-af55-9274f4f93403,App Experience,positive,negative,False
+Instamart,48ef753a-4776-463a-b9e1-472d7acb1d4c,Refunds,neutral,negative,False
+Instamart,494c9b0c-b764-4f1a-bcf2-9855a53066f3,Product Quality,negative,neutral,False
+Instamart,4a058a39-c270-4d78-8be2-d17b913bcc45,App Experience,neutral,negative,False
+Instamart,4abbcd4f-daf3-4f32-b380-1991a5eade88,Delivery,neutral,negative,False
+Instamart,4becf8fa-1922-448c-91d6-5bd0f19ed1c3,Delivery,negative,neutral,False
+Instamart,4bfd3ecd-af7b-46f0-848c-f95934b93c9f,Delivery,neutral,negative,False
+Instamart,4db234da-2d32-4c71-8b0c-5f9958900542,Customer Support,positive,negative,False
+Instamart,4db234da-2d32-4c71-8b0c-5f9958900542,Refunds,negative,neutral,False
+Instamart,4e91f233-111c-485e-bb25-df1554ecb1a9,Delivery,neutral,positive,False
+Instamart,4ef1457f-e5cc-4671-a569-15960624363d,Delivery,neutral,negative,False
+Instamart,50734465-c6ed-4c44-b72d-67143dae8492,Delivery,neutral,positive,False
+Instamart,50a52428-92a1-4033-8a04-23f857d4c25e,Pricing & Offers,neutral,negative,False
+Instamart,50b18901-04a0-441c-a738-44cc2ba4469f,Pricing & Offers,neutral,positive,False
+Instamart,51924c3f-2c06-445a-bdcb-6e6451a4a0f4,App Experience,positive,negative,False
+Instamart,54654157-6ea1-4472-8d05-af6314d45b9f,Customer Support,positive,negative,False
+Instamart,5524459e-cb5a-4b7a-8a6f-ee95ef26dacf,Delivery,neutral,positive,False
+Instamart,55f1cae8-34ef-48b4-b1c5-2291fd8130c3,App Experience,neutral,negative,False
+Instamart,5659e62e-77d6-4cca-ba31-6bd095b126f4,App Experience,neutral,negative,False
+Instamart,5701ea85-5d5e-4887-9619-3065f1651014,App Experience,neutral,negative,False
+Instamart,57d3ec5b-0564-404d-8248-e3944f945d3b,App Experience,positive,negative,False
+Instamart,58131991-7cd3-46f1-9dd7-5b50b1b65237,Pricing & Offers,positive,neutral,False
+Instamart,58183390-6633-4180-8a80-56432dd89be8,App Experience,neutral,negative,False
+Instamart,588d1ddd-c1da-48f9-b6d2-e785cbf1c6a3,Delivery,neutral,positive,False
+Instamart,595e71f1-9ab8-4185-a724-a9323b113aa3,Refunds,neutral,negative,False
+Instamart,597919f3-2436-48d7-b74d-c2a33255be3c,Pricing & Offers,positive,neutral,False
+Instamart,5b5501cc-1f2f-4863-a907-0b98106ff953,Refunds,neutral,negative,False
+Instamart,5b6fddb8-e767-4b07-a56e-203495fb74b7,Pricing & Offers,neutral,positive,False
+Instamart,5c73b528-1460-4598-9952-ea2d2caab654,App Experience,neutral,negative,False
+Instamart,5c8efdc1-b204-4524-a52a-fb0b6bb6b015,Delivery,positive,neutral,False
+Instamart,5e202fe1-e709-4050-9d21-a075c61f7f54,Delivery,neutral,negative,False
+Instamart,5ec3119d-1bae-4352-85c2-d713c382b6a3,Delivery,neutral,negative,False
+Instamart,5f8635a2-ac04-49cd-995f-bd0d0415b85a,Pricing & Offers,positive,negative,False
+Instamart,5ffe7788-b0c2-4532-855c-8aade2e3a4fd,Delivery,neutral,positive,False
+Instamart,6048a5d8-dca0-4db6-aa94-a6a7181363ce,Delivery,neutral,positive,False
+Instamart,61d74302-d63d-46d6-a093-f8cbc3dd6f5d,Delivery,positive,negative,False
+Instamart,61dd1899-e29a-4909-a2c5-9071999bd8bc,Delivery,neutral,positive,False
+Instamart,625a74bd-5bbe-42e0-ae0e-cfd2f3c433b9,Delivery,neutral,positive,False
+Instamart,6272a4fd-50db-4744-99fb-da6d9d392142,Pricing & Offers,neutral,negative,False
+Instamart,63bf7538-b72b-4a54-82db-5de379d1489e,Order Accuracy,negative,neutral,False
+Instamart,63c51e25-7922-475c-b79e-e1da709e0f62,Delivery,neutral,negative,False
+Instamart,648cf762-984d-454d-9316-c9a1b8cfec8f,Delivery,neutral,negative,False
+Instamart,64b6d997-4430-456a-a951-1a86e092c190,Delivery,positive,negative,False
+Instamart,64c2b4d8-fd8f-462b-8f23-cae85eeade6a,Pricing & Offers,positive,negative,False
+Instamart,64f46262-cada-4330-a249-03ad96e134cd,Pricing & Offers,neutral,negative,False
+Instamart,65156320-d3b9-4881-8d41-83a80c1c3d09,Delivery,neutral,negative,False
+Instamart,651a2284-13ba-47af-9076-d9134ce28e63,Delivery,neutral,positive,False
+Instamart,661df631-0a1c-48d2-af74-b7cbd81deb35,App Experience,positive,negative,False
+Instamart,66336e26-e082-4b9c-8443-6da47feeb065,Delivery,neutral,negative,False
+Instamart,6723a979-fc80-4f19-a9e0-c9d22b667b85,Delivery,positive,neutral,False
+Instamart,6936c5ea-9ea1-4324-848a-47ae0b8b1de1,Delivery,positive,neutral,False
+Instamart,69729d4a-0814-4cb8-92f8-579d382c469e,Delivery,positive,negative,False
+Instamart,6a6256f2-95d4-47d9-bd69-c62be0da47eb,App Experience,neutral,negative,False
+Instamart,6a96732d-e0d2-447e-b27a-6755828b6a9d,Delivery,positive,negative,False
+Instamart,6a98f57d-1027-4071-8296-965915977e3a,Pricing & Offers,positive,neutral,False
+Instamart,6c1663ea-c9ae-45c6-8542-30ae9f30e98b,Delivery,positive,neutral,False
+Instamart,6c5557ab-088e-4bde-bb26-5e3754a5ce56,Delivery,neutral,positive,False
+Instamart,6d291238-ae99-42a3-a0fa-ae8cf852cc45,Delivery,positive,negative,False
+Instamart,6e6ce126-40c3-48cc-8cef-5dc0eedc0b90,Delivery,positive,neutral,False
+Instamart,707f79ee-a5e6-4979-b63c-8fd5c2f9d282,App Experience,positive,negative,False
+Instamart,71839f66-5835-41fb-a022-a68ed8e92cdb,Delivery,positive,negative,False
+Instamart,72869e1b-e6b8-4e62-b656-d5b5bc676846,App Experience,positive,negative,False
+Instamart,73b4d2cf-a6c7-43d4-8bf8-56e1f8129fbd,App Experience,neutral,negative,False
+Instamart,740dc752-d8cd-468e-90d1-cfd38f993d2d,Pricing & Offers,neutral,negative,False
+Instamart,752a4900-14c0-4f62-9da8-3162f9a95172,Refunds,neutral,negative,False
+Instamart,753b9677-c2f0-4ba8-84c5-af078550bc6b,App Experience,neutral,negative,False
+Instamart,75afb65b-145f-4c08-ad65-0a9516513b1c,Refunds,positive,negative,False
+Instamart,763afefd-9a7f-4b67-ae75-1f93ddb3ee00,App Experience,positive,negative,False
+Instamart,763afefd-9a7f-4b67-ae75-1f93ddb3ee00,Delivery,positive,neutral,False
+Instamart,7686a94e-dea1-467b-b6f5-e0ab0ad69d21,Delivery,positive,negative,False
+Instamart,7686a94e-dea1-467b-b6f5-e0ab0ad69d21,Refunds,neutral,negative,False
+Instamart,76c8d148-ace5-451b-a64e-d595be725672,App Experience,neutral,negative,False
+Instamart,76d8f3d9-c2fa-4997-89c6-7398b87be12c,Pricing & Offers,neutral,positive,False
+Instamart,77fe3b21-5c60-4f7d-ac0a-cacb57df88c1,Delivery,neutral,positive,False
+Instamart,78a2473e-fb52-4f5c-ae47-90c4ff0999e5,Delivery,neutral,positive,False
+Instamart,78d97467-f28f-44f2-b116-31f76056743a,App Experience,positive,negative,False
+Instamart,78f6bb21-701f-4089-93b1-aa56ef7c1a2a,Delivery,neutral,negative,False
+Instamart,797912ee-3955-4e4a-bc1c-e104de795f64,Delivery,positive,neutral,False
+Instamart,79c5db99-d09a-438e-b89d-7dfaf928f284,App Experience,positive,negative,False
+Instamart,79c9b13d-3de8-411e-8b33-1ea456359de8,Pricing & Offers,negative,neutral,False
+Instamart,7a567ed5-89c8-46b5-a632-4b97b83671fc,App Experience,neutral,negative,False
+Instamart,7a586170-8524-4689-8da0-20ccb4422b4c,Refunds,positive,negative,False
+Instamart,7a6b9354-719c-46b3-a80f-13a238d63416,App Experience,positive,negative,False
+Instamart,7b39c9b7-05fa-4709-b4f9-57d8ae3a8015,Delivery,neutral,negative,False
+Instamart,7bc417d2-fa8a-461b-b165-ca1931942707,Delivery,positive,negative,False
+Instamart,7c891e9b-6e1b-4642-8922-bb637fef9553,App Experience,neutral,negative,False
+Instamart,7e9a4938-e1d1-4447-80bc-68bf266dc79e,Delivery,neutral,negative,False
+Instamart,7f5700a6-d567-450c-b0e6-c947512f428c,App Experience,neutral,negative,False
+Instamart,80246814-cab4-4b35-80f3-c7ff7b890eda,Customer Support,positive,negative,False
+Instamart,804521fb-5514-4b6e-858b-5fff98f5fc4e,Delivery,neutral,positive,False
+Instamart,8355fee8-8e2c-4bef-9dbb-2716be6a5717,Delivery,neutral,positive,False
+Instamart,83a3b295-93eb-440b-a21b-f39cf25f8955,Pricing & Offers,neutral,positive,False
+Instamart,855fe1d7-6542-45e3-a5f4-63ee13214b5b,Delivery,positive,neutral,False
+Instamart,85b07e71-b78c-49a3-9f4a-2df986a399d2,App Experience,neutral,negative,False
+Instamart,85df2fa7-2645-4e43-8774-dae36509c48c,Delivery,positive,negative,False
+Instamart,870dc38e-78d0-4b9c-bf96-108040419c1d,Delivery,neutral,positive,False
+Instamart,8720011a-129f-431c-ad31-4793f03e5c21,Pricing & Offers,positive,negative,False
+Instamart,878a5510-90e9-4a7c-9d99-b683c5ced836,Order Accuracy,negative,neutral,False
+Instamart,87db8241-a655-4aec-8bc1-a871419261b7,Delivery,neutral,positive,False
+Instamart,899339ff-ec09-42b0-8e7a-0f1857647b66,Availability,neutral,negative,False
+Instamart,899339ff-ec09-42b0-8e7a-0f1857647b66,Delivery,neutral,negative,False
+Instamart,8aac8b70-2c5c-4761-a2ad-a08762528301,Delivery,neutral,negative,False
+Instamart,8aea70c7-0f9d-4a0d-af0a-4514e7b59427,Pricing & Offers,neutral,negative,False
+Instamart,8c3b6eb9-fa40-45ae-b6af-9c04f3927896,App Experience,neutral,negative,False
+Instamart,8cf14491-15af-4fda-9f9a-9e950be26361,Delivery,neutral,positive,False
+Instamart,8d14187d-6745-47f2-a22c-18948754b315,Customer Support,positive,negative,False
+Instamart,8d2e10a4-48b1-4cc9-aafa-6adec43c7d30,Delivery,neutral,negative,False
+Instamart,8ebbd935-fc33-4a34-b987-af4a5df74a8a,App Experience,neutral,negative,False
+Instamart,8f40a199-5d86-4c4a-a983-c93feda18e3e,Delivery,neutral,positive,False
+Instamart,8fafe30c-ce27-4cfe-8dda-47b55f8d6fd2,Delivery,neutral,negative,False
+Instamart,8fbadb43-0086-4ae7-b4c4-b46a34f8dd56,Delivery,neutral,negative,False
+Instamart,8ff344b2-822f-488d-bbc9-21583142c8b5,Pricing & Offers,neutral,negative,False
+Instamart,9038baf9-7da6-403a-8713-ecba00eac5e6,Delivery,neutral,positive,False
+Instamart,90a1d0d2-6dd8-4cd8-81bf-005094d04f1f,Delivery,negative,neutral,False
+Instamart,9244a7aa-2eec-4b69-a20f-a48a9bad7950,Refunds,neutral,negative,False
+Instamart,926ca332-3043-4499-ac42-3a499b427896,Delivery,neutral,positive,False
+Instamart,92fea348-d840-47d4-8154-b4b1dc5ea061,Refunds,neutral,negative,False
+Instamart,94e9a9c8-e262-4b1b-8246-9851d8891ee3,App Experience,neutral,positive,False
+Instamart,9671a511-fc5a-411e-8ecd-feb84b0cb4ca,Delivery,neutral,positive,False
+Instamart,967fc5fb-813f-4097-b5fb-d79c10b3f562,Delivery,positive,neutral,False
+Instamart,969b2dd7-0a72-4dae-af55-f633ac8dd83d,App Experience,negative,positive,False
+Instamart,97368835-1eaf-4079-974e-e320fc5f4f7b,Product Quality,negative,neutral,False
+Instamart,9813cd85-847a-414e-8953-acd8eb624370,Pricing & Offers,neutral,positive,False
+Instamart,9866b353-fe90-43df-84ca-60940b80c916,Delivery,neutral,negative,False
+Instamart,99249b51-8ab7-4268-8d32-6c8f236183c8,Delivery,positive,negative,False
+Instamart,9a33d265-0a0d-4fd4-8207-2aae3e3d3262,Delivery,positive,neutral,False
+Instamart,9aba86d1-8c3d-40bc-9fdb-b29ef9a5ae45,Delivery,neutral,positive,False
+Instamart,9b63766d-0139-4622-86a2-639d84346015,Pricing & Offers,positive,neutral,False
+Instamart,9c7ccc82-85cd-48ec-8618-39e12b03da18,Delivery,positive,neutral,False
+Instamart,9c971b57-74fd-4562-b328-76eb3a2bad60,App Experience,neutral,negative,False
+Instamart,9cd2291f-b5d8-4f4c-9673-effb013f13c2,Pricing & Offers,neutral,negative,False
+Instamart,9d8a28a2-b89b-4470-9f52-b2da45d89be3,Order Accuracy,positive,negative,False
+Instamart,9d8a28a2-b89b-4470-9f52-b2da45d89be3,Refunds,positive,neutral,False
+Instamart,a0189833-4658-4b18-8223-b1226be0d8f0,Delivery,neutral,positive,False
+Instamart,a1432265-73ef-4326-93d9-b093400d02f9,App Experience,neutral,negative,False
+Instamart,a164f409-f0ff-47bf-9f1e-b6080fdbf5e1,Refunds,positive,negative,False
+Instamart,a1a3406f-2c0a-4add-8e9e-1d553b7fd6ca,App Experience,positive,negative,False
+Instamart,a1cf3349-4222-46db-9fa5-a9be8bc16dc1,Delivery,positive,neutral,False
+Instamart,a312863e-a5a3-4173-9da0-5d1bfb855408,Pricing & Offers,neutral,negative,False
+Instamart,a32c8fc6-4177-461e-8955-b537246195aa,App Experience,positive,negative,False
+Instamart,a38636fe-032d-4041-8427-880454e80339,Delivery,neutral,negative,False
+Instamart,a3d18aba-ab84-42c4-8006-f8542f45c9e8,App Experience,neutral,negative,False
+Instamart,a53c3801-d08e-406a-8068-6516d8336333,Delivery,neutral,negative,False
+Instamart,a63cd1da-6241-4bf1-9603-93dedad9b9a5,Delivery,neutral,negative,False
+Instamart,a66febcd-f3de-4ec6-965a-c08ae2e5b624,Delivery,negative,neutral,False
+Instamart,a6c24026-780f-41d9-8ed8-7193a53c47bf,Delivery,neutral,positive,False
+Instamart,a6e49667-7dac-4806-82f3-2f354f9d9e31,Customer Support,positive,negative,False
+Instamart,a6e49667-7dac-4806-82f3-2f354f9d9e31,Order Accuracy,negative,neutral,False
+Instamart,a6e7805d-6b59-48a5-9548-1a4c90562b74,Product Quality,negative,positive,False
+Instamart,a6fc05ee-6267-4785-a323-19a99656dd8e,App Experience,positive,negative,False
+Instamart,a74c5c5e-9a4c-4fc1-a649-2f3ac0083f1a,Delivery,neutral,positive,False
+Instamart,a8fcb893-36bf-434d-8033-a6e19904d356,Pricing & Offers,neutral,negative,False
+Instamart,a9005af8-57d6-4f25-af76-c60b24f53bdd,Availability,negative,neutral,False
+Instamart,aa0c5eb0-42c6-494e-b3ae-2a02c14bf6fa,App Experience,negative,neutral,False
+Instamart,aa2413f8-d098-46b8-b601-6e086a7f401b,Delivery,neutral,negative,False
+Instamart,aa4aadee-14d1-41a1-8a10-5ef2c1e57580,Delivery,neutral,negative,False
+Instamart,ab2e5f96-481f-4513-bf29-c6334562b324,App Experience,positive,neutral,False
+Instamart,abf3409f-889b-4bb1-8703-4246403fe656,App Experience,neutral,negative,False
+Instamart,ac62e639-09fb-42f3-a65a-3f35c63c57a6,Delivery,neutral,negative,False
+Instamart,acaa7e11-048e-4ccf-8c58-87746441f321,App Experience,neutral,negative,False
+Instamart,adf8a935-bcb1-485a-a455-88df71252818,App Experience,neutral,negative,False
+Instamart,ae2e8c96-c8c7-4fcf-9cac-e0eaa71155ed,Pricing & Offers,positive,neutral,False
+Instamart,ae904ecb-3ea0-4641-8556-63950e3da548,Customer Support,positive,neutral,False
+Instamart,af057e89-3f73-4e6e-a865-78563af8d463,Refunds,positive,neutral,False
+Instamart,b02f3094-b5fb-49ae-8a7c-b6c41ae86b17,Delivery,neutral,positive,False
+Instamart,b16249dc-2dfa-4c10-ad06-22ba841f5001,App Experience,positive,negative,False
+Instamart,b1a316af-1c57-4d94-88eb-11c6bc09961b,Pricing & Offers,neutral,negative,False
+Instamart,b3391ee4-acad-4cf0-9aa2-22e5b2d2b229,Refunds,positive,negative,False
+Instamart,b415d01f-64d2-49da-902c-7a3814ffa8d8,Availability,neutral,negative,False
+Instamart,b43b4659-cd1d-4a3c-a24a-1b7973154093,Customer Support,neutral,negative,False
+Instamart,b47e8133-785d-48ef-9531-6d3b342337ce,Availability,negative,neutral,False
+Instamart,b51a50ea-0e43-47ce-a15f-e1472d77f34a,Delivery,positive,neutral,False
+Instamart,b5f3d4ce-6275-40f0-9008-2102ed1a571d,App Experience,neutral,negative,False
+Instamart,b6a8f93e-6111-480f-b5ab-2e0732ec1c10,Customer Support,positive,negative,False
+Instamart,b6a8f93e-6111-480f-b5ab-2e0732ec1c10,Refunds,positive,negative,False
+Instamart,b6ffe2bd-30be-414d-b729-5c94ce1c789e,Refunds,positive,neutral,False
+Instamart,b7bcec7c-1bf9-4289-a53a-c84679c1dca7,App Experience,neutral,negative,False
+Instamart,b880afd8-9afe-48c3-811a-2e4259ca64a5,Delivery,neutral,negative,False
+Instamart,b9cf358d-af92-478d-a380-fdf791526841,Delivery,neutral,negative,False
+Instamart,bbeb65c5-7396-4cec-86ce-b7c232eb2f59,Delivery,neutral,negative,False
+Instamart,bc2a486d-1719-442b-9d48-e685c47418e8,Delivery,neutral,positive,False
+Instamart,bc3f59aa-fc28-4732-b878-6aab75c46ced,Refunds,positive,negative,False
+Instamart,bc498acc-f9e0-48fd-ac0d-bfde8c68b0ba,Refunds,positive,neutral,False
+Instamart,bc4a072f-95a3-44df-922f-22b09b50f814,Delivery,positive,neutral,False
+Instamart,bd15b888-7833-4c21-8b4e-31cf0ef2b199,Delivery,neutral,positive,False
+Instamart,bd241f79-45d0-461d-90a3-7cc4c8fbbefa,App Experience,neutral,negative,False
+Instamart,bf0db665-77a1-48a9-8d1a-8787b06c7c4f,Customer Support,neutral,negative,False
+Instamart,bfb9b52b-837c-4686-98d7-75572e24ed61,Delivery,positive,negative,False
+Instamart,c017fa34-d3e1-4091-91f9-ba4f7279d6d5,App Experience,neutral,negative,False
+Instamart,c0578035-4228-4f15-a67a-f3b19bbbf95c,Delivery,neutral,positive,False
+Instamart,c0f3b2f3-b6b4-4859-ba31-dfe3c39dbabd,Delivery,neutral,positive,False
+Instamart,c1b67fa9-1d59-4aa2-b9a6-2feca71050ae,Delivery,neutral,negative,False
+Instamart,c3be4959-97c5-40d6-9c84-c1fb1cbcd6ec,App Experience,positive,negative,False
+Instamart,c429f04e-00fd-4275-9f85-943e0cd09cbe,App Experience,positive,negative,False
+Instamart,c4c0aa04-0e88-47fe-8041-aad25a406cef,App Experience,neutral,negative,False
+Instamart,c5559ba9-7cd6-48ee-8d5e-5bb9b4bcdfee,Delivery,positive,neutral,False
+Instamart,c59bd6e4-a6b5-43af-9623-536d552f3ffb,Delivery,positive,neutral,False
+Instamart,c69a49b5-221d-418f-baf1-6b0fda4d1b22,Availability,neutral,negative,False
+Instamart,c73fadbe-5341-492a-99ac-ef6fa73dd5b4,Pricing & Offers,positive,neutral,False
+Instamart,c891dda5-4855-4f36-a5e6-8e63abe1f81b,Order Accuracy,negative,neutral,False
+Instamart,ca502d7e-de7e-42ba-a92f-966ac7a30004,Delivery,positive,neutral,False
+Instamart,cb830dee-0795-4c73-aa0a-07efb155c150,App Experience,positive,negative,False
+Instamart,cc912505-04db-4ba1-99e3-e6d1c6b984a6,Pricing & Offers,positive,negative,False
+Instamart,cc9946b9-fdcc-4762-9670-6d946d9002aa,Refunds,positive,negative,False
+Instamart,ccd32025-0fc4-4153-a6c7-e9774f6a11b1,App Experience,neutral,negative,False
+Instamart,cd405501-9633-4580-aefe-c88268da937d,Delivery,neutral,positive,False
+Instamart,cd80ef96-a96f-411e-a0f2-469709de5431,Delivery,neutral,positive,False
+Instamart,cdd928a4-3d8e-4967-af57-136676ff46fa,Delivery,positive,neutral,False
+Instamart,ce9f1a65-cf77-40f9-ae29-32ad0bf83653,Pricing & Offers,neutral,negative,False
+Instamart,ceecd17b-38cd-4183-a13b-aadfc5fe1cee,Delivery,neutral,negative,False
+Instamart,cf7af78a-4cc4-44ae-8ce0-b541341e8178,Product Quality,positive,negative,False
+Instamart,d01c8274-9c13-4383-9647-69c98eb005ce,Availability,neutral,negative,False
+Instamart,d087bb77-1817-4153-91ef-c2c44175ba17,Delivery,neutral,positive,False
+Instamart,d0bbab91-4022-4f0b-be21-150248ef87b0,Pricing & Offers,negative,neutral,False
+Instamart,d0e2c8a5-252a-4652-b8ca-6f8ba912ffb7,Delivery,neutral,negative,False
+Instamart,d206141e-c36c-40aa-be62-8e576dd93fbf,Delivery,negative,neutral,False
+Instamart,d2864fae-69b5-4cd6-9654-e8989a1f01ee,Delivery,positive,neutral,False
+Instamart,d2a5ba99-ee94-48e0-86ed-963be1ee5b41,App Experience,neutral,negative,False
+Instamart,d36f471b-0393-4b02-82d3-6e712d19a4d0,Availability,neutral,negative,False
+Instamart,d3d0447e-e944-4891-8480-5e6d0ae591ca,Delivery,neutral,negative,False
+Instamart,d3e934a9-49e6-4f76-b16a-a976f2a969d5,Delivery,neutral,negative,False
+Instamart,d54fe23a-249f-497e-9aba-dc28829df23a,Customer Support,positive,negative,False
+Instamart,d7d4d811-d8aa-4160-bf6e-b4e94432ed21,App Experience,neutral,negative,False
+Instamart,d7edbb34-6d9c-42f1-9058-c7d019dddef1,Pricing & Offers,positive,neutral,False
+Instamart,d875b0ac-c0d0-4d2f-afbb-8b889fbea8a8,Pricing & Offers,neutral,negative,False
+Instamart,d8a648fc-799d-4d46-a5ea-7554c49c533e,Delivery,neutral,positive,False
+Instamart,d94fdcc8-8576-4d27-89b8-b576188381fc,Delivery,neutral,positive,False
+Instamart,da224496-3175-402c-a9b6-1e69060ac401,Delivery,positive,neutral,False
+Instamart,dacc2982-daf5-4817-8df5-b9bf114f6971,Refunds,positive,neutral,False
+Instamart,daf4bdd5-202e-4f18-8c9a-21a6e6b5d23e,Pricing & Offers,positive,negative,False
+Instamart,dafc50f4-521c-4828-a696-9f453a1c55b9,Delivery,neutral,positive,False
+Instamart,db144642-9eb3-454e-bc15-8a31609519a0,Refunds,neutral,negative,False
+Instamart,db33be51-d20e-4d42-9923-9b5f3ae6b345,Product Quality,neutral,negative,False
+Instamart,dbfad932-dd7c-441f-bd72-7f0057bb43ea,Refunds,neutral,negative,False
+Instamart,dc2982bd-cbd7-4e1f-b3f4-5f6151d5505e,Delivery,positive,neutral,False
+Instamart,df9561d9-8172-4211-945a-2bc7d852529d,Refunds,positive,negative,False
+Instamart,dfd78b17-a973-479e-b5f2-3cb1f77024ff,Delivery,neutral,positive,False
+Instamart,e0124dcd-d3a6-4788-a8a8-3c015ccaad1e,Delivery,negative,positive,False
+Instamart,e02a9e26-37a6-42be-a8bc-ce3fca37e2b3,Pricing & Offers,neutral,negative,False
+Instamart,e0388504-ee34-4c45-9c3c-13b7163145a6,Delivery,positive,negative,False
+Instamart,e103724f-80b6-41a6-b114-201c022f4ca0,Pricing & Offers,positive,negative,False
+Instamart,e1717b4a-6483-4c2e-b9f1-7abbd6d5bfe8,App Experience,positive,negative,False
+Instamart,e26e8cf4-119b-49f4-9338-21b4f94ccffd,Pricing & Offers,positive,negative,False
+Instamart,e2d93d74-468b-4f09-8621-d8a9fb39b556,Delivery,neutral,positive,False
+Instamart,e3098430-3c3e-4e2d-af6a-91040d4020d5,Delivery,neutral,negative,False
+Instamart,e3625593-434b-4c32-a804-a5dea33c0139,App Experience,positive,negative,False
+Instamart,e3625593-434b-4c32-a804-a5dea33c0139,Customer Support,negative,neutral,False
+Instamart,e37927e2-6d7a-4490-a514-3b5663e9992e,Delivery,neutral,positive,False
+Instamart,e389b5a1-81b2-4461-b671-59726fa06a8b,Delivery,positive,neutral,False
+Instamart,e3c44b83-b3c9-4aaf-9afa-644c2b557b70,Pricing & Offers,negative,neutral,False
+Instamart,e3e1fb23-d46a-4bd4-aa5e-89074a6d247e,Delivery,neutral,negative,False
+Instamart,e53eabed-2dc7-4eba-a1c9-67b8597b5d54,Delivery,negative,neutral,False
+Instamart,e54f4ae0-552b-4944-a89b-bfc07246c967,Delivery,neutral,negative,False
+Instamart,e564f195-61c6-466c-a03a-8ae485006f11,Delivery,positive,neutral,False
+Instamart,e630a657-42f9-439f-a488-34aed0a1e2a2,Delivery,positive,negative,False
+Instamart,e6388a40-0873-4422-8937-b8ba9581cbb9,Delivery,neutral,positive,False
+Instamart,e6b17840-1850-48f8-b032-bdec6b001090,Product Quality,negative,neutral,False
+Instamart,e821e326-343f-488d-a58c-d4758452dd33,Delivery,neutral,positive,False
+Instamart,e9b36858-2a11-4774-8f8d-0f8d0ed2c87d,Refunds,neutral,negative,False
+Instamart,ea48e71a-bb11-4512-8cfc-1d1fa82727b1,Refunds,positive,neutral,False
+Instamart,eb8b90f2-614a-4465-bd79-be201768a58a,App Experience,neutral,negative,False
+Instamart,ec3912fa-9a74-4858-a833-e06ad9b5c468,App Experience,positive,neutral,False
+Instamart,ed485b62-eb8d-4f93-9c7d-eda69549a9fd,Customer Support,positive,neutral,False
+Instamart,ed7c784f-0220-4022-bcd7-20e1a43ac954,App Experience,neutral,negative,False
+Instamart,ee4b9869-29b4-4f89-b5fe-644ef2aa92b1,Pricing & Offers,neutral,negative,False
+Instamart,ef59bb60-7f82-4ce6-8afa-bd7424ff73a1,App Experience,positive,negative,False
+Instamart,f0a5cfb1-1e51-409b-aeaf-d9f48246eb0d,Customer Support,positive,negative,False
+Instamart,f0addbf9-fce9-4755-88e7-692ba261786e,Pricing & Offers,neutral,negative,False
+Instamart,f29bb124-162a-4183-a652-fddfd97b23b4,Delivery,neutral,positive,False
+Instamart,f2eca409-d953-44c4-9df0-ad74f87f241e,Delivery,neutral,positive,False
+Instamart,f3e10c2e-31ec-4ee0-8c2f-397d643f51a1,Customer Support,positive,negative,False
+Instamart,f3e10c2e-31ec-4ee0-8c2f-397d643f51a1,Delivery,positive,negative,False
+Instamart,f542e17c-7d72-4cb0-b73a-feff5493510b,Delivery,positive,negative,False
+Instamart,f72b2b24-ab0b-4eac-a413-aabcd188ea09,App Experience,neutral,negative,False
+Instamart,f75be32f-bd2a-4b71-861d-5ed6e8a70a28,App Experience,positive,negative,False
+Instamart,f7a05b3f-f061-4b0d-be4f-7a6a39b86feb,Pricing & Offers,positive,neutral,False
+Instamart,fa2e842d-839d-4d50-9a3b-e10e1f9df2db,App Experience,neutral,negative,False
+Instamart,faa2b7e3-0d1c-4fd1-b44f-296a5a30ad99,App Experience,neutral,negative,False
+Instamart,fb6f95b1-e52b-4bfb-82a0-ae4b21eac3d3,Delivery,neutral,negative,False
+Instamart,fda7d6a9-adc2-4a08-825d-cafcaff303ed,Pricing & Offers,neutral,negative,False
+Instamart,fda93455-301b-4f4e-8619-244ea681e6bb,App Experience,positive,negative,False
+Instamart,fded8ca0-30a1-458c-98d1-ebefefcd02dc,Refunds,negative,neutral,False
+Instamart,fdf479ae-ec2d-4ce3-bef1-7304b15ad114,Delivery,neutral,negative,False
+Zepto,000ac572-94f7-4b50-b0bd-8c79e7d6058d,Delivery,neutral,negative,False
+Zepto,01a56c4c-310b-4a3f-b0dc-e03ecde5aa31,Refunds,neutral,negative,False
+Zepto,01e6a7a1-5622-431e-85c7-cbb80b6a4b00,Delivery,positive,negative,False
+Zepto,0307530f-4271-4e52-bd2a-6a35572931e5,Availability,neutral,negative,False
+Zepto,039aaeff-b12c-4296-a6bc-afb512a1a0e7,Customer Support,neutral,negative,False
+Zepto,03f1f76e-99a8-44d2-b01e-5afb988ad421,App Experience,positive,negative,False
+Zepto,046d7ae4-43ec-4443-9be8-589d48a21525,Pricing & Offers,neutral,negative,False
+Zepto,04e14aa2-7808-4508-970f-b828a640574f,Delivery,positive,neutral,False
+Zepto,053c1ab2-d641-4e14-9828-e4fd272098e5,Delivery,neutral,positive,False
+Zepto,054768b8-1646-4751-ac81-ae1b901633a0,Delivery,neutral,positive,False
+Zepto,0584c580-814a-4cbd-9a33-34d9f32985f2,App Experience,neutral,negative,False
+Zepto,05974cb6-ab8e-4433-91f5-449d4c6c2b56,App Experience,neutral,negative,False
+Zepto,05afd8e7-e70d-4e9f-9d3c-4916e05dbbec,Delivery,positive,negative,False
+Zepto,05d9846f-a513-451e-b9e7-1cea5975be61,App Experience,neutral,negative,False
+Zepto,0631b2f9-e90a-4d4f-8df8-b356d9997532,Delivery,neutral,positive,False
+Zepto,07363c25-7316-4e2c-9274-693ccb05071a,App Experience,neutral,negative,False
+Zepto,07662f83-83d2-45f3-a9c1-8013d6f859f3,App Experience,positive,negative,False
+Zepto,08536336-0e30-45e1-a516-eb7d26a51644,Delivery,neutral,positive,False
+Zepto,0872754f-2c47-4076-a447-526d6055900c,Delivery,positive,neutral,False
+Zepto,08f212af-a1ba-49d9-be1d-f293cc78c959,Pricing & Offers,neutral,negative,False
+Zepto,094199f6-824c-4249-844e-22e4e6e31f65,Refunds,positive,neutral,False
+Zepto,094ba790-0cbd-4c2a-b887-61a046e4a316,App Experience,neutral,negative,False
+Zepto,094ba790-0cbd-4c2a-b887-61a046e4a316,Refunds,negative,neutral,False
+Zepto,096a3d87-af47-4ba8-8500-e26e27c88521,Delivery,positive,negative,False
+Zepto,0b4fb503-cce0-471b-8004-170983e06cf2,Delivery,neutral,positive,False
+Zepto,0bca413e-caf4-42b5-8684-8085559b51d8,Delivery,positive,negative,False
+Zepto,0c1de0ad-dc4b-4406-b026-f07502d52912,Pricing & Offers,neutral,negative,False
+Zepto,0cc636c4-30f0-43eb-9df5-8e2805f3af80,Product Quality,neutral,negative,False
+Zepto,0cd2691c-aa71-48cb-8bb8-ebe81b48fd35,Pricing & Offers,neutral,negative,False
+Zepto,0ce681e9-d58f-4402-8988-e6c6e2673d1c,Delivery,neutral,negative,False
+Zepto,0d682c42-2c89-4462-a67e-1c3520c25cf3,Product Quality,negative,neutral,False
+Zepto,0e8b0891-fb05-415d-96a6-6e5458c37496,Delivery,positive,negative,False
+Zepto,0ed5db23-a922-44a4-967a-a6398562ad2b,Delivery,neutral,positive,False
+Zepto,0f47df47-9d58-4012-b9eb-1bb19351332e,App Experience,positive,negative,False
+Zepto,0fe905cb-444c-41d8-97aa-4d522f11739f,Delivery,neutral,negative,False
+Zepto,10192862-acf8-4f6a-a8d6-2246c007d417,Delivery,neutral,positive,False
+Zepto,1182aa9b-9862-40f3-95e4-7e6e49378a2e,Pricing & Offers,positive,neutral,False
+Zepto,11851ba1-1c2b-4d2d-85ce-33f24d370aee,Pricing & Offers,neutral,positive,False
+Zepto,11c01574-a441-47ca-aac7-c373720b5715,Order Accuracy,neutral,negative,False
+Zepto,11c0de47-88a8-47dc-8946-41ee1ddaf5c3,Customer Support,positive,negative,False
+Zepto,120f87c8-1587-48a1-86f3-1f1ff4ff47e8,Delivery,neutral,negative,False
+Zepto,121c44f8-b0a8-4e24-a340-1d93ce2e6edf,Delivery,neutral,positive,False
+Zepto,13058ac5-7579-4332-8641-c204ecdf63ea,Delivery,negative,neutral,False
+Zepto,138008b5-a280-4c87-a223-7470ee66f315,Customer Support,positive,negative,False
+Zepto,146aeaa8-aba4-4ba7-bcbd-6bc03c6ce758,Delivery,neutral,positive,False
+Zepto,14a51e0a-0e48-4945-bdab-60db494f55c5,App Experience,neutral,negative,False
+Zepto,157ce7bd-b899-43bb-a249-a13a04e0710c,Pricing & Offers,neutral,negative,False
+Zepto,15e9a664-a7d7-420f-8ece-407e40b585c3,Delivery,neutral,negative,False
+Zepto,16b89392-c85d-4f03-b840-e928fd7bdda8,Delivery,negative,neutral,False
+Zepto,17022c96-f90b-482d-9bc4-1afc62fea1c6,Refunds,neutral,negative,False
+Zepto,1704556c-a468-4c03-8175-f593a831d9e6,Delivery,positive,neutral,False
+Zepto,18953e06-ff0a-45f3-b754-f97d3abd6824,Refunds,positive,negative,False
+Zepto,18d3c416-bd59-4363-8cd5-1162af87d68b,Order Accuracy,neutral,negative,False
+Zepto,18e0e9da-ee51-49d4-b4a0-9760a035faaa,Customer Support,positive,negative,False
+Zepto,18ece5f5-31bc-4750-8786-e852aac736c2,Delivery,neutral,positive,False
+Zepto,18ee299c-0111-4ca7-96d8-34ee03caf64a,Delivery,neutral,positive,False
+Zepto,1956d6fe-3ec4-49ce-b13d-6f8a4a7630b0,Refunds,neutral,negative,False
+Zepto,19ce265a-0249-4a0f-b2e1-70ec13ae9ae3,Delivery,neutral,negative,False
+Zepto,1a1479fe-8c34-4f27-bb99-ef1f16728540,Delivery,positive,neutral,False
+Zepto,1a5c3b22-f666-4e14-b23c-85a7058eeb83,Customer Support,positive,negative,False
+Zepto,1a807d5d-56ff-42bc-9788-ea88996e16f2,Refunds,negative,neutral,False
+Zepto,1ba33c4a-b841-4bfa-b328-ffb3a113e91d,App Experience,positive,negative,False
+Zepto,1ba33c4a-b841-4bfa-b328-ffb3a113e91d,Order Accuracy,positive,negative,False
+Zepto,1beca254-3bf0-4ad4-b038-2f9cd853075a,Delivery,positive,negative,False
+Zepto,1c34541d-9237-4ca3-8ae5-cdcac02d41d6,Refunds,neutral,negative,False
+Zepto,1c3a32da-a195-4b7b-880c-0cdc3e3d8b25,App Experience,neutral,negative,False
+Zepto,1c71bafb-0f6c-435a-ae30-cdd2583d951e,Delivery,neutral,negative,False
+Zepto,1cd8fe15-7f4e-45dd-94e2-8aa83bdbd4a2,Delivery,neutral,positive,False
+Zepto,1cf0d5e3-469f-4913-bc5c-98f590c8702d,Order Accuracy,neutral,negative,False
+Zepto,1d599191-fc23-40d8-bb8a-8b8fa39015a7,Delivery,neutral,positive,False
+Zepto,1e0d5ba3-5638-4655-a502-01a0be5ee4a6,Customer Support,negative,positive,False
+Zepto,1e0d5ba3-5638-4655-a502-01a0be5ee4a6,Refunds,neutral,negative,False
+Zepto,1e100a0b-8f77-44db-9904-126a263ea66e,Delivery,neutral,positive,False
+Zepto,1e40f718-4a51-4787-84d7-1a9c20f95336,Delivery,neutral,positive,False
+Zepto,1ee34674-71a1-487b-a90e-23a00b33b502,Refunds,positive,negative,False
+Zepto,1efac9fe-7d58-48c4-b5fd-8f69fd556ad9,App Experience,neutral,negative,False
+Zepto,1f02d615-80cd-4e3a-8d42-b91c28af0a3e,App Experience,neutral,negative,False
+Zepto,1f659c80-55da-4fec-a26b-6c4ffd8e4f71,Customer Support,positive,neutral,False
+Zepto,1f6d6bff-f15c-457f-8369-63509fa7b97d,Customer Support,positive,negative,False
+Zepto,203c3591-1d41-431f-b259-3523d5a3d8b4,App Experience,neutral,negative,False
+Zepto,203f4fb2-f57b-4970-905e-13aac837dee5,Order Accuracy,neutral,negative,False
+Zepto,20a899cc-0747-4742-bd5e-4eec068f50b5,Customer Support,positive,negative,False
+Zepto,20a899cc-0747-4742-bd5e-4eec068f50b5,Refunds,neutral,negative,False
+Zepto,20b76a89-cc98-42fe-88b2-0d0fdc70637a,Pricing & Offers,positive,negative,False
+Zepto,20b9db27-8b39-448a-bcc6-c1f3aea2d125,Delivery,neutral,negative,False
+Zepto,20bccfe7-fb7b-4728-8718-7a63c57b7bdf,Customer Support,positive,negative,False
+Zepto,21176cc7-1511-4c51-a88d-aa5bf5e69855,Delivery,neutral,negative,False
+Zepto,21192256-498f-41a7-9021-b73036341d1c,Delivery,positive,negative,False
+Zepto,21c7c8eb-0db2-4995-8b87-1824e9418011,Availability,negative,neutral,False
+Zepto,21cddcaa-c00d-40b9-8d81-3273152775e9,App Experience,neutral,negative,False
+Zepto,22697de1-2970-4fa3-a306-4098df0384f6,Customer Support,positive,negative,False
+Zepto,244c293b-aa27-4b5d-8abf-ba44ba9b9a1a,Delivery,neutral,negative,False
+Zepto,24cace1f-1126-4bed-8363-ed09a2353430,Delivery,neutral,positive,False
+Zepto,24e009f8-8378-44d0-aa5d-18a0acfa899d,Refunds,positive,negative,False
+Zepto,251bf547-d70e-4532-9c1d-b8a0cc97a35d,App Experience,neutral,negative,False
+Zepto,251ca862-8fd0-4d08-be2e-ee530f3dd33f,App Experience,neutral,negative,False
+Zepto,2557dc96-bcd4-4e43-b323-462f04491d0e,App Experience,neutral,negative,False
+Zepto,2557dc96-bcd4-4e43-b323-462f04491d0e,Delivery,neutral,negative,False
+Zepto,2566757d-9e06-4b20-9549-e628e0d79f86,Delivery,negative,neutral,False
+Zepto,257a5e9c-96da-4139-8b1f-94fe2390a72d,Delivery,positive,neutral,False
+Zepto,2646e5ab-09e0-4eaf-b994-6bb7eca9de39,Refunds,neutral,negative,False
+Zepto,266684e4-084c-4581-b607-951821306783,Delivery,neutral,negative,False
+Zepto,26706767-6200-4597-9cbb-df4370589e8b,Delivery,neutral,negative,False
+Zepto,26e013b0-a3a9-40ce-8c4c-c439bff36216,Product Quality,negative,positive,False
+Zepto,27ba1008-0290-4be3-b23a-29fe7f0256fd,App Experience,positive,neutral,False
+Zepto,281895d9-366b-4102-b8a6-39ca5c1c49d8,Delivery,positive,neutral,False
+Zepto,2836d5a2-f57f-4f05-b3aa-afe00703e71e,Customer Support,positive,negative,False
+Zepto,2854ee24-8190-4f9b-8c42-af9f56175824,App Experience,neutral,negative,False
+Zepto,2854ee24-8190-4f9b-8c42-af9f56175824,Customer Support,positive,negative,False
+Zepto,2868964a-f8bd-4bea-bc43-bb81d588c87a,App Experience,neutral,negative,False
+Zepto,289f13a4-3f77-4cd7-8be7-89ed66718260,Pricing & Offers,neutral,negative,False
+Zepto,28c8ff62-aacc-4096-a4be-429003e525dd,Delivery,neutral,positive,False
+Zepto,28f78bef-8db0-4050-9a9b-97c657fa2982,App Experience,neutral,negative,False
+Zepto,291d4fed-ae25-48f2-b9c4-8afd000a2aea,Delivery,positive,neutral,False
+Zepto,293a5436-747a-4170-b55b-aa9dc99e5e00,App Experience,neutral,negative,False
+Zepto,2a593bf1-8a51-4564-9df5-db1dd5a694df,Delivery,neutral,negative,False
+Zepto,2a9cbc6f-87b4-47a5-a45d-51e6666ce76c,Delivery,positive,neutral,False
+Zepto,2b152eee-3e84-4955-81b0-1f950495cae8,Refunds,neutral,negative,False
+Zepto,2b9c0d61-7751-4dbc-b36f-a2e4fa69c22d,Pricing & Offers,positive,neutral,False
+Zepto,2bf3ad76-7918-4c8e-93ea-a13bc8039b86,Delivery,neutral,negative,False
+Zepto,2c08a022-7ba8-4c29-8bd6-f24bbcdb65ff,Delivery,neutral,negative,False
+Zepto,2c2c5b70-c8dd-49c2-97ab-c3c5467f87e2,Customer Support,positive,negative,False
+Zepto,2c9ee3b6-73dc-43f8-88fe-761c1562a470,Availability,neutral,negative,False
+Zepto,2d189f25-034a-488e-ac92-45baa7dd4b06,Delivery,neutral,positive,False
+Zepto,2d1d06bc-8120-40e1-8550-3dcc1d2684df,App Experience,neutral,negative,False
+Zepto,2d4bd2dc-5100-418c-8d58-9c974bfa355a,Delivery,positive,negative,False
+Zepto,2d4bd2dc-5100-418c-8d58-9c974bfa355a,Refunds,neutral,negative,False
+Zepto,2df8ec76-56e0-4c35-ab52-6bb1b8601a62,App Experience,positive,negative,False
+Zepto,2e7b72c7-d9a5-4db8-899a-808b17e4a66e,App Experience,positive,negative,False
+Zepto,2e7d2f7a-48cd-4274-a142-5ab193785a89,Delivery,neutral,positive,False
+Zepto,2ea0b564-f54b-4cb5-8a79-354ebd0abb3e,Delivery,neutral,negative,False
+Zepto,2f6bf4e1-f6c6-4f27-ac16-dac91ad50574,Delivery,neutral,negative,False
+Zepto,2f9ac7b6-8ef6-4063-9ff5-aba94f81d2bf,Delivery,positive,neutral,False
+Zepto,2fe5a2a6-c92a-49e1-8631-69cc6018d310,App Experience,neutral,positive,False
+Zepto,30597261-bcc6-4639-82ac-7b5c60bdb419,App Experience,neutral,negative,False
+Zepto,306d3577-2dc4-4c26-973e-e270e4c887c9,Customer Support,neutral,negative,False
+Zepto,30ec8965-1930-444d-b3e2-59a42ced2244,Delivery,neutral,negative,False
+Zepto,30fa948e-03a0-4e2f-b078-47f0e159168b,Delivery,neutral,positive,False
+Zepto,311f2f0e-530d-4b55-b0cb-f47ed75d4189,Delivery,positive,neutral,False
+Zepto,316ac27c-cd22-4f42-a36f-b79c2968a12f,Refunds,negative,neutral,False
+Zepto,31f3827a-a79d-45fe-8667-2c6e4f974b67,Delivery,neutral,negative,False
+Zepto,32073983-fa64-40f2-bf21-fbe1c0b7f5f7,Delivery,positive,neutral,False
+Zepto,3282614a-3371-4769-9202-9a5c6388b3a5,Refunds,neutral,negative,False
+Zepto,328521b3-4642-4a1c-a6f2-83ed9b26e0d2,Order Accuracy,positive,negative,False
+Zepto,32b59be2-4c08-48b6-969c-94f36709e9b6,Customer Support,positive,negative,False
+Zepto,32f0d969-1519-4a7e-b271-90ddb69e277c,Delivery,neutral,positive,False
+Zepto,3332f9c8-e302-4d8f-b563-620c5ad3731c,Customer Support,negative,neutral,False
+Zepto,3332f9c8-e302-4d8f-b563-620c5ad3731c,Delivery,neutral,negative,False
+Zepto,33aa18cc-964a-4bc0-8496-c13d7497c152,Delivery,neutral,positive,False
+Zepto,340e85c9-f978-4785-96d5-c9c93b48589a,Delivery,positive,neutral,False
+Zepto,34307852-13f4-48d3-b812-c56296721d38,Refunds,positive,negative,False
+Zepto,34d2aee3-3e39-43da-b810-bb54cee5676b,Customer Support,positive,negative,False
+Zepto,3538aac8-b478-4791-ae5b-6855eb7a5b0c,Delivery,neutral,negative,False
+Zepto,35893ab3-976c-41e1-b6c0-ea579da0baa9,Pricing & Offers,positive,negative,False
+Zepto,361b9edc-8d9d-417e-9675-657c2f59e1f5,Customer Support,positive,negative,False
+Zepto,361b9edc-8d9d-417e-9675-657c2f59e1f5,Delivery,positive,negative,False
+Zepto,363d9444-aa14-4715-8436-4ad22d814635,Refunds,positive,negative,False
+Zepto,383488e6-fee2-4b93-872f-72d52355faab,Delivery,neutral,positive,False
+Zepto,386cd9c0-666f-4e7e-b66a-3155e51f793e,Availability,neutral,negative,False
+Zepto,386cd9c0-666f-4e7e-b66a-3155e51f793e,Delivery,neutral,negative,False
+Zepto,38a99ad1-9aea-4c9c-8a72-bb1166da380b,Order Accuracy,positive,neutral,False
+Zepto,38b918ee-5150-4efb-989d-2089dd5f455a,App Experience,positive,negative,False
+Zepto,39b15108-3477-4dbd-a8d2-9e7c6b4a203d,Delivery,negative,neutral,False
+Zepto,39b15108-3477-4dbd-a8d2-9e7c6b4a203d,Order Accuracy,positive,neutral,False
+Zepto,3b57fe8e-87ad-4abe-8430-3630eb794876,Customer Support,positive,neutral,False
+Zepto,3c08923a-23dc-4d05-9e19-e60b26ea3877,Delivery,neutral,positive,False
+Zepto,3c38d038-d364-4d9e-9585-6ccab1b78cee,Delivery,neutral,negative,False
+Zepto,3db90cfa-729e-460f-ae9a-83ce5a455532,Delivery,positive,neutral,False
+Zepto,3dd58beb-3294-4c57-a5b5-016f5f726a57,Delivery,neutral,positive,False
+Zepto,3de5e3a7-123c-4c13-b875-493ddf392149,Refunds,positive,negative,False
+Zepto,3e68791c-2fa4-4367-b78b-775e66634a6f,Delivery,negative,neutral,False
+Zepto,3e9f6640-1eda-4b01-91cf-f214d7651de2,Order Accuracy,positive,negative,False
+Zepto,3ea03a6d-00e5-4740-a62b-0a47a3c59ade,Delivery,neutral,positive,False
+Zepto,3ec07617-80e4-429f-927f-89df00ebc06d,App Experience,neutral,negative,False
+Zepto,3f0b471d-62ee-47e2-a76f-85bbd66a52b2,Refunds,positive,negative,False
+Zepto,3f2c9e37-0af2-49d2-80ae-c288585dca2d,Refunds,neutral,negative,False
+Zepto,3f332b11-14c4-4afb-a27d-5cb0fdb82cf7,Delivery,neutral,negative,False
+Zepto,3fb1549a-2960-4953-86bc-f0298c6623c0,Refunds,neutral,negative,False
+Zepto,402fc46c-47b9-4088-a00a-961840d834e4,Delivery,negative,neutral,False
+Zepto,4087708d-f857-4ef6-952f-17a6088470d8,Pricing & Offers,neutral,negative,False
+Zepto,40c2c7c8-8289-4b82-9e2d-450870117636,Delivery,positive,negative,False
+Zepto,40edc3f2-e143-4c1f-ac84-a8b9d5d1e97d,Refunds,neutral,negative,False
+Zepto,4104e9f6-e889-4f73-8164-42b8db23852c,App Experience,neutral,negative,False
+Zepto,4159f68e-5d1b-457d-a6fe-e2876a1d3b9c,Delivery,negative,neutral,False
+Zepto,41b1ee70-628c-4179-88d6-5b451a8169a5,Pricing & Offers,neutral,negative,False
+Zepto,422d21bf-90b8-42bd-a3af-96449c4e8f7a,Delivery,neutral,positive,False
+Zepto,42609f8a-0f44-40ac-acf5-862248a35c14,Delivery,neutral,negative,False
+Zepto,426c6d1e-7cbb-46fd-8d6b-1da6f9cc4ccd,Delivery,positive,neutral,False
+Zepto,428db3c0-d005-493c-a97b-7e15d0e8b4ca,Pricing & Offers,negative,neutral,False
+Zepto,42e0b872-9e5d-455c-a951-d30f8a067e13,Customer Support,positive,negative,False
+Zepto,42e38ffb-abaa-4c04-9070-ba11e8434e20,Refunds,neutral,negative,False
+Zepto,43146e3b-3e9f-45fa-8e8b-0341e2031a9f,Delivery,neutral,negative,False
+Zepto,43f6fc59-fd50-47ec-9205-395a1b36ddf2,Delivery,neutral,positive,False
+Zepto,44021927-1a47-4ea9-9d2e-105ae272ec43,App Experience,positive,negative,False
+Zepto,4413a923-fa90-430c-8ad2-fbc9536b0729,Customer Support,positive,negative,False
+Zepto,44500f3b-7d68-4507-a51a-db12b652a2d4,Refunds,negative,neutral,False
+Zepto,450d5407-7ac7-4aea-973c-a2b7fd7e84ef,Delivery,neutral,positive,False
+Zepto,453040c9-7f9a-43c4-9477-eb23d74b1a2b,App Experience,neutral,negative,False
+Zepto,45b1877b-2102-4d72-943f-c6eda301b8ea,App Experience,neutral,positive,False
+Zepto,45c4f770-a6ec-4572-9695-76ef41208411,Delivery,neutral,positive,False
+Zepto,45c8bcce-eaf0-477d-a09e-349e379cccf4,App Experience,neutral,negative,False
+Zepto,45d0bf42-0dda-45aa-bfaf-18a8d155fbb1,Order Accuracy,neutral,negative,False
+Zepto,45d5e841-cb16-41f2-8b39-710628530f5d,App Experience,neutral,negative,False
+Zepto,45e3516a-f5f2-42af-99d0-437c369b543c,Pricing & Offers,positive,neutral,False
+Zepto,45fe5798-9f0c-4b96-9a94-8f728d7187b6,Refunds,positive,negative,False
+Zepto,46bb145e-a819-4fdc-8044-b8a36998f226,Pricing & Offers,neutral,negative,False
+Zepto,46c7d957-7ca4-4494-895e-9812375cd754,Refunds,negative,neutral,False
+Zepto,46e71cd8-7e07-4b22-887b-6a3215385ff3,Delivery,neutral,positive,False
+Zepto,47725c5b-68bd-4989-9939-3bb80f561021,App Experience,positive,negative,False
+Zepto,47861556-e454-4356-b59a-44d26ece855d,Order Accuracy,neutral,negative,False
+Zepto,47eb6460-91d9-446f-8a42-e2f6ccd324e6,Refunds,positive,negative,False
+Zepto,487bc196-cc77-431c-a644-645de5f60dbf,Delivery,negative,positive,False
+Zepto,48c6a212-371d-487d-bbab-087b6ab464bf,Delivery,neutral,positive,False
+Zepto,49320cf1-b6f4-41e9-b7c6-2ee7f9e7e652,Refunds,negative,neutral,False
+Zepto,49533493-a44a-42b3-82ec-b6c4a308ff71,Delivery,positive,neutral,False
+Zepto,4a1c7ae1-a78c-43b6-856d-7d590e6fa231,Delivery,neutral,positive,False
+Zepto,4a2bb60d-f19e-4ed7-a586-87c4e3a56a27,Customer Support,positive,neutral,False
+Zepto,4bfe6f6a-34e6-4f75-ab6f-a25e43367d93,Delivery,neutral,negative,False
+Zepto,4c59da15-e472-4d1a-8451-e972da99fb19,Delivery,negative,neutral,False
+Zepto,4c99c483-a334-4d5f-bec7-121a5dab2389,App Experience,neutral,negative,False
+Zepto,4cd73bcc-3096-400c-869b-1665fcb686c3,Customer Support,positive,negative,False
+Zepto,4d0b0ff7-745f-4315-9ce0-a947087c84c2,Pricing & Offers,positive,neutral,False
+Zepto,4d680a12-effe-489a-b8bc-096311b7a2cf,App Experience,positive,negative,False
+Zepto,4da45be9-6878-49fb-ae4c-188c104cb773,Delivery,positive,neutral,False
+Zepto,4e61f7d5-2a38-46d1-99f4-f1bf8e5cd650,Refunds,neutral,negative,False
+Zepto,4e81a88c-ce22-4bb3-9259-78f50c1e9c06,Delivery,neutral,positive,False
+Zepto,4ede7ea2-9eed-4e2d-92d4-6453b8ad226c,Delivery,neutral,positive,False
+Zepto,4fe30505-5c51-40ec-a3c6-e68e798c9276,Delivery,positive,neutral,False
+Zepto,4ffb66b7-2ea1-4a67-82fb-4956d261c6a9,Delivery,positive,negative,False
+Zepto,5008b9e7-7d18-4a9d-9d37-2f53d56ff2db,Delivery,positive,negative,False
+Zepto,501fd9ec-c78f-45f0-97ad-2a13f97fc022,App Experience,neutral,positive,False
+Zepto,507a6318-0dc1-4ed5-85f1-92bc414f3047,Delivery,positive,neutral,False
+Zepto,507adc3f-2bd0-4500-8de2-4538a4804ea2,Delivery,neutral,negative,False
+Zepto,511c2033-40c2-4f34-98de-0cb03b5bd058,Delivery,neutral,positive,False
+Zepto,512763fb-9111-4532-a96f-1f4b2f50c2f2,Delivery,neutral,positive,False
+Zepto,51756683-6a9b-4799-ada1-7fc520b44b73,Delivery,negative,neutral,False
+Zepto,518fbba1-9f3a-422a-96d7-ff4e46d78788,Availability,neutral,negative,False
+Zepto,518fbba1-9f3a-422a-96d7-ff4e46d78788,Product Quality,positive,neutral,False
+Zepto,5214d293-9800-4342-a684-9ba0fcb9a21c,Delivery,positive,negative,False
+Zepto,5263e384-6cff-407f-8a19-6e4c2a47b690,Customer Support,positive,negative,False
+Zepto,52aeee04-1bff-493a-87f2-560346e54441,Delivery,neutral,positive,False
+Zepto,535f1146-76eb-4545-a4f0-816fc36e5197,Pricing & Offers,positive,neutral,False
+Zepto,5364dfb0-4327-4cbc-a44c-0e12b1888d9f,Delivery,neutral,positive,False
+Zepto,536e3ffc-5fc6-440b-a20e-000a96dd801c,App Experience,positive,negative,False
+Zepto,53b08a3e-acef-441a-86cb-29be9dacd552,Refunds,neutral,negative,False
+Zepto,542d8770-4902-42f3-93a5-de3d095ac5ef,Delivery,negative,positive,False
+Zepto,5451a0f0-3a46-4d58-b2f1-30d02a16703b,App Experience,positive,negative,False
+Zepto,547f45a7-1e8e-4c4f-b916-b7d8520514f4,App Experience,neutral,positive,False
+Zepto,55504d86-2ce6-4e36-b1b1-652462bc7d55,Delivery,neutral,negative,False
+Zepto,5551f454-ab5b-4a23-8a63-80d3df2f0d9f,Delivery,negative,neutral,False
+Zepto,56192e71-e5b2-4094-b9fc-72c36926a474,Delivery,neutral,positive,False
+Zepto,56578f6a-afde-468f-84e0-918f5a6444bc,App Experience,neutral,negative,False
+Zepto,56feec12-7e6a-4bab-b5da-59f1bc11696b,Product Quality,neutral,negative,False
+Zepto,57030f52-d820-4950-89c3-01b5c381c755,Delivery,neutral,positive,False
+Zepto,57030f52-d820-4950-89c3-01b5c381c755,Pricing & Offers,neutral,positive,False
+Zepto,579aac73-d250-4b55-a382-c611f94f6cb1,Delivery,positive,negative,False
+Zepto,58199cc3-e9a3-4217-9676-c57b0c43bb96,Delivery,positive,neutral,False
+Zepto,58590f29-d7ce-438e-83af-89fabbd27522,Availability,positive,negative,False
+Zepto,585e44c5-821b-4351-b344-fef62095867a,Delivery,neutral,positive,False
+Zepto,58954b08-2ff5-4cc0-9af2-9f0926464a50,Refunds,neutral,negative,False
+Zepto,58e51206-cb5e-44e9-9659-2a9d507980b8,Refunds,neutral,negative,False
+Zepto,592c369e-d845-427a-853d-c2c81b36abf6,Delivery,positive,negative,False
+Zepto,59a700cc-0ddb-43e4-a475-c41559d18211,Customer Support,positive,negative,False
+Zepto,5a2ae4d1-2393-4548-ba4d-ee0296f12efc,App Experience,positive,neutral,False
+Zepto,5a49ef92-3be0-4f6b-ae5a-26149380d668,Delivery,neutral,positive,False
+Zepto,5a5e96fe-74e8-4d56-9e6b-a32cce5c7233,Customer Support,positive,negative,False
+Zepto,5a5e96fe-74e8-4d56-9e6b-a32cce5c7233,Delivery,neutral,negative,False
+Zepto,5a998d7f-1b4d-4622-a64c-9ffb341b857d,Availability,positive,negative,False
+Zepto,5aafaf75-9fa7-4fe2-b0d6-5dd04a294686,App Experience,neutral,negative,False
+Zepto,5abf2023-4890-4f63-ab1e-f675c5e19864,Pricing & Offers,neutral,positive,False
+Zepto,5b6f1abb-0390-44c8-9cef-357dde2c764b,Refunds,neutral,negative,False
+Zepto,5c564363-81a7-4a43-9533-b3eb31a4b71d,App Experience,neutral,negative,False
+Zepto,5c75ec08-3c14-427a-89ec-5e42a8809cbe,App Experience,neutral,negative,False
+Zepto,5c91e661-7046-4865-9122-b337d65f2a5a,Delivery,positive,neutral,False
+Zepto,5cbe3ae4-cba3-44ef-becd-8b88fe1c5265,Product Quality,positive,neutral,False
+Zepto,5ccb97e5-ef4b-449c-9163-937521f509c9,Delivery,neutral,negative,False
+Zepto,5d8fde08-7145-4446-a55e-9066c8c8c345,Delivery,neutral,positive,False
+Zepto,5e102e5a-50f7-47ba-ac55-ff1901f12d67,Product Quality,neutral,negative,False
+Zepto,5e40d5da-cade-4b11-89ac-751616143a36,Pricing & Offers,positive,neutral,False
+Zepto,5e4e2961-452d-4941-b520-0b2b61a2e7b6,Customer Support,positive,negative,False
+Zepto,5f66f0f6-bc7a-423f-9616-11aeddd31d65,Delivery,positive,neutral,False
+Zepto,5f6f3941-3876-4ed1-a445-827289c4f89f,Delivery,neutral,negative,False
+Zepto,5fab38f6-e4be-449e-8d3c-fa67d7758f39,Delivery,neutral,negative,False
+Zepto,5fd8c4e1-8f53-4e6b-8e27-1843078fb454,App Experience,positive,negative,False
+Zepto,5fec7ff7-e23c-4a78-bbf1-94f09f4fc4e2,Delivery,neutral,negative,False
+Zepto,6010a4e2-cb52-4cee-a85a-a777fb4ca671,Delivery,neutral,positive,False
+Zepto,603ca063-c2e4-4b9d-bf42-bdd63edb229a,Product Quality,positive,negative,False
+Zepto,60a7ca46-2811-481f-84eb-09687f7daa14,Refunds,neutral,negative,False
+Zepto,60d04d33-e483-4801-b661-e6600638f075,Delivery,neutral,negative,False
+Zepto,60e2fb2e-552c-4b28-b618-65eae58d5a69,App Experience,positive,negative,False
+Zepto,6148cab9-e083-4f4d-8c95-ae50996769b9,Availability,positive,negative,False
+Zepto,6190522b-f057-4b99-a76f-4864d0bc9ea3,Delivery,negative,neutral,False
+Zepto,61a92754-ba9c-4a67-86ec-1ea3ca49568c,Customer Support,neutral,negative,False
+Zepto,61c987bc-1ce4-47a0-8043-3578e37461d3,Refunds,negative,neutral,False
+Zepto,6318aad7-a725-4eec-8764-1c984b024771,Delivery,negative,neutral,False
+Zepto,6399322a-a652-418d-bcb2-f9d5fcc70345,Delivery,neutral,positive,False
+Zepto,63cf1e2c-1559-484a-97de-55e6a9a004b6,Availability,neutral,negative,False
+Zepto,63e98c63-25e3-47fc-9e97-c82bdd883829,Delivery,positive,neutral,False
+Zepto,644b39dd-6ee8-41db-8f3a-3f7b10652ef9,Delivery,neutral,positive,False
+Zepto,645a79b9-0f4a-468f-b160-1efecc717913,Customer Support,negative,neutral,False
+Zepto,6493a5a8-85d8-4216-88ff-55f28744d4c4,App Experience,positive,negative,False
+Zepto,65b15491-dbfb-4026-81c4-a2a2e9cf65b3,Pricing & Offers,neutral,negative,False
+Zepto,660a5389-5dcb-4254-895e-b76ce5c225b4,Delivery,positive,negative,False
+Zepto,6643c1c1-14e3-433c-8ae2-1cd12229578d,Product Quality,positive,neutral,False
+Zepto,66464de2-f87e-4979-9994-ec07b3d32ea9,App Experience,neutral,negative,False
+Zepto,67238c15-1760-43cb-a750-c08dba14f29b,App Experience,neutral,negative,False
+Zepto,672e187b-b713-489a-a346-20dee4400d48,Customer Support,neutral,negative,False
+Zepto,6743bc46-5a92-4e73-bb1f-e46f122522cd,Delivery,positive,neutral,False
+Zepto,6866878b-cfec-44b7-b0e6-4a09dbe3ba4c,Delivery,neutral,negative,False
+Zepto,68774ab8-53c4-414f-aae5-0eef8e2df0dc,Delivery,positive,negative,False
+Zepto,690084c3-fc20-4151-a68d-8017e7307cc2,Delivery,neutral,positive,False
+Zepto,6a6f8a59-245f-4465-8ecc-c9bc1b4a94e5,Product Quality,positive,neutral,False
+Zepto,6b33fd26-99a8-42c8-bbb1-ab48281c5102,Delivery,positive,neutral,False
+Zepto,6b4a6b3f-0550-47b9-b791-cd632a2c6ea0,Refunds,negative,neutral,False
+Zepto,6bbe900d-e347-4eb4-9308-61140845bf78,Product Quality,positive,negative,False
+Zepto,6bf4fad4-4fb6-4d95-98a1-675e2c0ced29,Delivery,neutral,positive,False
+Zepto,6bff292f-bdfd-46e2-b958-98c85272bc08,Delivery,neutral,negative,False
+Zepto,6c46e0a8-14e3-4b89-912b-aeb6a0794d72,App Experience,neutral,negative,False
+Zepto,6cc72393-b9f3-4512-842c-d4f87ea22066,Delivery,neutral,positive,False
+Zepto,6ce7feb2-b53c-4b56-a83e-292fd84e4668,Product Quality,positive,negative,False
+Zepto,6d833ee2-1409-490b-b06f-a22973ae6ed0,Refunds,neutral,negative,False
+Zepto,6e5d0038-0aaa-4b85-8e55-61cadca6b59a,Delivery,neutral,positive,False
+Zepto,6ee17b05-7047-49ee-9111-8565d63ce4e1,Delivery,neutral,negative,False
+Zepto,6ef56ae2-6a3f-4d36-aa15-922e5f37e2fe,Delivery,positive,negative,False
+Zepto,6f481288-1e2b-4edb-9b88-bc28f5885c46,Order Accuracy,positive,negative,False
+Zepto,70417365-970b-4333-8fda-670bd3adf492,Delivery,positive,negative,False
+Zepto,7062af45-89c7-4ca9-9176-96a747b12555,Delivery,neutral,positive,False
+Zepto,708aa505-e0c7-413a-b7e5-231e3944b087,Refunds,positive,negative,False
+Zepto,711165c6-a057-4022-9da7-829dd41a6de1,Product Quality,positive,neutral,False
+Zepto,71540a44-4621-4e0e-8f72-f9a46e87a760,Delivery,negative,positive,False
+Zepto,71bc4c2e-50e9-463e-b1b7-1c25b9b9c75b,Customer Support,positive,negative,False
+Zepto,71bc4c2e-50e9-463e-b1b7-1c25b9b9c75b,Delivery,negative,neutral,False
+Zepto,72a2771e-71ce-457a-83a2-762259339907,Delivery,neutral,negative,False
+Zepto,72eb6698-5716-45ac-b7d4-5c5735aebe04,App Experience,neutral,negative,False
+Zepto,7301f592-c3c2-4919-8145-a13702701c40,App Experience,neutral,negative,False
+Zepto,7334390a-0cea-404d-936b-b0fdea0bd5d1,Delivery,neutral,negative,False
+Zepto,735e0ed9-8382-4bf6-8e51-a30911095a0a,Customer Support,positive,negative,False
+Zepto,737b503d-8a1d-4cdc-aeaa-b0e6b4565227,Delivery,neutral,positive,False
+Zepto,738847e0-bbd7-4197-9db8-7dcc972dcebf,App Experience,neutral,negative,False
+Zepto,73b369cf-ea4b-43f5-8ade-cac29b8e98f7,Order Accuracy,negative,neutral,False
+Zepto,73bbc895-9464-410b-8db7-4a6a0bac464c,Customer Support,positive,negative,False
+Zepto,73bbc895-9464-410b-8db7-4a6a0bac464c,Delivery,neutral,negative,False
+Zepto,748c24c8-f169-4e59-baaa-c47608ec8d12,Delivery,positive,neutral,False
+Zepto,7570809e-5d78-4495-b9b7-9aaa165a9c4d,Refunds,neutral,negative,False
+Zepto,765d67af-b749-43b9-b541-66a74e07f583,Pricing & Offers,positive,neutral,False
+Zepto,766f639f-a2ae-4e66-ab56-5ee211842c8a,App Experience,neutral,negative,False
+Zepto,7686b9ea-e820-4b19-83fe-fe224a760056,Refunds,positive,negative,False
+Zepto,76d243ec-78f7-4684-a119-b59e09e72459,Pricing & Offers,positive,neutral,False
+Zepto,7703a422-7524-4cfd-a786-d0fcd49b1d36,Delivery,neutral,negative,False
+Zepto,774392bf-e863-428d-9975-05f83eab9e82,Delivery,negative,positive,False
+Zepto,77c02051-3b4c-4cb8-a033-e447e7a81e3d,App Experience,positive,neutral,False
+Zepto,781259f3-9d4d-4a36-9a87-412f0437d2cb,Pricing & Offers,negative,neutral,False
+Zepto,78415476-1b02-4aa3-b476-8a72c369be45,Delivery,positive,negative,False
+Zepto,7865133d-8435-48dc-80e3-74442c0c1a2b,Product Quality,neutral,negative,False
+Zepto,78a69218-763a-44ed-a3ef-4e7a2676f445,Delivery,neutral,positive,False
+Zepto,78be3c7b-ccdf-4aad-8708-bdd1db70a4ad,App Experience,positive,negative,False
+Zepto,78e1b434-bc18-4ce1-837c-de0571181b9b,Refunds,positive,neutral,False
+Zepto,78e6fe7f-e88f-4dda-82d3-8c0ec15dbfcc,Delivery,neutral,positive,False
+Zepto,791fbcea-9f0b-4984-9ab8-b51c231954ff,Refunds,positive,negative,False
+Zepto,7935901a-c927-408b-804f-8cd6a41e2c71,Refunds,positive,neutral,False
+Zepto,7971730a-3afa-4461-a581-cf0490c1daa0,Delivery,negative,neutral,False
+Zepto,7971730a-3afa-4461-a581-cf0490c1daa0,Refunds,positive,neutral,False
+Zepto,7972f1e5-afbd-4f8b-9158-006e76be82d4,App Experience,neutral,negative,False
+Zepto,79cff5bc-de51-43e3-b797-addc9af414dc,Pricing & Offers,positive,negative,False
+Zepto,7a352e2f-39ba-4193-ba22-98ebf4b7df43,App Experience,positive,negative,False
+Zepto,7a352e2f-39ba-4193-ba22-98ebf4b7df43,Product Quality,neutral,negative,False
+Zepto,7a352e2f-39ba-4193-ba22-98ebf4b7df43,Refunds,positive,negative,False
+Zepto,7a53ec52-a09f-4faf-ab5c-af9f9e0e8038,Pricing & Offers,neutral,negative,False
+Zepto,7acc2055-a660-475b-8f3c-427d47b6a5cc,Delivery,negative,neutral,False
+Zepto,7b2311e6-a32a-475d-ae32-bef57867975d,Delivery,neutral,positive,False
+Zepto,7b2311e6-a32a-475d-ae32-bef57867975d,Pricing & Offers,neutral,positive,False
+Zepto,7b9b59c4-18af-4602-840c-10a84e4e5d56,Refunds,negative,neutral,False
+Zepto,7bd8f47f-9057-49e2-8eff-d9cd4634f2da,Refunds,positive,negative,False
+Zepto,7cd58c34-f596-4f77-bc20-fb7c87a30301,App Experience,neutral,negative,False
+Zepto,7cf4c595-a05a-4a0b-98cc-32c652ef97f7,App Experience,negative,neutral,False
+Zepto,7d1e8022-7b9c-43a7-ba72-a782f916b4f8,Refunds,neutral,positive,False
+Zepto,7d52ad80-4e3d-440c-a2bd-f40715b18e43,Order Accuracy,neutral,negative,False
+Zepto,7d5ccacc-a1b4-4376-8c8e-95c1805b74e0,Delivery,positive,neutral,False
+Zepto,7d7875f2-91fd-41d5-8c17-94b4c3c16513,Delivery,neutral,positive,False
+Zepto,7d7c817a-25fb-4ac6-b7bd-769842098f4f,Product Quality,positive,negative,False
+Zepto,7d8346ee-6920-4d3c-abd4-2abe45f0bdc2,App Experience,neutral,negative,False
+Zepto,7dc059af-f76d-40e4-8d9c-5a2e6309f783,Delivery,neutral,positive,False
+Zepto,7e1cbc02-3da0-4a67-82c3-f1887c9d9fc2,Delivery,neutral,negative,False
+Zepto,7f31000f-9740-47c4-a041-4068477c5c97,Order Accuracy,positive,negative,False
+Zepto,7f4855e6-f7ab-4bca-8358-499e12e11681,Customer Support,positive,negative,False
+Zepto,7f747c65-389d-4d59-89c7-d94dd26dddc4,Delivery,negative,neutral,False
+Zepto,80d41847-f2b4-4f27-a510-f0f40235ecca,App Experience,neutral,negative,False
+Zepto,80f0a701-c09b-4ba0-a89c-0223b29934fc,Delivery,neutral,positive,False
+Zepto,80f39062-1eaa-45e6-87e5-1b2e243e525e,Pricing & Offers,neutral,negative,False
+Zepto,819ba946-6225-4778-9c3b-f65e854507b6,Refunds,positive,negative,False
+Zepto,82df5fd0-98b4-499f-8e04-35def6221976,Availability,positive,neutral,False
+Zepto,82df5fd0-98b4-499f-8e04-35def6221976,Delivery,neutral,positive,False
+Zepto,8342fe0f-2428-463b-96f9-1f95071ac357,App Experience,neutral,negative,False
+Zepto,837a389e-692d-4774-aed2-067bd41f4408,Delivery,positive,neutral,False
+Zepto,83ab4bef-ba65-44b6-91c6-fe9a5f7af604,Customer Support,positive,negative,False
+Zepto,83bd5b5f-ed2a-46e3-b5e3-446167a1e2b8,App Experience,neutral,negative,False
+Zepto,83bd5b5f-ed2a-46e3-b5e3-446167a1e2b8,Delivery,neutral,negative,False
+Zepto,83db54aa-0094-4c5e-8ee1-14f9eafb80e0,Delivery,neutral,negative,False
+Zepto,846ed6ae-d60b-4a77-a7de-850141700d5f,Delivery,neutral,negative,False
+Zepto,84b74147-7c5b-4b77-8c70-c38505431a7a,Customer Support,positive,negative,False
+Zepto,84df7436-2e8e-4eb5-a824-f9f718290049,Order Accuracy,neutral,negative,False
+Zepto,84df7436-2e8e-4eb5-a824-f9f718290049,Product Quality,neutral,negative,False
+Zepto,855694f3-8942-488d-93ac-3b7ca47c5697,Customer Support,neutral,negative,False
+Zepto,8589ecee-568e-4ed5-9180-d14d4c853f21,Product Quality,negative,neutral,False
+Zepto,8589ecee-568e-4ed5-9180-d14d4c853f21,Refunds,neutral,negative,False
+Zepto,858d0f01-fbc3-427e-ba0d-df10fdeaea6d,Availability,neutral,negative,False
+Zepto,85946025-78af-4cd4-ab2f-f93b146f3299,Delivery,neutral,negative,False
+Zepto,868b3e8e-6a7a-419b-8d61-77ccb948ac7d,App Experience,positive,negative,False
+Zepto,8757847d-4994-454f-8dfc-a1f4f403b8aa,Delivery,neutral,positive,False
+Zepto,87fe43df-73e1-4095-9237-a567c7131dc5,App Experience,positive,negative,False
+Zepto,886d000b-7cdb-44b0-9ac1-45368f51b498,Refunds,positive,neutral,False
+Zepto,886d140b-0fd7-4d64-bbda-3171229f9371,Delivery,positive,neutral,False
+Zepto,89064d16-febe-46e8-87c8-df4c487aa743,Pricing & Offers,positive,neutral,False
+Zepto,8981cf8e-604a-44bd-bc92-1d5f83a0a69f,App Experience,neutral,negative,False
+Zepto,89a43f7a-59c7-428e-8d2a-872cce45d17d,Delivery,negative,neutral,False
+Zepto,8a0e4e92-6d2d-4b6c-ac9f-65daa5bf242c,App Experience,neutral,negative,False
+Zepto,8b0da90f-2c68-4859-b7e0-e4ebeae17526,Pricing & Offers,neutral,negative,False
+Zepto,8b13d1f2-3f1f-4b4a-bae5-df52aa7053cc,Refunds,neutral,negative,False
+Zepto,8b2772e4-90e3-4916-ba9b-4a4560745b99,Delivery,positive,negative,False
+Zepto,8b38aea1-d063-4ec4-89f4-754ca831e99d,Availability,neutral,negative,False
+Zepto,8b38aea1-d063-4ec4-89f4-754ca831e99d,Order Accuracy,neutral,negative,False
+Zepto,8b3b0f20-2967-46f8-9d7d-17ba23c8e2a9,App Experience,neutral,negative,False
+Zepto,8b6a7a2f-b936-4615-b09b-5952d478e9ec,Delivery,positive,neutral,False
+Zepto,8b6ecc3c-078d-4922-b86b-945cff32b4b6,App Experience,neutral,negative,False
+Zepto,8bd81761-2353-4f37-aee4-a1633ba914ab,Customer Support,neutral,negative,False
+Zepto,8c266e7f-c1be-4a2b-a4da-b33c3c8ef7a7,App Experience,neutral,negative,False
+Zepto,8c2f6d10-0d9b-4e08-b1f4-3b6c4e34bd71,Pricing & Offers,neutral,negative,False
+Zepto,8c8053a2-d196-46e8-a286-0a2dce1b7348,App Experience,positive,negative,False
+Zepto,8cca886c-7175-4bfe-9162-c40ea970e888,Delivery,positive,neutral,False
+Zepto,8d17a651-a7ca-4063-9267-fd66542821e8,Delivery,neutral,positive,False
+Zepto,8d36e826-2c64-4658-9ee4-4f2d25a8f829,Delivery,neutral,positive,False
+Zepto,8d78c4b0-841a-4cbf-9276-c69649e84884,Product Quality,neutral,negative,False
+Zepto,8d949f5b-2652-4aef-8ab2-b27bce08b43d,App Experience,neutral,negative,False
+Zepto,8dcce10d-e064-4fdf-8d56-115780fafd86,App Experience,neutral,positive,False
+Zepto,8e3b0ff3-2cd0-445f-ad4f-489ab3c35644,Delivery,neutral,negative,False
+Zepto,8eaf9b1d-fae4-492c-a093-7aba7df919d2,Pricing & Offers,positive,neutral,False
+Zepto,8ef1947e-32a6-409a-94c8-c9990872c901,App Experience,neutral,negative,False
+Zepto,8fb122d8-ee6c-486f-8602-5038eb054ab4,App Experience,neutral,negative,False
+Zepto,8fb122d8-ee6c-486f-8602-5038eb054ab4,Customer Support,positive,negative,False
+Zepto,910a7eb3-514d-41c0-b6dd-c75c620b2cba,Delivery,negative,neutral,False
+Zepto,91c91160-d87c-4ef2-95b4-2874a76e54e3,App Experience,neutral,negative,False
+Zepto,9275d670-0f16-4900-93c8-a66750d76e28,Delivery,positive,neutral,False
+Zepto,92c23c1c-37d9-445b-a6dc-3d5f9e3e83c3,App Experience,positive,neutral,False
+Zepto,92ec44f3-4016-4124-94c7-3240c5023b3f,Delivery,neutral,negative,False
+Zepto,9307f476-f5ae-478f-8fb4-599d8ad3335a,Delivery,neutral,negative,False
+Zepto,9352ff96-291f-4f03-ba65-25561ba5f71d,Delivery,neutral,positive,False
+Zepto,938935ab-af91-4ca4-b246-7d81d7a4615e,App Experience,positive,negative,False
+Zepto,938935ab-af91-4ca4-b246-7d81d7a4615e,Delivery,positive,neutral,False
+Zepto,93bb70b0-9e5e-451c-8b58-4f3d8de9c053,Delivery,positive,neutral,False
+Zepto,93e9fe34-6bf3-4964-8dd7-3780eb048a27,Pricing & Offers,neutral,negative,False
+Zepto,93f058bd-04c4-4aec-9a56-d0d3a7eb5873,Availability,neutral,negative,False
+Zepto,93f058bd-04c4-4aec-9a56-d0d3a7eb5873,Delivery,negative,neutral,False
+Zepto,94493fbc-febe-42cc-b6c7-96a9036a0eb9,Customer Support,negative,neutral,False
+Zepto,945a443b-3627-4e6b-b217-6f242fec8712,Customer Support,positive,neutral,False
+Zepto,94a85d9d-472f-442c-b7a0-844f66f265d4,App Experience,neutral,negative,False
+Zepto,94f34fd1-cda4-4b1b-861e-890f95efd642,Delivery,neutral,negative,False
+Zepto,9518af12-84d8-4021-b428-22bae91277c6,Delivery,neutral,positive,False
+Zepto,953972ec-aae6-4a27-8ce8-123a0fb85514,App Experience,neutral,negative,False
+Zepto,956dd4f8-2ddf-4f2a-9801-37843476c7a7,App Experience,neutral,negative,False
+Zepto,95fe6ce4-e79f-474e-960a-e8b99651c9a2,Delivery,negative,neutral,False
+Zepto,962ad03a-1250-45d5-a131-1c193e3c554d,Order Accuracy,positive,negative,False
+Zepto,962f4f75-ce43-4ab6-b6ff-175d6e9baa5c,Customer Support,positive,negative,False
+Zepto,962f4f75-ce43-4ab6-b6ff-175d6e9baa5c,Refunds,positive,negative,False
+Zepto,963327f0-6215-4eaf-93d9-297757319eb2,Customer Support,positive,negative,False
+Zepto,96378a83-08b7-4fff-ad24-f2ea7268d6cf,Refunds,neutral,negative,False
+Zepto,964a12b6-f39b-4714-868c-0c0b774383de,Pricing & Offers,positive,neutral,False
+Zepto,9676f48c-c65e-4017-a9e9-44fb11e09e81,Delivery,neutral,positive,False
+Zepto,96892aeb-f065-459f-a503-93787803b14e,Delivery,neutral,negative,False
+Zepto,96e37d86-6f03-4322-9b91-c95d6bcdb8d1,Delivery,negative,neutral,False
+Zepto,96f6d9e5-ec5e-4840-a5da-f7fccb38ef24,Refunds,positive,neutral,False
+Zepto,979a8543-bccd-4e7c-a512-ea91e0b344da,Delivery,positive,negative,False
+Zepto,980aa5ec-dfa2-4b33-89c1-d88de2ae5bd4,App Experience,positive,negative,False
+Zepto,985f5f00-3474-40c2-abef-15d673d18b17,Delivery,positive,neutral,False
+Zepto,987e8735-3448-41af-992c-a8de0819d08b,Customer Support,negative,neutral,False
+Zepto,98ae4dd0-d5d9-443c-95e2-bc8d5147c004,Refunds,neutral,negative,False
+Zepto,98ed7bc7-2a7e-44df-a5fd-1d9431797f7e,Pricing & Offers,positive,negative,False
+Zepto,993d3e8d-9942-4597-aca1-56f920d25e17,Delivery,neutral,positive,False
+Zepto,9a11aa83-2d6d-4f1a-b80a-396d6f836f5d,Delivery,positive,neutral,False
+Zepto,9b63ea41-8261-4315-950d-992d96deb4b2,App Experience,positive,negative,False
+Zepto,9c6acb75-7784-46a5-ad2a-bcf4037b293e,App Experience,neutral,negative,False
+Zepto,9c6acb75-7784-46a5-ad2a-bcf4037b293e,Customer Support,positive,negative,False
+Zepto,9c6acb75-7784-46a5-ad2a-bcf4037b293e,Refunds,positive,neutral,False
+Zepto,9c8040bb-0a75-421a-8dbc-c4cdfad5947b,Delivery,positive,neutral,False
+Zepto,9ccd0eff-eae8-4693-8d6f-edeaacd6ab01,App Experience,positive,neutral,False
+Zepto,9ccd0eff-eae8-4693-8d6f-edeaacd6ab01,Pricing & Offers,negative,neutral,False
+Zepto,9d39955a-3569-423f-a138-9ca5f06ccf3b,App Experience,negative,neutral,False
+Zepto,9d39955a-3569-423f-a138-9ca5f06ccf3b,Delivery,neutral,negative,False
+Zepto,9d3ab423-5959-4bc8-82ec-7a05272e36b8,Delivery,positive,negative,False
+Zepto,9d729133-3e48-493a-8ab0-24e03220ed14,App Experience,neutral,negative,False
+Zepto,9d777fc0-d601-4cfd-9ce7-0c6bcb3e0cc0,Order Accuracy,neutral,negative,False
+Zepto,9dd63cfe-89cb-42d5-9992-baaf80a14065,Customer Support,positive,negative,False
+Zepto,9e3dcc66-762c-4ddd-831c-d1df2711006d,Product Quality,neutral,negative,False
+Zepto,9f66cfaa-5c91-448f-b9ce-9db47012588d,Order Accuracy,positive,negative,False
+Zepto,9f6f62e3-f5ae-41b8-b2c5-4a2d8944df4d,App Experience,neutral,negative,False
+Zepto,9fa8d6bc-208a-4581-9aa2-e0a0fc579960,Refunds,neutral,negative,False
+Zepto,9fabbbcf-580f-4ad2-974c-65a226459756,Pricing & Offers,positive,neutral,False
+Zepto,a01562c7-7cff-4f4f-8068-9922ede8ce07,Delivery,neutral,negative,False
+Zepto,a0275956-2918-45b2-81d1-0f5e26450050,App Experience,neutral,negative,False
+Zepto,a02ff2e7-1395-471f-a01b-8096a5d8fefb,App Experience,positive,neutral,False
+Zepto,a0ad45a9-d341-4f16-bc2f-49fb3132e386,Customer Support,positive,neutral,False
+Zepto,a0fd03a6-9ff0-4259-b18a-8dba6f0f7cdc,Customer Support,positive,negative,False
+Zepto,a14341e1-35f0-4518-b9eb-c35ed4158810,App Experience,positive,negative,False
+Zepto,a1512c51-73b9-4967-9b0e-2b13abb73805,App Experience,positive,negative,False
+Zepto,a15f6d34-63c9-4fd8-bebd-8c66faefd28c,App Experience,neutral,negative,False
+Zepto,a1a05fbc-286c-44c8-bd5e-6eaae06b5c4f,App Experience,neutral,negative,False
+Zepto,a1a05fbc-286c-44c8-bd5e-6eaae06b5c4f,Customer Support,positive,neutral,False
+Zepto,a1e0d28d-7b1c-4e33-bff0-29b933a4daa5,App Experience,positive,negative,False
+Zepto,a2940b20-c487-4b0c-8189-90245b06afd5,Delivery,positive,negative,False
+Zepto,a342a1f6-2dd9-41a9-a2c0-57dad09148dc,App Experience,neutral,negative,False
+Zepto,a3c06cde-911d-4f4c-93c3-3b331c65aa15,Customer Support,positive,negative,False
+Zepto,a43e6eb8-4d38-41c5-b458-194a4ef5b1fb,Order Accuracy,negative,neutral,False
+Zepto,a4c67692-4791-4570-92cf-b54f10320086,Delivery,neutral,negative,False
+Zepto,a4ef9782-fa87-4c49-b0eb-e0161bd848b3,Availability,neutral,negative,False
+Zepto,a52e9c19-58c9-41e4-969b-36f533ec084d,App Experience,neutral,negative,False
+Zepto,a5312732-b641-49b2-b146-0ec9ed20b3e9,Delivery,neutral,negative,False
+Zepto,a58cedb9-5608-4ad1-b132-91bb1ff14fe9,Delivery,negative,neutral,False
+Zepto,a5b93d86-e2b1-4f35-9aef-4e1cdcdc1901,Refunds,neutral,negative,False
+Zepto,a6668cc8-4925-4988-93f2-db063f0b5f6b,Delivery,neutral,negative,False
+Zepto,a68f02d7-ee8b-4ba5-8fa1-ed74acc767dc,Delivery,positive,neutral,False
+Zepto,a73197c7-1970-4ba8-9d7f-2116367fc0e7,Delivery,neutral,positive,False
+Zepto,a73fd121-0929-474e-b4e2-1d123319c9dd,App Experience,positive,neutral,False
+Zepto,a809ffe8-17ed-4384-bbd1-35722cfdef5f,App Experience,neutral,negative,False
+Zepto,a81bcb0d-66c9-4738-a934-149b42cd5420,Delivery,neutral,negative,False
+Zepto,a821911b-1e67-4526-99c2-81d6541c5068,Delivery,neutral,positive,False
+Zepto,a8b0d897-9671-479b-8fd0-2c34fc3b43ef,App Experience,positive,negative,False
+Zepto,a9357344-ba3b-4be9-bef4-d7d931659bd6,Delivery,negative,neutral,False
+Zepto,a9aa322c-9983-45ac-b2b0-69e36b23e89e,Delivery,negative,neutral,False
+Zepto,a9ec158a-6f9c-4ec5-8443-b91ecf5e39bf,App Experience,neutral,negative,False
+Zepto,aa42a9c5-f6ba-4b4f-b2fd-d5d06fff2e2e,Refunds,positive,negative,False
+Zepto,ab74d1b6-9350-45b7-9911-106aff02831b,Pricing & Offers,neutral,negative,False
+Zepto,ab896a0d-f8cd-430b-af62-331264c93e04,App Experience,positive,negative,False
+Zepto,ab8993a8-9cdb-4652-96c3-b0f5d47d919f,Customer Support,neutral,negative,False
+Zepto,ab914797-b8f1-4863-a1eb-26accd2afafc,Delivery,neutral,positive,False
+Zepto,abd6fd71-5503-4e01-83a3-abd216526d81,Delivery,neutral,positive,False
+Zepto,abd94fa0-e8de-4916-b155-8389f615c786,Refunds,positive,negative,False
+Zepto,ac9a0c07-3146-43ef-9d14-7ee0533acf43,Delivery,neutral,positive,False
+Zepto,acba914e-aef8-4f3c-9bb7-591bb583acf9,Refunds,positive,negative,False
+Zepto,ad2abc49-19a5-489e-960a-882b1f142921,Delivery,negative,neutral,False
+Zepto,ad7e2be4-6502-42ab-bcd4-658fd6d143f0,Delivery,positive,negative,False
+Zepto,ae2125a9-25a7-4fcb-be7d-877cb7082958,Delivery,positive,neutral,False
+Zepto,aee06f4c-923f-4eca-9881-ce6f57bdb94e,Order Accuracy,negative,neutral,False
+Zepto,af57a637-2447-4da9-8e8c-8332a8545e20,Delivery,neutral,positive,False
+Zepto,afae78d9-a1b7-4163-882d-b9ee122fd891,App Experience,positive,negative,False
+Zepto,afc6bd67-c9a8-4771-a0a2-405858e17339,Delivery,positive,neutral,False
+Zepto,afdcc514-c680-43b4-83ba-b32b8b454d24,Delivery,neutral,negative,False
+Zepto,afff0909-76ba-4d5b-b13e-3fb9abe65259,Refunds,neutral,negative,False
+Zepto,b016cb65-6423-4967-bbf1-ab9e94501437,Order Accuracy,positive,negative,False
+Zepto,b03c5213-4949-47a3-8212-264d13154048,Customer Support,positive,negative,False
+Zepto,b0789df4-f0d4-42d7-8a85-016e10618009,Delivery,negative,neutral,False
+Zepto,b0d60f9b-eb78-4c13-8830-0a53064b51ef,Customer Support,positive,negative,False
+Zepto,b1595e33-9a55-47b6-8b4a-0d2f2a3a4164,Delivery,positive,neutral,False
+Zepto,b18867ef-1538-46ac-ac6c-2b8e76dca524,Availability,positive,neutral,False
+Zepto,b1b2b9ce-5703-40fa-a282-8d7b4b346064,App Experience,negative,neutral,False
+Zepto,b2c1c960-672c-4338-8a6f-f76ddbf036b5,Product Quality,neutral,negative,False
+Zepto,b2e5b55a-7b5f-436d-b363-15702e59fc3c,Customer Support,neutral,negative,False
+Zepto,b30ee6b6-1d4b-4be2-ba15-509a107c7243,Delivery,neutral,positive,False
+Zepto,b39518b2-b1df-4f29-a0cd-59c35fe2c444,App Experience,positive,negative,False
+Zepto,b3a82f17-2568-4f92-a8ed-15ec6cb63748,Refunds,neutral,negative,False
+Zepto,b3ca97ba-0322-4172-82fb-a531a469428a,Pricing & Offers,neutral,negative,False
+Zepto,b3d053a9-5620-4337-8a46-fa1a5762f896,Delivery,neutral,negative,False
+Zepto,b3eff963-c3cd-4bdc-9599-1b619fd6861c,Delivery,positive,negative,False
+Zepto,b48ac5d8-efc3-43bf-a6a6-9c7035e564e1,Delivery,positive,neutral,False
+Zepto,b49b3d48-28d2-4aa5-9d17-45fa59c4ea78,App Experience,neutral,positive,False
+Zepto,b49fc469-e4f2-4a84-8abe-cd3b6cf98b34,Product Quality,neutral,negative,False
+Zepto,b4cc6e5a-45a3-46ae-b5b8-33929877179e,Delivery,neutral,positive,False
+Zepto,b4d74ee1-1980-448e-8173-750fc9cbddd2,Delivery,neutral,negative,False
+Zepto,b4f85ba3-a61e-4335-8e9e-f101daedbe0f,App Experience,neutral,negative,False
+Zepto,b51ae755-2e01-4b62-8610-c74f290add95,Refunds,neutral,negative,False
+Zepto,b61757ff-d8f4-45e9-8e45-4985174630a1,Customer Support,negative,neutral,False
+Zepto,b6cf01da-31f8-4477-ad43-0b0cd6bd5ae7,App Experience,positive,negative,False
+Zepto,b73aa3f4-0a78-4e68-b947-1dafdedaffc0,Customer Support,positive,negative,False
+Zepto,b755d7b3-92e3-40ef-8e53-dff71431dea6,Refunds,neutral,negative,False
+Zepto,b80716df-fd0e-4c09-97bf-15f64b43c17d,Refunds,neutral,negative,False
+Zepto,b975448f-b905-42de-9fe6-ae477efd6546,Delivery,neutral,negative,False
+Zepto,ba255f1d-b596-493b-93e7-c6e23aa25cf0,Pricing & Offers,positive,negative,False
+Zepto,bc4ebb8e-a2c6-44a8-8eb0-c8cdc5cfe091,App Experience,positive,negative,False
+Zepto,bde39945-fdb1-4466-bfb5-3d9ee1c26f5c,Delivery,neutral,negative,False
+Zepto,be415b4f-bb7f-48d8-9127-074fcd25a4ed,Refunds,neutral,negative,False
+Zepto,bea378db-dcf2-4a51-8bbb-0002e65d154a,Pricing & Offers,neutral,negative,False
+Zepto,bea9ee13-ce7d-4ae2-b403-c05ecde4857c,Delivery,neutral,negative,False
+Zepto,bf76acee-e6a2-4570-83a0-ca1ab1ae0f1d,Refunds,neutral,negative,False
+Zepto,bf82bc21-2736-4d49-9078-b445791284d6,Delivery,neutral,positive,False
+Zepto,bf9c6652-1b28-4681-b844-90d22926d777,App Experience,neutral,negative,False
+Zepto,c0a45998-973b-490f-a8a5-4fbb008c6561,App Experience,positive,negative,False
+Zepto,c0de163e-fb16-48af-a1ee-5556aeaf456a,Delivery,neutral,positive,False
+Zepto,c0e2d5eb-f856-4d5d-a3ee-ab9ed42802f4,Delivery,positive,negative,False
+Zepto,c154d024-e5bd-4699-a836-d93de7f0b83a,App Experience,positive,negative,False
+Zepto,c17422bd-3499-46ba-9890-def8efa1f6f0,Refunds,neutral,negative,False
+Zepto,c17c0d74-4c5c-4117-8ec0-bf7164660e5f,Delivery,positive,negative,False
+Zepto,c19c5bce-56b7-49f9-a36b-5a6c024e0e65,Delivery,neutral,negative,False
+Zepto,c19c5bce-56b7-49f9-a36b-5a6c024e0e65,Pricing & Offers,positive,neutral,False
+Zepto,c1c1d236-2d67-4a59-89e3-6fe7e9b11ca4,App Experience,positive,negative,False
+Zepto,c24bc984-c96c-4499-acee-b40ac2069b90,Order Accuracy,neutral,negative,False
+Zepto,c3b4efcf-7efc-4742-85c3-77240ea62f16,Delivery,neutral,negative,False
+Zepto,c3e51ed9-c29c-4d4a-9044-673543299a0f,Customer Support,neutral,negative,False
+Zepto,c3e78f18-9340-4040-bc2b-322a13a2ab62,Delivery,neutral,negative,False
+Zepto,c4b20107-2897-41c8-9875-00ebf9a34a42,Delivery,neutral,negative,False
+Zepto,c51bfdd0-772b-4ba5-b33f-07d49a6c1a27,Delivery,neutral,negative,False
+Zepto,c57cc94d-1991-4314-bdf3-ed5f3533d3db,Customer Support,neutral,negative,False
+Zepto,c57cc94d-1991-4314-bdf3-ed5f3533d3db,Order Accuracy,positive,negative,False
+Zepto,c5b6244d-23fb-418d-a99b-fe44d81658a1,Delivery,positive,neutral,False
+Zepto,c6216f25-b0f2-4b22-8902-51f9dd584a38,App Experience,positive,neutral,False
+Zepto,c66f792f-70cd-469f-b61a-b2bee5ef92ae,App Experience,neutral,negative,False
+Zepto,c692e5e5-d0cc-4ad3-b239-be8f2945c02e,Delivery,neutral,positive,False
+Zepto,c6f2d51f-e651-451d-898c-0ae0a99bf96b,Delivery,neutral,positive,False
+Zepto,c7767b37-cb55-4f35-b7a5-88c2357acf04,Delivery,neutral,negative,False
+Zepto,c7c6d3c6-75cf-4a2e-ae3b-092b4fc1830c,Refunds,positive,negative,False
+Zepto,c8fcacc6-6a92-4a48-9009-60b4d8982edb,Delivery,neutral,negative,False
+Zepto,c936e334-fca2-417f-bbe0-80b5cb63a0e2,App Experience,neutral,negative,False
+Zepto,c9d29676-e425-456d-bfa1-88f630c4f987,Customer Support,positive,negative,False
+Zepto,ca1113d4-482b-4d5b-9605-c9361d48799e,App Experience,neutral,negative,False
+Zepto,ca38af33-5e99-418e-92d1-d9433834fa00,Delivery,neutral,negative,False
+Zepto,ca57910e-a163-4e15-8982-e4cfcf2f3bf3,Delivery,neutral,positive,False
+Zepto,caee7a55-7065-4925-bb81-71b2ccc23325,Refunds,negative,neutral,False
+Zepto,cbf8144c-c7e2-4fbc-a5fb-b55a05faf6c3,Refunds,positive,negative,False
+Zepto,cc1072ec-b538-4e62-b43e-41deb77bf2a9,Delivery,neutral,negative,False
+Zepto,cc58c7a3-ae4e-47ee-b38c-298146e9a9dc,Delivery,neutral,positive,False
+Zepto,cc94f08c-94a7-4a7d-99f4-39e980eea153,Delivery,neutral,negative,False
+Zepto,ccf33a86-1a5b-4263-b2ac-51d69998522a,Customer Support,positive,neutral,False
+Zepto,cd4a4183-be7e-4a27-8ef4-508eccef44e1,App Experience,positive,negative,False
+Zepto,cd95cf55-7519-4936-bae2-31f6289e21d9,Delivery,positive,negative,False
+Zepto,cd9bced4-185d-4baf-bd63-5734ef31ac7a,App Experience,positive,negative,False
+Zepto,ce98dc13-5c17-484b-b62c-9b1707735de9,Refunds,negative,neutral,False
+Zepto,ced909a4-2c95-4b6b-8e9f-71116d4bf5df,App Experience,neutral,negative,False
+Zepto,cee521d4-cbba-439e-a1bc-4f45daf12fa3,Order Accuracy,positive,negative,False
+Zepto,cfa37932-0ca0-4cb3-ae42-eedabfffd83c,Delivery,positive,neutral,False
+Zepto,d01698fb-dbea-445a-acb1-12ebf1a972c4,Delivery,neutral,positive,False
+Zepto,d03e3e4b-ee18-4008-8aa5-9385bb55a6ff,Customer Support,positive,negative,False
+Zepto,d09798e0-ebbe-4bfb-94cd-bf8403470d39,Delivery,neutral,negative,False
+Zepto,d0ad4cec-2170-4ee5-827f-3978f5c5ae85,Product Quality,positive,negative,False
+Zepto,d0cfd700-a8fe-4242-bf80-9b0c3ed1bfdb,Order Accuracy,positive,negative,False
+Zepto,d113dd03-1e5d-4661-9343-b9375a635bc0,Delivery,neutral,positive,False
+Zepto,d14597dd-aa01-4557-bb2c-61f42d8ccf5a,App Experience,positive,negative,False
+Zepto,d1a014d1-e69f-49cf-a521-c29b70451bee,App Experience,neutral,negative,False
+Zepto,d1cb7baa-c286-4e69-9d69-60cf14da56dd,Delivery,positive,neutral,False
+Zepto,d1cb7baa-c286-4e69-9d69-60cf14da56dd,Refunds,positive,negative,False
+Zepto,d1e4df14-1755-446c-bad1-86435168df22,Delivery,neutral,negative,False
+Zepto,d23d1676-60f7-426b-853b-79f316ed4ee5,App Experience,positive,neutral,False
+Zepto,d289e0c2-6f35-448d-935c-5a471c372dc2,Delivery,neutral,negative,False
+Zepto,d2911227-603d-4f87-94ee-944221b06f6c,Order Accuracy,neutral,negative,False
+Zepto,d2cd5edc-8cd4-4148-befe-446f3a980c1d,Refunds,positive,neutral,False
+Zepto,d2f93711-482e-4dac-8b2c-0ef128c4056e,Order Accuracy,positive,neutral,False
+Zepto,d31a577a-a655-455e-803f-f42ef3108f1b,App Experience,positive,negative,False
+Zepto,d31a577a-a655-455e-803f-f42ef3108f1b,Delivery,neutral,negative,False
+Zepto,d3b90c49-063a-4de5-bd1e-e5e66d72e647,Delivery,neutral,negative,False
+Zepto,d3b90c49-063a-4de5-bd1e-e5e66d72e647,Refunds,neutral,negative,False
+Zepto,d3ebfd0b-a267-4a24-bac1-f99978a02af0,Delivery,neutral,positive,False
+Zepto,d3f51fd5-f5b1-4783-8bec-dfde07800e4c,Customer Support,positive,negative,False
+Zepto,d3f71dd8-62dc-4069-95f9-ae1be58f6574,Availability,neutral,negative,False
+Zepto,d3f71dd8-62dc-4069-95f9-ae1be58f6574,Delivery,negative,neutral,False
+Zepto,d428f30c-e2a2-40c6-884d-55ca897cfcb0,Delivery,positive,negative,False
+Zepto,d476fdc2-285f-4f97-99d5-f42b9e3cca3f,Customer Support,positive,negative,False
+Zepto,d476fdc2-285f-4f97-99d5-f42b9e3cca3f,Order Accuracy,neutral,negative,False
+Zepto,d4c6e0b5-389e-44da-8933-ae05493f2529,Refunds,positive,negative,False
+Zepto,d4ca7c25-21ea-45ec-a21f-73fd4bb3d190,App Experience,neutral,negative,False
+Zepto,d56b8113-6936-4c0f-9aa9-a1468068085d,App Experience,neutral,negative,False
+Zepto,d5908d2f-4845-4c78-b328-aa9cce2252c0,Delivery,neutral,negative,False
+Zepto,d59ceca2-81c6-4e89-a7c1-ea394d8c120c,Pricing & Offers,positive,negative,False
+Zepto,d5af338e-5e57-45d1-96df-1c08a4aa7827,Refunds,neutral,negative,False
+Zepto,d5b6288c-1fa6-499a-b8f0-b64952bc8331,Delivery,positive,neutral,False
+Zepto,d5ef9771-9ecc-44e7-910a-10c338cbd61c,Delivery,neutral,negative,False
+Zepto,d6f3bba3-439a-4167-bcd7-97ae7602a703,Refunds,positive,negative,False
+Zepto,d747a07d-160a-48c6-bbbb-d457ad27881b,Refunds,neutral,negative,False
+Zepto,d78bf08a-2cbb-40ca-87f7-4797cacae8c6,App Experience,neutral,negative,False
+Zepto,d7a8f64e-cc8c-4d08-8ceb-7fe35ac5e328,App Experience,neutral,negative,False
+Zepto,d8164a32-bfb2-4c5b-a5ca-fd06c06e9db6,Product Quality,neutral,negative,False
+Zepto,d8a0e4c6-4263-4070-b6b6-bfb1a29c2823,Delivery,neutral,negative,False
+Zepto,d8b9387b-de12-4a40-bae3-5ffc519a3345,App Experience,neutral,negative,False
+Zepto,d8b9387b-de12-4a40-bae3-5ffc519a3345,Refunds,positive,negative,False
+Zepto,d8ede400-32a7-48e6-980e-578b558d3d09,App Experience,positive,negative,False
+Zepto,d9845c7d-e807-49ae-95b4-ff71eb60cc30,Refunds,neutral,negative,False
+Zepto,dae03e5c-6f97-4019-a65e-d98691d64437,Product Quality,positive,neutral,False
+Zepto,daf4e2eb-59ba-44b4-b0b8-5300387e5185,Delivery,positive,negative,False
+Zepto,daf98bcc-4f0c-4fa1-a74d-089ea452563b,App Experience,neutral,positive,False
+Zepto,dd01e8e6-b3d4-4a7f-8e5f-42e516601bcc,Pricing & Offers,negative,neutral,False
+Zepto,dd1ca9c2-fb98-4fea-96a0-5633857f1e15,Delivery,neutral,positive,False
+Zepto,dd5aa7af-6661-4211-bc01-d7138c2561e1,App Experience,neutral,negative,False
+Zepto,dd619998-987c-42c9-a500-de2dca9e6845,Refunds,negative,neutral,False
+Zepto,dd8b01a4-28c3-4373-a6bc-9d2e20974917,App Experience,neutral,negative,False
+Zepto,dda187ef-bae3-4512-88c2-69ff2ca86ff8,Delivery,positive,neutral,False
+Zepto,de021de7-d594-4b94-a125-0642effc12d0,Delivery,neutral,positive,False
+Zepto,de1e9df5-c569-40c9-99fc-c17cb3f078ab,Refunds,neutral,negative,False
+Zepto,de927fac-b7d1-4dbb-8c8d-a869c3dbb7a9,Delivery,neutral,negative,False
+Zepto,de934a49-b589-4835-94ef-d88c61daec11,Delivery,neutral,positive,False
+Zepto,dea51b4b-9ac8-453b-a9ab-bc5c3f734859,Order Accuracy,neutral,negative,False
+Zepto,df32295d-7706-439d-bad9-8767015c9d15,Refunds,positive,negative,False
+Zepto,dfa17710-9036-4f91-a987-4aa41b3bed73,Delivery,neutral,positive,False
+Zepto,dff5794b-9cca-40e9-a919-c4cd3b416f94,Delivery,neutral,negative,False
+Zepto,e00b0b34-6770-4acf-a681-6caeae6e247a,App Experience,positive,negative,False
+Zepto,e02e0d6b-c0e7-4466-97c6-8645df32c141,Refunds,neutral,negative,False
+Zepto,e076fca2-bcfe-4bc0-93c8-21dd690c6f25,Delivery,positive,neutral,False
+Zepto,e1517cea-a101-4eec-9af9-ed1f3b6de744,App Experience,positive,negative,False
+Zepto,e173e184-9133-434d-ad54-3733cd0bb64c,Customer Support,positive,negative,False
+Zepto,e18878df-31d5-48d3-b744-d75bd45fb5ce,Delivery,positive,negative,False
+Zepto,e1ced13f-850b-4701-a9bb-76fa2595f930,Delivery,negative,neutral,False
+Zepto,e2757ceb-e609-4c49-a1db-d99017e77ea6,Customer Support,positive,negative,False
+Zepto,e29b6d52-956d-4be3-bbdc-362f975d7d41,Delivery,positive,neutral,False
+Zepto,e2d2bc3c-4741-46a4-b661-297ca39180e3,Product Quality,neutral,negative,False
+Zepto,e2f8a616-9f53-4f46-9f29-88c7daf5c9d4,Delivery,neutral,positive,False
+Zepto,e3028f79-d39d-45bb-b3b3-09294e330425,App Experience,neutral,negative,False
+Zepto,e3089353-a67a-41af-a003-535ab15709a4,Delivery,neutral,positive,False
+Zepto,e31a1950-5c52-473e-8a56-bcd3fd350ce3,Delivery,neutral,negative,False
+Zepto,e343713b-f1ca-4be8-aa39-45964c90dad9,Delivery,positive,neutral,False
+Zepto,e344ab40-c403-44e9-8237-fabb45c2273b,Refunds,negative,neutral,False
+Zepto,e3ad3641-f7c2-4f7a-96d7-d49a55569265,Pricing & Offers,negative,neutral,False
+Zepto,e426b1f7-a8ba-4912-b9c7-ea9e37a7b34b,Refunds,negative,neutral,False
+Zepto,e42a7133-d741-4cfc-af86-6d72b69d6b7b,Customer Support,positive,negative,False
+Zepto,e454d80d-a480-4b0e-bf4e-51b48326a6ce,App Experience,neutral,negative,False
+Zepto,e4b8ea76-90b3-44c0-88dd-6e4ac3ec3014,Delivery,neutral,negative,False
+Zepto,e4d766cd-8633-48bc-9e6f-131044a94cb9,App Experience,positive,negative,False
+Zepto,e50d9e21-428d-4b2f-ac62-2bc67f8e42be,Customer Support,negative,neutral,False
+Zepto,e5127833-0826-4e11-a215-8703eba92b11,Delivery,neutral,negative,False
+Zepto,e51f345c-fd17-41ba-b8a5-dd5b39e45443,Delivery,neutral,positive,False
+Zepto,e55e538a-7ee5-473f-9528-ff4593de578a,Product Quality,neutral,negative,False
+Zepto,e5732455-0b25-48ca-a5d7-83aa2eb93505,Delivery,positive,negative,False
+Zepto,e5c9d467-ea39-4049-ae45-22729bac35f6,Delivery,neutral,negative,False
+Zepto,e5f20582-bc83-46b2-95dc-db17915a38ef,Delivery,negative,neutral,False
+Zepto,e60340b6-3011-4f25-913d-ab34b3740816,Refunds,negative,neutral,False
+Zepto,e62f287d-cbfc-478d-bf02-f939872713db,App Experience,neutral,negative,False
+Zepto,e632d7d4-10eb-4eeb-93de-b5533de7e5c9,Pricing & Offers,neutral,negative,False
+Zepto,e64f9162-1a0c-40b4-a4a6-af6910e72364,Pricing & Offers,negative,neutral,False
+Zepto,e65d60d1-2b94-4802-b5b7-956ccac3319b,Customer Support,neutral,negative,False
+Zepto,e6b14132-ee05-40c6-949e-e064efbed692,Delivery,neutral,positive,False
+Zepto,e6cebc32-e1f1-492b-b945-84cef6b1e083,Customer Support,positive,negative,False
+Zepto,e7138faa-8c4a-42a0-8184-89ad45e0af6d,Delivery,positive,neutral,False
+Zepto,e7665ad7-ed9a-4b21-a5b4-e5bda64b248a,App Experience,negative,neutral,False
+Zepto,e7b07054-4ff6-487c-bb88-79c2cc7b49b7,Delivery,neutral,negative,False
+Zepto,e7f50688-393a-4491-bef6-61b769a61250,App Experience,neutral,negative,False
+Zepto,e8548816-41e1-4ce8-b07a-5b7acb722269,Delivery,positive,negative,False
+Zepto,e8b9f429-53d1-47cb-8253-fcea7f6bdda9,Delivery,neutral,negative,False
+Zepto,e935f57a-6aed-481c-823e-d2c153ec110c,Order Accuracy,positive,neutral,False
+Zepto,e954f034-455e-400e-9fb1-add4be26a5f3,App Experience,neutral,negative,False
+Zepto,e9c4cc05-57e1-4057-8ea8-7ff4ad5f2857,Delivery,positive,neutral,False
+Zepto,ea4a0de3-ed73-4b2f-906f-7c807018f630,Delivery,positive,neutral,False
+Zepto,ea67e5e7-78b1-4e1a-854e-89fb6054cfcf,Delivery,neutral,positive,False
+Zepto,eb68e8ba-8f64-472f-a57a-9a610d4ab77b,Delivery,positive,negative,False
+Zepto,eba1aab3-5718-4c06-b52f-813636e51b9f,Customer Support,positive,negative,False
+Zepto,eba1aab3-5718-4c06-b52f-813636e51b9f,Refunds,neutral,negative,False
+Zepto,ebbc415d-09db-4cf7-bd14-40b3d6d264bd,App Experience,positive,negative,False
+Zepto,ebbcf8bd-0dea-46fa-9eca-95b43b680e07,Refunds,neutral,negative,False
+Zepto,ec21903e-edf2-4176-afbe-5c6ee89852e9,Delivery,neutral,positive,False
+Zepto,ec3b76c7-f3db-4a87-bcc3-28fd23540461,Product Quality,neutral,negative,False
+Zepto,ec43a28f-9f19-4330-9103-068196b9eaf2,Order Accuracy,neutral,negative,False
+Zepto,ec5725ce-100c-4b5c-940f-6992e1a8639c,Delivery,positive,neutral,False
+Zepto,ed2661f3-5ca3-4802-9fe7-a4160d685ebf,Availability,neutral,negative,False
+Zepto,ed4d6b81-e2a8-43d5-a45d-08422fff27d3,Delivery,neutral,negative,False
+Zepto,edc59c0d-7cc0-474a-bdb1-7a4cc98f7202,Refunds,neutral,negative,False
+Zepto,ee0ded0e-f860-45ce-9424-501b969e5c4e,Product Quality,neutral,negative,False
+Zepto,ee9739d8-669c-4aa1-8b04-7ad0d5ad8b0a,App Experience,positive,negative,False
+Zepto,ef638eae-6c2c-4ca5-9c16-25b367966917,App Experience,positive,neutral,False
+Zepto,ef638eae-6c2c-4ca5-9c16-25b367966917,Pricing & Offers,positive,neutral,False
+Zepto,ef9554d9-315f-4403-836f-4e83c003fb6f,Customer Support,positive,negative,False
+Zepto,ef9ff3e1-fb0b-4477-b740-c825a30ff7c6,Delivery,neutral,negative,False
+Zepto,f01a7231-914d-4504-9715-fa75f13b9311,App Experience,positive,negative,False
+Zepto,f06f8873-c625-4310-a52b-1a64ce959e24,Delivery,neutral,negative,False
+Zepto,f084e06f-6e37-4cee-9a56-0bdcbc998eda,Delivery,neutral,positive,False
+Zepto,f0cc4d50-5f62-4265-a907-681742e9dba7,App Experience,neutral,negative,False
+Zepto,f1042e15-f223-46d1-ba7a-aa90870d66c4,Product Quality,positive,negative,False
+Zepto,f1425d2f-7dc6-4177-ac6c-de5dac3288af,Delivery,positive,neutral,False
+Zepto,f1480fea-ac13-4db5-b7f7-eea01fce2fd6,App Experience,neutral,negative,False
+Zepto,f205259f-ccb9-4908-ab01-bf9b5713610f,Delivery,neutral,negative,False
+Zepto,f2777d99-adb2-4ed8-b4c3-13273ea04dc8,Delivery,neutral,positive,False
+Zepto,f28e1e47-e729-482d-8ddf-8ece02284ce8,Delivery,neutral,negative,False
+Zepto,f33a6f76-29b3-4c27-8b59-1e74e8a91bb8,Delivery,neutral,negative,False
+Zepto,f3c7dbf3-eea4-41ee-8cfd-89dc01ba0d11,Delivery,neutral,positive,False
+Zepto,f4221329-80bc-43d6-a93c-9f6ef682bd00,Delivery,neutral,positive,False
+Zepto,f432ee9f-6942-4e8d-aa40-3a54efa47fd3,Refunds,positive,neutral,False
+Zepto,f4376c64-971a-4cef-8e39-9bd2d8142952,App Experience,neutral,negative,False
+Zepto,f4a72914-3983-4fea-9520-7ba647c1416b,Delivery,neutral,positive,False
+Zepto,f4bbf95b-c5b1-427f-b576-934580503c37,Delivery,neutral,negative,False
+Zepto,f55ac0fe-3a01-4427-b969-137861fa0237,Delivery,neutral,negative,False
+Zepto,f5f65052-3463-4172-a5c0-8b85e15fc8c8,App Experience,neutral,negative,False
+Zepto,f5f65052-3463-4172-a5c0-8b85e15fc8c8,Availability,neutral,negative,False
+Zepto,f5f65052-3463-4172-a5c0-8b85e15fc8c8,Refunds,positive,neutral,False
+Zepto,f7054c42-8b87-45e3-b198-8251468a919d,App Experience,positive,negative,False
+Zepto,f79ae1ca-6b98-40c9-87bd-ed0b6f766f6c,Product Quality,positive,neutral,False
+Zepto,f7c236b5-d677-4ce1-8ced-b5b7b38e4af7,Delivery,neutral,negative,False
+Zepto,f7f946cb-5a3d-46ba-a505-3c518798ff63,Product Quality,negative,neutral,False
+Zepto,f81324c5-fabd-4b51-83dc-22d3f258ec4a,Pricing & Offers,positive,negative,False
+Zepto,f872c27c-8eaf-4846-bfb7-f260820121d6,App Experience,positive,negative,False
+Zepto,f8e4eb18-04e9-45df-95c9-195889119573,Delivery,neutral,positive,False
+Zepto,f9550025-995b-4f2c-8486-54e4e8914738,Pricing & Offers,positive,neutral,False
+Zepto,fa72a4f5-1616-4fcd-bc98-2dff9f920e7c,Refunds,positive,negative,False
+Zepto,faa9797f-33c7-4408-ac6d-fe734e99ed28,Delivery,neutral,positive,False
+Zepto,face5c28-9ec6-404b-8a4d-540c5220da6b,Delivery,neutral,negative,False
+Zepto,fb922abe-3472-4c0b-ac2b-b44cf031c785,App Experience,neutral,negative,False
+Zepto,fb9cf23c-19ba-4c0f-a77b-e43326ed839b,Refunds,positive,negative,False
+Zepto,fba67db9-1e37-4b75-982f-a0861a9c976a,Delivery,positive,neutral,False
+Zepto,fbe1d11f-a2ed-4f8c-9650-7ca130e4ebfa,Delivery,neutral,positive,False
+Zepto,fbe1d11f-a2ed-4f8c-9650-7ca130e4ebfa,Pricing & Offers,positive,neutral,False
+Zepto,fc3eb1ad-e860-4d4b-8abb-db552a842a2f,Delivery,negative,positive,False
+Zepto,fc86631a-5a63-4261-8744-82e02a8fcfcb,App Experience,positive,negative,False
+Zepto,fe00f084-a217-4a04-865a-851b160648b4,Order Accuracy,positive,negative,False
+Zepto,fe00f084-a217-4a04-865a-851b160648b4,Refunds,positive,negative,False
+Zepto,fe1bed96-4f76-4d89-8bcd-27c3a15f6eaa,App Experience,positive,negative,False
+Zepto,fe44dd7b-1989-40f7-9da1-59c0ed667201,Product Quality,positive,negative,False
+Zepto,fe5593ad-11f6-4975-8669-ac61d8c2396f,Delivery,neutral,negative,False
+Zepto,fe5a72e4-8a86-4612-a3eb-85f818314f9b,Delivery,neutral,positive,False
+Zepto,fe993181-683f-4988-97af-785f8a55fc53,App Experience,positive,negative,False
+Zepto,ff03b1d0-04d8-470a-833e-8f3f4829ef51,Delivery,positive,negative,False
+Zepto,ff301864-79ec-4180-be4b-811f3821a63e,App Experience,positive,negative,False
+Zepto,ffccc907-0860-40b1-b8b7-d1bda5c1f43f,Refunds,positive,neutral,False
+Zepto,ffcf654b-2f2e-46b8-b06d-8ed891c8186f,Availability,neutral,negative,False
+Zepto,fff479a5-64df-4c63-b617-1b8cd58f50e5,Delivery,neutral,negative,False

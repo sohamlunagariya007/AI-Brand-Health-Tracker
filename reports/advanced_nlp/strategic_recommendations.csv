@@ -1,0 +1,28 @@
+brand,pain_point,negative_reviews,total_mentions,brand_negative_reviews,review_share_percent,recommended_action
+Blinkit,Refund Problems,77,83,291,26.46,"Simplify refund processing, automate refund tracking and communicate refund status clearly."
+Blinkit,Poor Customer Support,58,60,291,19.93,Improve support response times and introduce better issue-resolution escalation.
+Blinkit,High Prices,53,53,291,18.21,Review pricing competitiveness and communicate offers and additional charges transparently.
+Blinkit,Stock Availability,40,41,291,13.75,Improve inventory forecasting and real-time stock updates.
+Blinkit,Late Delivery,32,32,291,11.0,"Improve delivery partner allocation, demand forecasting and delivery-time predictions."
+Blinkit,Poor Product Quality,30,30,291,10.31,Strengthen supplier quality checks and product handling.
+Blinkit,Wrong Items,15,15,291,5.15,Improve barcode scanning and order accuracy checks.
+Blinkit,Missing Items,10,10,291,3.44,Introduce stronger order-packing verification and pre-dispatch item checks.
+Blinkit,App Problems,8,8,291,2.75,"Improve app stability, checkout reliability and bug testing."
+Instamart,Refund Problems,118,125,282,41.84,"Simplify refund processing, automate refund tracking and communicate refund status clearly."
+Instamart,Poor Customer Support,93,100,282,32.98,Improve support response times and introduce better issue-resolution escalation.
+Instamart,Stock Availability,36,37,282,12.77,Improve inventory forecasting and real-time stock updates.
+Instamart,Poor Product Quality,29,30,282,10.28,Strengthen supplier quality checks and product handling.
+Instamart,Late Delivery,24,24,282,8.51,"Improve delivery partner allocation, demand forecasting and delivery-time predictions."
+Instamart,High Prices,17,17,282,6.03,Review pricing competitiveness and communicate offers and additional charges transparently.
+Instamart,Missing Items,11,11,282,3.9,Introduce stronger order-packing verification and pre-dispatch item checks.
+Instamart,Wrong Items,7,7,282,2.48,Improve barcode scanning and order accuracy checks.
+Instamart,App Problems,3,3,282,1.06,"Improve app stability, checkout reliability and bug testing."
+Zepto,Poor Customer Support,335,355,673,49.78,Improve support response times and introduce better issue-resolution escalation.
+Zepto,Refund Problems,222,235,673,32.99,"Simplify refund processing, automate refund tracking and communicate refund status clearly."
+Zepto,Poor Product Quality,83,87,673,12.33,Strengthen supplier quality checks and product handling.
+Zepto,Stock Availability,65,66,673,9.66,Improve inventory forecasting and real-time stock updates.
+Zepto,Missing Items,29,29,673,4.31,Introduce stronger order-packing verification and pre-dispatch item checks.
+Zepto,Wrong Items,25,27,673,3.71,Improve barcode scanning and order accuracy checks.
+Zepto,Late Delivery,21,21,673,3.12,"Improve delivery partner allocation, demand forecasting and delivery-time predictions."
+Zepto,High Prices,14,15,673,2.08,Review pricing competitiveness and communicate offers and additional charges transparently.
+Zepto,App Problems,10,10,673,1.49,"Improve app stability, checkout reliability and bug testing."
