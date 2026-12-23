@@ -1,0 +1,73 @@
+brand,aspect,aspect_sentiment,count
+Blinkit,App Experience,negative,217
+Blinkit,App Experience,neutral,178
+Blinkit,App Experience,positive,967
+Blinkit,Availability,negative,37
+Blinkit,Availability,neutral,66
+Blinkit,Availability,positive,65
+Blinkit,Customer Support,negative,90
+Blinkit,Customer Support,neutral,13
+Blinkit,Customer Support,positive,128
+Blinkit,Delivery,negative,331
+Blinkit,Delivery,neutral,559
+Blinkit,Delivery,positive,823
+Blinkit,Order Accuracy,negative,66
+Blinkit,Order Accuracy,neutral,21
+Blinkit,Order Accuracy,positive,31
+Blinkit,Pricing & Offers,negative,52
+Blinkit,Pricing & Offers,neutral,105
+Blinkit,Pricing & Offers,positive,104
+Blinkit,Product Quality,negative,170
+Blinkit,Product Quality,neutral,80
+Blinkit,Product Quality,positive,195
+Blinkit,Refunds,negative,142
+Blinkit,Refunds,neutral,46
+Blinkit,Refunds,positive,44
+Instamart,App Experience,negative,286
+Instamart,App Experience,neutral,204
+Instamart,App Experience,positive,913
+Instamart,Availability,negative,42
+Instamart,Availability,neutral,59
+Instamart,Availability,positive,36
+Instamart,Customer Support,negative,132
+Instamart,Customer Support,neutral,11
+Instamart,Customer Support,positive,106
+Instamart,Delivery,negative,213
+Instamart,Delivery,neutral,303
+Instamart,Delivery,positive,501
+Instamart,Order Accuracy,negative,75
+Instamart,Order Accuracy,neutral,18
+Instamart,Order Accuracy,positive,22
+Instamart,Pricing & Offers,negative,72
+Instamart,Pricing & Offers,neutral,100
+Instamart,Pricing & Offers,positive,227
+Instamart,Product Quality,negative,164
+Instamart,Product Quality,neutral,63
+Instamart,Product Quality,positive,192
+Instamart,Refunds,negative,168
+Instamart,Refunds,neutral,38
+Instamart,Refunds,positive,47
+Zepto,App Experience,negative,685
+Zepto,App Experience,neutral,372
+Zepto,App Experience,positive,878
+Zepto,Availability,negative,72
+Zepto,Availability,neutral,96
+Zepto,Availability,positive,56
+Zepto,Customer Support,negative,452
+Zepto,Customer Support,neutral,43
+Zepto,Customer Support,positive,256
+Zepto,Delivery,negative,578
+Zepto,Delivery,neutral,645
+Zepto,Delivery,positive,935
+Zepto,Order Accuracy,negative,128
+Zepto,Order Accuracy,neutral,44
+Zepto,Order Accuracy,positive,57
+Zepto,Pricing & Offers,negative,103
+Zepto,Pricing & Offers,neutral,96
+Zepto,Pricing & Offers,positive,242
+Zepto,Product Quality,negative,471
+Zepto,Product Quality,neutral,154
+Zepto,Product Quality,positive,434
+Zepto,Refunds,negative,319
+Zepto,Refunds,neutral,123
+Zepto,Refunds,positive,108

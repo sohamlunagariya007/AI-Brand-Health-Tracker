@@ -2,64 +2,120 @@
 import pandas as pd
 from pathlib import Path
 
-# Input files
+# ------------------------------------------------
+# 1. FILE PATHS
+# ------------------------------------------------
+
 VADER_FILE = Path("reports/sentiment/sentiment_results.csv")
+
 TRANSFORMER_FILE = Path(
     "reports/sentiment/transformer_sentiment_results.csv"
 )
 
-# Output file
 OUTPUT_DIR = Path("reports/evaluation")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 OUTPUT_FILE = OUTPUT_DIR / "manual_validation_sample.csv"
 
-# Load model results
+# ------------------------------------------------
+# 2. LOAD DATA
+# ------------------------------------------------
+
 vader = pd.read_csv(VADER_FILE)
 transformer = pd.read_csv(TRANSFORMER_FILE)
 
-# Keep only the required columns
-vader = vader[
-    ["brand", "review_id", "review_text", "sentiment"]
-].rename(columns={"sentiment": "vader_sentiment"})
+print("VADER columns:", vader.columns.tolist())
+print("Transformer columns:", transformer.columns.tolist())
 
-transformer = transformer[
-    [
-        "brand",
-        "review_id",
-        "transformer_sentiment",
-        "transformer_confidence"
-    ]
+# ------------------------------------------------
+# 3. VERIFY REQUIRED COLUMNS
+# ------------------------------------------------
+
+vader_required = [
+    "brand", "review_id", "review_text", "sentiment"
 ]
 
-# Merge predictions using brand and review ID
-data = vader.merge(
-    transformer,
-    on=["brand", "review_id"],
-    how="inner"
+transformer_required = [
+    "brand", "review_id",
+    "transformer_sentiment", "transformer_confidence"
+]
+
+for column in vader_required:
+    if column not in vader.columns:
+        raise ValueError(f"Missing {column} in VADER file")
+
+for column in transformer_required:
+    if column not in transformer.columns:
+        raise ValueError(f"Missing {column} in Transformer file")
+
+# ------------------------------------------------
+# 4. SELECT REQUIRED COLUMNS
+# ------------------------------------------------
+
+vader = vader[vader_required].copy()
+
+transformer = transformer[transformer_required].copy()
+
+vader.rename(
+    columns={"sentiment": "vader_sentiment"},
+    inplace=True
 )
 
-# Remove duplicate review text within each brand
+# ------------------------------------------------
+# 5. MERGE BOTH MODELS
+# ------------------------------------------------
+
+data = pd.merge(
+    vader,
+    transformer,
+    on=["brand", "review_id"],
+    how="inner",
+    validate="one_to_one"
+)
+
+print("\nMerged records:", len(data))
+
+# ------------------------------------------------
+# 6. REMOVE REPEATED REVIEW TEXT
+# ------------------------------------------------
+
 data = data.drop_duplicates(
     subset=["brand", "review_text"]
 )
 
-# Select 50 reviews from each brand
-sample = (
-    data.groupby("brand", group_keys=False)
-    .apply(
-        lambda group: group.sample(
-            n=min(50, len(group)),
-            random_state=42
+# ------------------------------------------------
+# 7. SELECT 50 REVIEWS PER BRAND
+# ------------------------------------------------
+
+samples = []
+
+for brand in ["Blinkit", "Instamart", "Zepto"]:
+
+    brand_data = data[data["brand"] == brand]
+
+    if len(brand_data) < 50:
+        raise ValueError(
+            f"Only {len(brand_data)} unique reviews found for {brand}"
         )
+
+    selected = brand_data.sample(
+        n=50,
+        random_state=42
     )
-    .reset_index(drop=True)
+
+    samples.append(selected)
+
+sample = pd.concat(
+    samples,
+    ignore_index=True
 )
 
-# Add an empty column for human labels
+# ------------------------------------------------
+# 8. ADD HUMAN LABEL COLUMN
+# ------------------------------------------------
+
 sample["human_sentiment"] = ""
 
-# Arrange columns
 sample = sample[
     [
         "brand",
@@ -72,16 +128,20 @@ sample = sample[
     ]
 ]
 
-sample.to_csv(OUTPUT_FILE, index=False)
+# ------------------------------------------------
+# 9. SAVE FILE
+# ------------------------------------------------
 
-print("VALIDATION SAMPLE CREATED")
-print("\nReviews selected per brand:")
+sample.to_csv(
+    OUTPUT_FILE,
+    index=False
+)
+
+print("\nREVIEWS SELECTED PER BRAND")
 print(sample.groupby("brand").size())
 
-print("\nTotal reviews:", len(sample))
-print("\nSaved at:", OUTPUT_FILE)
-print("VADER columns:")
-print(vader.columns.tolist())
+print("\nTOTAL REVIEWS:", len(sample))
 
-print("\nTRANSFORMER columns:")
-print(transformer.columns.tolist())
+print("\nFILE SAVED:", OUTPUT_FILE)
+
+print("\nVALIDATION SAMPLE CREATED SUCCESSFULLY!")
