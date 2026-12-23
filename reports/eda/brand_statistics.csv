@@ -1,0 +1,4 @@
+brand,total_valid_reviews,average_rating,median_rating,rating_std,positive_rating_pct,negative_rating_pct
+Blinkit,10000,4.1577,5.0,1.4535618301948519,79.03999999999999,17.16
+Instamart,10000,4.2127,5.0,1.405295768021648,80.60000000000001,15.35
+Zepto,10000,3.6739,5.0,1.790050060172002,66.63,30.89

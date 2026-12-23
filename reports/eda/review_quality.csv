@@ -1,0 +1,4 @@
+brand,total_reviews,repeated_texts,duplicate_ids,short_reviews,average_text_length
+Blinkit,10000,4633,0,2429,34.6108
+Instamart,10000,5382,0,3091,30.1573
+Zepto,10000,3611,0,1782,60.718
